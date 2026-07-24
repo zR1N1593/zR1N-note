@@ -1,0 +1,562 @@
+---
+title: "ポアソン方程式の導出と一意性定理"
+subtitle: "二つの解の差を考える"
+description: "ガウスの法則からポアソン方程式を導き、グリーンの第一恒等式を使ってディリクレ境界値問題の解の一意性を示します。"
+toc: true
+number-sections: true
+---
+
+## 問題
+
+静電ポテンシャルの基本方程式
+
+$$
+\nabla^2\phi=-\frac{\rho}{\varepsilon_0}
+$$
+
+について、次を示します。
+
+1. マクスウェル方程式と静電ポテンシャルの定義から、この方程式を導く。
+2. 領域 $V$ 内の電荷密度 $\rho$ と、その境界面 $S$ 上のポテンシャル $\phi|_S$ が与えられると、領域内のポテンシャルが一意に定まることを示す。
+
+使用してよい恒等式は
+
+$$
+\iiint_V\psi\nabla^2\psi\,dV
+=
+\iint_S(\psi\nabla\psi)\cdot d\boldsymbol{S}
+-
+\iiint_V|\nabla\psi|^2\,dV
+$$
+
+です。
+
+::: {.callout-tip title="この問題の核心"}
+一意性を示すときは、解を直接求めるのではなく、**二つの解が存在したと仮定して、その差が0になることを示します**。
+:::
+
+## 準備：必要な三つの式
+
+### ガウスの法則
+
+静電場に対するマクスウェル方程式の一つは
+
+$$
+\nabla\cdot\boldsymbol{E}
+=
+\frac{\rho}{\varepsilon_0}
+$$
+
+です。
+
+左辺は電場の「湧き出し」、右辺はその場所にある電荷密度を表します。
+
+詳しくは、[ガウスの法則の解説](theory/maxwell-gauss-law.qmd)を参照してください。
+
+### 静電ポテンシャルの定義
+
+静電場では、電場を
+
+$$
+\boldsymbol{E}=-\nabla\phi
+$$
+
+と表せます。
+
+負号は、電場がポテンシャルの低くなる向きを向くことを表します。
+
+詳しくは、[静電ポテンシャルの解説](theory/electrostatic-potential.qmd)を参照してください。
+
+### ラプラシアン
+
+スカラー関数 $\phi$ に対し、
+
+$$
+\nabla^2\phi
+=
+\nabla\cdot(\nabla\phi)
+$$
+
+をラプラシアンと呼びます。直交座標では
+
+$$
+\nabla^2\phi
+=
+\frac{\partial^2\phi}{\partial x^2}
++
+\frac{\partial^2\phi}{\partial y^2}
++
+\frac{\partial^2\phi}{\partial z^2}
+$$
+
+です。
+
+詳しくは、[ナブラ・発散・ラプラシアンの解説](theory/nabla-laplacian.qmd)を参照してください。
+
+## （ア）ポアソン方程式の導出 {#derive-poisson}
+
+ガウスの法則
+
+$$
+\nabla\cdot\boldsymbol{E}
+=
+\frac{\rho}{\varepsilon_0}
+$$
+
+に、静電ポテンシャルの定義
+
+$$
+\boldsymbol{E}=-\nabla\phi
+$$
+
+を代入します。
+
+すると、
+
+$$
+\nabla\cdot(-\nabla\phi)
+=
+\frac{\rho}{\varepsilon_0}
+$$
+
+となります。
+
+発散は線形なので、負号を外へ出せます。
+
+$$
+-\nabla\cdot(\nabla\phi)
+=
+\frac{\rho}{\varepsilon_0}
+$$
+
+ここで
+
+$$
+\nabla\cdot(\nabla\phi)=\nabla^2\phi
+$$
+
+だから、
+
+$$
+-\nabla^2\phi
+=
+\frac{\rho}{\varepsilon_0}
+$$
+
+したがって、
+
+$$
+\boxed{
+\nabla^2\phi
+=
+-\frac{\rho}{\varepsilon_0}
+}
+$$
+
+を得ます。これがポアソン方程式です。
+
+::: {.callout-note title="電荷がない場所"}
+$\rho=0$ の領域では、ポアソン方程式は
+
+$$
+\nabla^2\phi=0
+$$
+
+となります。これを**ラプラス方程式**と呼びます。
+:::
+
+## （イ）一意性の証明
+
+### 何を証明すればよいか
+
+「解が一意である」とは、同じ電荷分布と同じ境界値を満たす二つの異なる解は存在しない、という意味です。
+
+そこで、あえて二つの解
+
+$$
+\phi_1,\qquad \phi_2
+$$
+
+があると仮定します。
+
+両方とも同じポアソン方程式を満たすので、
+
+$$
+\nabla^2\phi_1
+=
+-\frac{\rho}{\varepsilon_0},
+\qquad
+\nabla^2\phi_2
+=
+-\frac{\rho}{\varepsilon_0}
+$$
+
+です。
+
+また、境界 $S$ では同じ値が指定されているため、
+
+$$
+\left.\phi_1\right|_S
+=
+\left.\phi_2\right|_S
+$$
+
+です。
+
+目標は
+
+$$
+\phi_1=\phi_2
+$$
+
+を領域全体で示すことです。
+
+### Step 1：二つの解の差を定義する {#difference-step}
+
+$$
+\psi=\phi_2-\phi_1
+$$
+
+とおきます。
+
+差を考える理由は、右辺の電荷密度を打ち消せるからです。
+
+実際、
+
+$$
+\nabla^2\psi
+=
+\nabla^2(\phi_2-\phi_1)
+$$
+
+であり、ラプラシアンの線形性から
+
+$$
+\nabla^2\psi
+=
+\nabla^2\phi_2-\nabla^2\phi_1
+$$
+
+です。
+
+両方に同じポアソン方程式を代入すると、
+
+$$
+\nabla^2\psi
+=
+-\frac{\rho}{\varepsilon_0}
+-
+\left(
+-\frac{\rho}{\varepsilon_0}
+\right)
+=0
+$$
+
+したがって、差 $\psi$ は領域内でラプラス方程式
+
+$$
+\boxed{\nabla^2\psi=0}
+$$
+
+を満たします。
+
+### Step 2：境界上で差が0になる
+
+境界上では $\phi_1$ と $\phi_2$ が同じ値なので、
+
+$$
+\left.\psi\right|_S
+=
+\left.(\phi_2-\phi_1)\right|_S
+=0
+$$
+
+です。
+
+したがって、差 $\psi$ は
+
+$$
+\begin{cases}
+\nabla^2\psi=0 & \text{in }V,\\
+\psi=0 & \text{on }S
+\end{cases}
+$$
+
+を満たします。
+
+ここまでで問題は、
+
+> 領域内部でラプラス方程式を満たし、境界上で0である関数は、内部でも必ず0か。
+
+という問題に変わりました。
+
+### Step 3：グリーンの第一恒等式を使う {#green-step}
+
+与えられた恒等式
+
+$$
+\iiint_V\psi\nabla^2\psi\,dV
+=
+\iint_S(\psi\nabla\psi)\cdot d\boldsymbol{S}
+-
+\iiint_V|\nabla\psi|^2\,dV
+$$
+
+を使います。
+
+#### 左辺
+
+領域内で $\nabla^2\psi=0$ なので、
+
+$$
+\iiint_V\psi\nabla^2\psi\,dV=0
+$$
+
+です。
+
+#### 表面積分
+
+境界上で $\psi=0$ なので、
+
+$$
+\iint_S(\psi\nabla\psi)\cdot d\boldsymbol{S}=0
+$$
+
+です。
+
+::: {.callout-warning title="重要"}
+境界上で $\nabla\psi=0$ と言っているのではありません。  
+積の一方である $\psi$ が0なので、$\psi\nabla\psi$ 全体が0になります。
+:::
+
+したがって恒等式は、
+
+$$
+0
+=
+0
+-
+\iiint_V|\nabla\psi|^2\,dV
+$$
+
+となります。つまり、
+
+$$
+\iiint_V|\nabla\psi|^2\,dV=0
+$$
+
+です。
+
+### Step 4：積分が0なら勾配は0
+
+$|\nabla\psi|^2$ は二乗なので、
+
+$$
+|\nabla\psi|^2\geq 0
+$$
+
+です。
+
+非負の量を領域全体で積分した結果が0なら、その量は領域内のすべての点で0でなければなりません。したがって、
+
+$$
+|\nabla\psi|^2=0
+$$
+
+であり、
+
+$$
+\nabla\psi=\boldsymbol{0}
+$$
+
+です。
+
+::: {.callout-note title="なぜ「ほとんど至る所」ではなく全点か"}
+積分論だけでは「ほとんど至る所で0」と結論するのが一般的です。しかし、ここでは通常 $\psi$ は十分滑らかであり、$\nabla\psi$ は連続と考えます。もし一点で0でなければ、その近くでも正となり、積分が正になってしまいます。
+:::
+
+### Step 5：勾配が0なら定数
+
+勾配が0であるとは、
+
+$$
+\frac{\partial\psi}{\partial x}
+=
+\frac{\partial\psi}{\partial y}
+=
+\frac{\partial\psi}{\partial z}
+=0
+$$
+
+ということです。
+
+したがって、連結な領域 $V$ の中では $\psi$ は一定です。
+
+$$
+\psi=C
+$$
+
+しかし境界上で $\psi=0$ なので、
+
+$$
+C=0
+$$
+
+です。
+
+よって、
+
+$$
+\psi=0
+$$
+
+すなわち、
+
+$$
+\phi_2-\phi_1=0
+$$
+
+となります。したがって、
+
+$$
+\boxed{\phi_1=\phi_2}
+$$
+
+です。
+
+以上により、領域内の電荷密度 $\rho$ と境界上のポテンシャル $\phi|_S$ が与えられたとき、ポアソン方程式の解は一意に定まることが示されました。
+
+## 証明全体の流れ
+
+```{mermaid}
+flowchart TD
+  A[同じ条件を満たす二つの解<br/>φ₁, φ₂を仮定] --> B[差 ψ=φ₂-φ₁ を定義]
+  B --> C[右辺が打ち消され<br/>∇²ψ=0]
+  B --> D[境界値が同じなので<br/>ψ=0 on S]
+  C --> E[グリーンの第一恒等式]
+  D --> E
+  E --> F[∫V |∇ψ|² dV=0]
+  F --> G[∇ψ=0]
+  G --> H[ψは定数]
+  H --> I[境界で0なので ψ=0]
+  I --> J[φ₁=φ₂]
+```
+
+## 試験答案としてまとめる場合
+
+::: {.callout-example title="答案例"}
+ガウスの法則と静電ポテンシャルの定義は、それぞれ
+
+$$
+\nabla\cdot\boldsymbol{E}=\frac{\rho}{\varepsilon_0},
+\qquad
+\boldsymbol{E}=-\nabla\phi
+$$
+
+である。後者を前者に代入すると、
+
+$$
+-\nabla\cdot\nabla\phi
+=
+-\nabla^2\phi
+=
+\frac{\rho}{\varepsilon_0}
+$$
+
+であるから、
+
+$$
+\nabla^2\phi=-\frac{\rho}{\varepsilon_0}
+$$
+
+を得る。
+
+次に、同じ電荷分布 $\rho$ と同じ境界値を満たす二つの解を $\phi_1,\phi_2$ とし、
+
+$$
+\psi=\phi_2-\phi_1
+$$
+
+とおく。両解のポアソン方程式を引くことにより
+
+$$
+\nabla^2\psi=0
+$$
+
+であり、境界 $S$ 上では
+
+$$
+\psi|_S=0
+$$
+
+である。グリーンの第一恒等式より、
+
+$$
+\iiint_V\psi\nabla^2\psi\,dV
+=
+\iint_S(\psi\nabla\psi)\cdot d\boldsymbol{S}
+-
+\iiint_V|\nabla\psi|^2\,dV
+$$
+
+である。左辺は $\nabla^2\psi=0$ より0、表面積分は $\psi|_S=0$ より0であるため、
+
+$$
+\iiint_V|\nabla\psi|^2\,dV=0
+$$
+
+を得る。被積分関数は非負なので $\nabla\psi=\boldsymbol{0}$ である。したがって、連結な領域内で $\psi$ は定数であり、境界上で0であることから $\psi=0$ である。よって
+
+$$
+\phi_1=\phi_2
+$$
+
+となり、解の一意性が示された。
+:::
+
+## よくある疑問
+
+### 一意性を示したなら、解が存在することも示したのか
+
+いいえ。
+
+- **存在**：条件を満たす解が少なくとも一つある
+- **一意性**：条件を満たす解が二つ以上はない
+
+今回示したのは一意性です。解の存在には、別の議論が必要です。
+
+[境界値問題と一意性定理の詳しい解説](theory/boundary-value-problems.qmd)
+
+### なぜ $\phi_2=\phi_1+f$ と書けるのか
+
+二つの関数の差を
+
+$$
+f=\phi_2-\phi_1
+$$
+
+と定義すれば、必ず
+
+$$
+\phi_2=\phi_1+f
+$$
+
+と書けます。特別な仮定ではなく、単なる差の定義です。
+
+### なぜ差はラプラス方程式を満たすのか
+
+ポアソン方程式が線形だからです。同じ右辺を持つ二つの方程式を引くと、右辺が0になります。
+
+### 境界値がポテンシャルではなく法線微分ならどうなるか
+
+それはノイマン境界条件です。この場合、ポテンシャルは一般に**加法定数を除いて**一意になります。
+
+[ディリクレ条件とノイマン条件](theory/boundary-value-problems.qmd#dirichlet-neumann)
+
+## 関連ページ
+
+- [ガウスの法則](theory/maxwell-gauss-law.qmd)
+- [静電ポテンシャル](theory/electrostatic-potential.qmd)
+- [ナブラ・発散・ラプラシアン](theory/nabla-laplacian.qmd)
+- [グリーンの第一恒等式](theory/greens-first-identity.qmd)
+- [境界値問題と一意性定理](theory/boundary-value-problems.qmd)

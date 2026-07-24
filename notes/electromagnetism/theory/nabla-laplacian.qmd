@@ -1,0 +1,208 @@
+---
+title: "ナブラ・発散・ラプラシアン"
+description: "ポアソン方程式に現れる grad、div、Laplacian を初学者向けに整理します。"
+toc: true
+number-sections: true
+---
+
+## ナブラとは
+
+直交座標では、ナブラを形式的に
+
+$$
+\nabla
+=
+\left(
+\frac{\partial}{\partial x},
+\frac{\partial}{\partial y},
+\frac{\partial}{\partial z}
+\right)
+$$
+
+と書きます。
+
+ナブラは単独で一つの物理量を表すというより、後ろに置く関数やベクトル場によって役割が変わる微分演算子です。
+
+## 勾配：$\nabla\phi$
+
+スカラー関数 $\phi$ にナブラを作用させると、
+
+$$
+\nabla\phi
+=
+\left(
+\frac{\partial\phi}{\partial x},
+\frac{\partial\phi}{\partial y},
+\frac{\partial\phi}{\partial z}
+\right)
+$$
+
+となります。
+
+結果はベクトルです。これは $\phi$ が最も急に増える方向と、その増加率を表します。
+
+```{mermaid}
+flowchart LR
+  A[スカラー φ] -->|勾配 grad| B[ベクトル ∇φ]
+```
+
+## 発散：$\nabla\cdot\boldsymbol{A}$
+
+ベクトル場
+
+$$
+\boldsymbol{A}=(A_x,A_y,A_z)
+$$
+
+に対し、
+
+$$
+\nabla\cdot\boldsymbol{A}
+=
+\frac{\partial A_x}{\partial x}
++
+\frac{\partial A_y}{\partial y}
++
+\frac{\partial A_z}{\partial z}
+$$
+
+です。
+
+結果はスカラーです。発散は、その点からベクトル場がどれだけ湧き出しているかを表します。
+
+```{mermaid}
+flowchart LR
+  A[ベクトル A] -->|発散 div| B[スカラー ∇·A]
+```
+
+## ラプラシアン：$\nabla^2\phi$
+
+スカラー関数に勾配を作用させるとベクトル $\nabla\phi$ が得られます。そのベクトルの発散を取ると、
+
+$$
+\nabla\cdot(\nabla\phi)
+$$
+
+となります。
+
+これを
+
+$$
+\nabla^2\phi
+$$
+
+と書き、ラプラシアンと呼びます。
+
+直交座標では、
+
+$$
+\boxed{
+\nabla^2\phi
+=
+\frac{\partial^2\phi}{\partial x^2}
++
+\frac{\partial^2\phi}{\partial y^2}
++
+\frac{\partial^2\phi}{\partial z^2}
+}
+$$
+
+です。
+
+```{mermaid}
+flowchart LR
+  A[スカラー φ] -->|勾配| B[ベクトル ∇φ]
+  B -->|発散| C[スカラー ∇²φ]
+```
+
+## 一次元での意味
+
+一次元では、
+
+$$
+\nabla^2\phi
+\longrightarrow
+\frac{d^2\phi}{dx^2}
+$$
+
+です。
+
+二階微分はグラフの曲がり方を表します。
+
+- $\phi''>0$：下に凸
+- $\phi''<0$：上に凸
+- $\phi''=0$：直線
+
+ポアソン方程式
+
+$$
+\phi''(x)
+=
+-\frac{\rho(x)}{\varepsilon_0}
+$$
+
+は、電荷密度がポテンシャルの曲がり方を決めることを表します。
+
+## 例
+
+$$
+\phi=x^2+y^2+z^2
+$$
+
+なら、
+
+$$
+\frac{\partial^2\phi}{\partial x^2}=2,
+\qquad
+\frac{\partial^2\phi}{\partial y^2}=2,
+\qquad
+\frac{\partial^2\phi}{\partial z^2}=2
+$$
+
+なので、
+
+$$
+\nabla^2\phi=6
+$$
+
+です。
+
+一方、
+
+$$
+\phi=x^2-y^2
+$$
+
+なら、
+
+$$
+\nabla^2\phi=2-2=0
+$$
+
+です。この関数はラプラス方程式を満たします。
+
+## 線形性
+
+ラプラシアンには、
+
+$$
+\nabla^2(a\phi+b\chi)
+=
+a\nabla^2\phi+b\nabla^2\chi
+$$
+
+という線形性があります。
+
+特に、
+
+$$
+\nabla^2(\phi_2-\phi_1)
+=
+\nabla^2\phi_2-\nabla^2\phi_1
+$$
+
+です。
+
+この性質が、一意性の証明で二つの解の差を考える根拠です。
+
+[問題解説へ戻る](../poisson-equation-uniqueness.qmd#difference-step)

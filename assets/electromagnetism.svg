@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title">
+  <title id="title">電磁気学の磁力線</title>
+  <defs>
+    <linearGradient id="bg" x1="22" x2="220" y1="18" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#edf5ff"/>
+      <stop offset="1" stop-color="#e8e4ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="40" fill="url(#bg)"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M63 82c48-42 103-30 118 13 18 51-46 86-99 52" stroke="#3556a8" stroke-width="7"/>
+    <path d="M54 124c35-37 85-44 118-18 35 28 21 78-28 92" stroke="#3556a8" stroke-width="6" opacity=".75"/>
+    <path d="M62 166c23-20 49-24 79-14" stroke="#3556a8" stroke-width="5" opacity=".65"/>
+  </g>
+  <g fill="#e85252">
+    <circle cx="82" cy="104" r="18"/>
+    <circle cx="158" cy="134" r="18"/>
+  </g>
+  <g fill="#fff" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle">
+    <text x="82" y="113">+</text>
+    <text x="158" y="143">−</text>
+  </g>
+</svg>

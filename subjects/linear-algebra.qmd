@@ -1,0 +1,20 @@
+---
+title: "線型代数"
+listing:
+  contents: "notes/linear-algebra"
+  sort: "date desc"
+  type: default
+  categories: true
+---
+
+## ノートの置き場所
+
+線型代数の `.qmd` は `notes/linear-algebra/` に入れます。
+
+## よく使う見出し
+
+- ベクトル空間
+- 基底と次元
+- 行列と線型写像
+- 固有値と固有ベクトル
+- 対角化

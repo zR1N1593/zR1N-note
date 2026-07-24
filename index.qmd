@@ -1,0 +1,81 @@
+---
+title: "Math & Physics Notes"
+subtitle: "数学と物理の勉強ログ"
+---
+
+ここは、AI が出力した `.qmd` ファイルや、自分で書いた数式ノートを localhost のサイトとして読むための場所です。
+
+## 科目割
+
+```{=html}
+<div class="bubble-grid" aria-label="科目一覧">
+  <a class="subject-bubble linear" href="subjects/linear-algebra.html">
+    <img src="assets/linear-algebra.svg" alt="" />
+    <span class="bubble-title">線型代数</span>
+    <span class="bubble-text">ベクトル空間、行列、線型写像、固有値。</span>
+  </a>
+  <a class="subject-bubble calculus" href="subjects/calculus.html">
+    <img src="assets/calculus.svg" alt="" />
+    <span class="bubble-title">微分積分学</span>
+    <span class="bubble-text">極限、微分、積分、多変数関数。</span>
+  </a>
+  <a class="subject-bubble thermo" href="subjects/thermodynamics.html">
+    <img src="assets/thermodynamics.svg" alt="" />
+    <span class="bubble-title">熱力学</span>
+    <span class="bubble-text">熱、仕事、エントロピー、自由エネルギー。</span>
+  </a>
+  <a class="subject-bubble electro" href="subjects/electromagnetism.html">
+    <img src="assets/electromagnetism.svg" alt="" />
+    <span class="bubble-title">電磁気学</span>
+    <span class="bubble-text">電場、磁場、Maxwell 方程式。</span>
+  </a>
+  <a class="subject-bubble ode" href="subjects/ordinary-differential-equations.html">
+    <img src="assets/ordinary-differential-equations.svg" alt="" />
+    <span class="bubble-title">常微分方程式</span>
+    <span class="bubble-text">1階方程式、線型方程式、振動。</span>
+  </a>
+  <a class="subject-bubble quantum" href="subjects/quantum-mechanics.html">
+    <img src="assets/quantum-mechanics.svg" alt="" />
+    <span class="bubble-title">量子力学</span>
+    <span class="bubble-text">波動関数、演算子、固有状態、測定。</span>
+  </a>
+  <a class="subject-bubble german" href="subjects/german.html">
+    <img src="assets/german.svg" alt="" />
+    <span class="bubble-title">ドイツ語</span>
+    <span class="bubble-text">文法、語彙、発音、読解、作文。</span>
+  </a>
+</div>
+```
+
+## 最近の記事
+
+```{=html}
+<div class="article-bubbles">
+  <a class="article-bubble" href="notes/electromagnetism/poisson-equation-uniqueness.html">
+    <span class="article-subject">電磁気学</span>
+    <span class="article-title">ポアソン方程式の導出と一意性定理</span>
+    <span class="article-description">ガウスの法則からポアソン方程式を導き、境界値問題の一意性を示します。</span>
+  </a>
+  <a class="article-bubble" href="notes/ordinary-differential-equations/harmonic-oscillator.html">
+    <span class="article-subject">常微分方程式</span>
+    <span class="article-title">調和振動子の基本</span>
+    <span class="article-description">ばねの運動方程式から周期運動の一般解を確認します。</span>
+  </a>
+</div>
+```
+
+## 書き方の最小例
+
+本文中の数式は `$E = mc^2$` のように書けます。
+
+独立した数式は次のように書きます。
+
+$$
+\frac{d^2 x}{dt^2} + \omega^2 x = 0
+$$
+
+::: {.callout-tip}
+## 勉強ログのすすめ
+
+「定義」「導出」「直感」「例」「疑問」「次に調べること」を分けて書くと、あとで読み返しやすくなります。
+:::

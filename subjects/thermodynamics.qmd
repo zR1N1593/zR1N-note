@@ -1,0 +1,20 @@
+---
+title: "熱力学"
+listing:
+  contents: "notes/thermodynamics"
+  sort: "date desc"
+  type: default
+  categories: true
+---
+
+## ノートの置き場所
+
+熱力学の `.qmd` は `notes/thermodynamics/` に入れます。
+
+## よく使う見出し
+
+- 状態量
+- 熱と仕事
+- 熱力学第一法則
+- エントロピー
+- 自由エネルギー

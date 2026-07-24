@@ -1,0 +1,20 @@
+---
+title: "量子力学"
+listing:
+  contents: "notes/quantum-mechanics"
+  sort: "date desc"
+  type: default
+  categories: true
+---
+
+## ノートの置き場所
+
+量子力学の `.qmd` は `notes/quantum-mechanics/` に入れます。
+
+## よく使う見出し
+
+- 波動関数
+- Schrödinger 方程式
+- 演算子と固有状態
+- 交換関係
+- 測定と期待値

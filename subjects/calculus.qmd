@@ -1,0 +1,20 @@
+---
+title: "微分積分学"
+listing:
+  contents: "notes/calculus"
+  sort: "date desc"
+  type: default
+  categories: true
+---
+
+## ノートの置き場所
+
+微分積分学の `.qmd` は `notes/calculus/` に入れます。
+
+## よく使う見出し
+
+- 極限
+- 微分
+- 積分
+- 多変数関数
+- 級数

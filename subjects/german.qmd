@@ -1,0 +1,21 @@
+---
+title: "ドイツ語"
+listing:
+  contents: "notes/german"
+  sort: "date desc"
+  type: default
+  categories: true
+---
+
+## ノートの置き場所
+
+ドイツ語の `.qmd` は `notes/german/` に入れます。
+
+## よく使う見出し
+
+- 発音
+- 名詞の性と格変化
+- 動詞の現在人称変化
+- 語順
+- 読解メモ
+- 作文練習

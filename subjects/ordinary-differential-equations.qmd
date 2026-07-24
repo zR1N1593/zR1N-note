@@ -1,0 +1,20 @@
+---
+title: "常微分方程式"
+listing:
+  contents: "notes/ordinary-differential-equations"
+  sort: "date desc"
+  type: default
+  categories: true
+---
+
+## ノートの置き場所
+
+常微分方程式の `.qmd` は `notes/ordinary-differential-equations/` に入れます。
+
+## よく使う見出し
+
+- 変数分離形
+- 1階線型微分方程式
+- 2階線型微分方程式
+- 連立微分方程式
+- 振動方程式

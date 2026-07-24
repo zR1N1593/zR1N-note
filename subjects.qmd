@@ -1,0 +1,45 @@
+---
+title: "Subjects"
+---
+
+## 科目一覧
+
+```{=html}
+<div class="bubble-grid" aria-label="科目一覧">
+  <a class="subject-bubble linear" href="subjects/linear-algebra.html">
+    <img src="assets/linear-algebra.svg" alt="" />
+    <span class="bubble-title">線型代数</span>
+    <span class="bubble-text">ベクトル空間、行列、線型写像、固有値。</span>
+  </a>
+  <a class="subject-bubble calculus" href="subjects/calculus.html">
+    <img src="assets/calculus.svg" alt="" />
+    <span class="bubble-title">微分積分学</span>
+    <span class="bubble-text">極限、微分、積分、多変数関数。</span>
+  </a>
+  <a class="subject-bubble thermo" href="subjects/thermodynamics.html">
+    <img src="assets/thermodynamics.svg" alt="" />
+    <span class="bubble-title">熱力学</span>
+    <span class="bubble-text">熱、仕事、エントロピー、自由エネルギー。</span>
+  </a>
+  <a class="subject-bubble electro" href="subjects/electromagnetism.html">
+    <img src="assets/electromagnetism.svg" alt="" />
+    <span class="bubble-title">電磁気学</span>
+    <span class="bubble-text">電場、磁場、Maxwell 方程式。</span>
+  </a>
+  <a class="subject-bubble ode" href="subjects/ordinary-differential-equations.html">
+    <img src="assets/ordinary-differential-equations.svg" alt="" />
+    <span class="bubble-title">常微分方程式</span>
+    <span class="bubble-text">1階方程式、線型方程式、振動。</span>
+  </a>
+  <a class="subject-bubble quantum" href="subjects/quantum-mechanics.html">
+    <img src="assets/quantum-mechanics.svg" alt="" />
+    <span class="bubble-title">量子力学</span>
+    <span class="bubble-text">波動関数、演算子、固有状態、測定。</span>
+  </a>
+  <a class="subject-bubble german" href="subjects/german.html">
+    <img src="assets/german.svg" alt="" />
+    <span class="bubble-title">ドイツ語</span>
+    <span class="bubble-text">文法、語彙、発音、読解、作文。</span>
+  </a>
+</div>
+```

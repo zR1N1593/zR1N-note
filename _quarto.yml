@@ -1,0 +1,33 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Math & Physics Notes"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: subjects.qmd
+        text: Subjects
+      - href: notes.qmd
+        text: Notes
+      - href: about.qmd
+        text: About
+  page-footer:
+    left: "Built with Quarto"
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    css: styles.css
+    include-after-body: scripts.html
+    toc: true
+    number-sections: true
+    code-copy: true
+    html-math-method: mathjax
+
+execute:
+  freeze: auto

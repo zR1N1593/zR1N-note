@@ -1,0 +1,59 @@
+{
+  "about.qmd": {
+    "about.html": "4a05d501"
+  },
+  "index.qmd": {
+    "index.html": "dde2e041"
+  },
+  "notes/harmonic-oscillator.qmd": {
+    "harmonic-oscillator.html": "68d046bf"
+  },
+  "notes.qmd": {
+    "notes.html": "e5bdb0dc"
+  },
+  "notes/ordinary-differential-equations/harmonic-oscillator.qmd": {
+    "harmonic-oscillator.html": "a41827b7"
+  },
+  "subjects/calculus.qmd": {
+    "calculus.html": "2c24a821"
+  },
+  "subjects/electromagnetism.qmd": {
+    "electromagnetism.html": "35eb1226"
+  },
+  "subjects/linear-algebra.qmd": {
+    "linear-algebra.html": "cbc20b88"
+  },
+  "subjects/ordinary-differential-equations.qmd": {
+    "ordinary-differential-equations.html": "0fcc2b44"
+  },
+  "subjects/thermodynamics.qmd": {
+    "thermodynamics.html": "5cfde576"
+  },
+  "subjects.qmd": {
+    "subjects.html": "179d52f3"
+  },
+  "notes/electromagnetism/index.qmd": {
+    "index.html": "ce316cdf"
+  },
+  "notes/electromagnetism/poisson-equation-uniqueness.qmd": {
+    "poisson-equation-uniqueness.html": "e8350811"
+  },
+  "notes/electromagnetism/theory/boundary-value-problems.qmd": {
+    "boundary-value-problems.html": "a948355a"
+  },
+  "notes/electromagnetism/theory/electrostatic-potential.qmd": {
+    "electrostatic-potential.html": "7a45e4bc"
+  },
+  "notes/electromagnetism/theory/greens-first-identity.qmd": {
+    "greens-first-identity.html": "68d1b884"
+  },
+  "notes/electromagnetism/theory/maxwell-gauss-law.qmd": {
+    "maxwell-gauss-law.html": "f44abb6b"
+  },
+  "notes/electromagnetism/theory/nabla-laplacian.qmd": {
+    "nabla-laplacian.html": "ae5b66c8"
+  },
+  "subjects/german.qmd": {
+    "german.html": "8a814d1c"
+  }
+}

@@ -1,0 +1,11 @@
+---
+title: "Notes"
+listing:
+  contents: "notes/**/*.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+  feed: true
+---
+
+数学・物理のノート一覧です。

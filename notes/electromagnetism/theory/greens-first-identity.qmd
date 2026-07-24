@@ -1,0 +1,198 @@
+---
+title: "グリーンの第一恒等式"
+description: "発散定理からグリーンの第一恒等式を導き、一意性証明での使い方を説明します。"
+toc: true
+number-sections: true
+---
+
+## 恒等式
+
+十分滑らかなスカラー関数 $u,v$ に対し、グリーンの第一恒等式は
+
+$$
+\iiint_V
+\left(
+u\nabla^2v+\nabla u\cdot\nabla v
+\right)dV
+=
+\iint_S
+u\nabla v\cdot d\boldsymbol{S}
+$$
+
+です。
+
+整理すると、
+
+$$
+\boxed{
+\iiint_Vu\nabla^2v\,dV
+=
+\iint_Su\nabla v\cdot d\boldsymbol{S}
+-
+\iiint_V\nabla u\cdot\nabla v\,dV
+}
+$$
+
+となります。
+
+$u=v=\psi$ とすれば、
+
+$$
+\iiint_V\psi\nabla^2\psi\,dV
+=
+\iint_S(\psi\nabla\psi)\cdot d\boldsymbol{S}
+-
+\iiint_V|\nabla\psi|^2\,dV
+$$
+
+です。
+
+## どこから出てくるか
+
+積の発散について、
+
+$$
+\nabla\cdot(u\nabla v)
+=
+\nabla u\cdot\nabla v
++
+u\nabla^2v
+$$
+
+が成立します。
+
+これは一次元の積の微分
+
+$$
+\frac{d}{dx}
+\left(
+u\frac{dv}{dx}
+\right)
+=
+\frac{du}{dx}\frac{dv}{dx}
++
+u\frac{d^2v}{dx^2}
+$$
+
+の三次元版です。
+
+両辺を領域 $V$ で積分すると、
+
+$$
+\iiint_V\nabla\cdot(u\nabla v)\,dV
+=
+\iiint_V
+\left(
+\nabla u\cdot\nabla v
++
+u\nabla^2v
+\right)dV
+$$
+
+です。
+
+左辺へ発散定理を使えば、
+
+$$
+\iint_Su\nabla v\cdot d\boldsymbol{S}
+=
+\iiint_V
+\left(
+\nabla u\cdot\nabla v
++
+u\nabla^2v
+\right)dV
+$$
+
+となり、グリーンの第一恒等式が得られます。
+
+## 一次元の部分積分との対応
+
+一次元の部分積分は、
+
+$$
+\int_a^bu\,v''\,dx
+=
+\left[uv'\right]_a^b
+-
+\int_a^bu'v'\,dx
+$$
+
+です。
+
+対応は次のとおりです。
+
+| 一次元 | 三次元 |
+|---|---|
+| 区間 $[a,b]$ | 領域 $V$ |
+| 端点 $a,b$ | 境界面 $S$ |
+| $v'$ | $\nabla v$ |
+| $v''$ | $\nabla^2v$ |
+| 端点項 $[uv']_a^b$ | 表面積分 |
+
+したがって、グリーンの第一恒等式は「多次元の部分積分」と考えられます。
+
+## 一意性証明で何をしているか
+
+一意性証明では、
+
+$$
+\nabla^2\psi=0
+$$
+
+かつ
+
+$$
+\psi|_S=0
+$$
+
+です。
+
+このため、
+
+- 体積積分 $\int\psi\nabla^2\psi$ は0
+- 境界積分 $\int_S\psi\nabla\psi\cdot d\boldsymbol{S}$ も0
+
+となり、残るのは
+
+$$
+\iiint_V|\nabla\psi|^2\,dV=0
+$$
+
+です。
+
+これは「関数の変化の大きさ」が領域全体で0であることを表します。したがって、$\psi$ は変化せず、定数になります。
+
+## エネルギーとの関係
+
+静電場では、
+
+$$
+\boldsymbol{E}=-\nabla\phi
+$$
+
+なので、
+
+$$
+|\nabla\phi|^2=|\boldsymbol{E}|^2
+$$
+
+です。
+
+電場のエネルギー密度は
+
+$$
+u_E=\frac{\varepsilon_0}{2}|\boldsymbol{E}|^2
+$$
+
+です。
+
+したがって、
+
+$$
+\iiint_V|\nabla\psi|^2\,dV
+$$
+
+は、差のポテンシャルが作る仮想的な電場のエネルギーに対応します。これが0なら、その電場は存在せず、二つの解は同じであると理解できます。
+
+[問題解説へ戻る](../poisson-equation-uniqueness.qmd#green-step)
