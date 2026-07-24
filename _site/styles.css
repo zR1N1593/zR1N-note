@@ -152,6 +152,10 @@ h3 {
   animation-delay: -5.8s;
 }
 
+.subject-bubble:nth-child(8) {
+  animation-delay: -6.6s;
+}
+
 .subject-bubble img {
   width: 86px;
   height: 86px;

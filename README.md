@@ -20,3 +20,4 @@ Quarto で数学・物理の勉強ログを localhost 表示するためのプ�
 - 常微分方程式: `notes/ordinary-differential-equations/`
 - 量子力学: `notes/quantum-mechanics/`
 - ドイツ語: `notes/german/`
+- 韓国語: `notes/korean/`

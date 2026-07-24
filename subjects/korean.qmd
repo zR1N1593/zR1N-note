@@ -1,0 +1,21 @@
+---
+title: "韓国語"
+listing:
+  contents: "notes/korean"
+  sort: "date desc"
+  type: default
+  categories: true
+---
+
+## ノートの置き場所
+
+韓国語の `.qmd` は `notes/korean/` に入れます。
+
+## よく使う見出し
+
+- ハングル
+- 発音変化
+- 助詞
+- 用言の活用
+- 語彙メモ
+- 会話練習
