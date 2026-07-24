@@ -160,7 +160,7 @@
 
  ]]></description>
   <guid>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/</guid>
-  <pubDate>Fri, 24 Jul 2026 08:20:01 GMT</pubDate>
+  <pubDate>Fri, 24 Jul 2026 08:34:43 GMT</pubDate>
 </item>
 <item>
   <title>ポアソン方程式の導出と一意性定理</title>
@@ -484,7 +484,7 @@
 
  ]]></description>
   <guid>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/poisson-equation-uniqueness.html</guid>
-  <pubDate>Fri, 24 Jul 2026 08:20:01 GMT</pubDate>
+  <pubDate>Fri, 24 Jul 2026 08:34:43 GMT</pubDate>
 </item>
 <item>
   <title>境界値問題と一意性定理</title>
@@ -614,7 +614,7 @@
 
  ]]></description>
   <guid>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/theory/boundary-value-problems.html</guid>
-  <pubDate>Fri, 24 Jul 2026 08:20:01 GMT</pubDate>
+  <pubDate>Fri, 24 Jul 2026 08:34:43 GMT</pubDate>
 </item>
 <item>
   <title>静電ポテンシャルと電場</title>
@@ -688,7 +688,7 @@
 
  ]]></description>
   <guid>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/theory/electrostatic-potential.html</guid>
-  <pubDate>Fri, 24 Jul 2026 08:20:01 GMT</pubDate>
+  <pubDate>Fri, 24 Jul 2026 08:34:43 GMT</pubDate>
 </item>
 <item>
   <title>グリーンの第一恒等式</title>
@@ -801,7 +801,7 @@
 
  ]]></description>
   <guid>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/theory/greens-first-identity.html</guid>
-  <pubDate>Fri, 24 Jul 2026 08:20:01 GMT</pubDate>
+  <pubDate>Fri, 24 Jul 2026 08:34:43 GMT</pubDate>
 </item>
 <item>
   <title>ガウスの法則とマクスウェル方程式</title>
@@ -886,7 +886,7 @@
 
  ]]></description>
   <guid>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/theory/maxwell-gauss-law.html</guid>
-  <pubDate>Fri, 24 Jul 2026 08:20:01 GMT</pubDate>
+  <pubDate>Fri, 24 Jul 2026 08:34:43 GMT</pubDate>
 </item>
 <item>
   <title>ナブラ・発散・ラプラシアン</title>
@@ -1017,7 +1017,870 @@
 
  ]]></description>
   <guid>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/theory/nabla-laplacian.html</guid>
-  <pubDate>Fri, 24 Jul 2026 08:20:01 GMT</pubDate>
+  <pubDate>Fri, 24 Jul 2026 08:34:44 GMT</pubDate>
+</item>
+<item>
+  <title>線形代数</title>
+  <link>https://RinMC6226.github.io/zR1N-note/notes/linear-algebra/quarto_linear_algebra_exercise1/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="この単元で学ぶこと" class="level2">
+<h2 class="anchored" data-anchor-id="この単元で学ぶこと">この単元で学ぶこと</h2>
+<p>線形代数では、数の組だけでなく、複素数・多項式・行列・関数なども、共通の規則のもとで「ベクトル」として扱います。</p>
+<p>この単元では、特に次を扱います。</p>
+<ul>
+<li>ベクトル空間の判定</li>
+<li>部分空間の三条件</li>
+<li>一次結合と生成系</li>
+<li>多項式空間</li>
+<li>部分空間の和と直和</li>
+<li>反例を用いた命題の否定</li>
+</ul>
+</section>
+<section id="学習順序" class="level2">
+<h2 class="anchored" data-anchor-id="学習順序">学習順序</h2>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart TD
+  A[ベクトル空間の定義] --&gt; B[部分空間の判定]
+  B --&gt; C[一次結合と生成系]
+  C --&gt; D[多項式空間]
+  B --&gt; E[部分空間の和]
+  E --&gt; F[直和]
+  A --&gt; G[数学基礎理論演習1]
+  B --&gt; G
+  C --&gt; G
+  D --&gt; G
+  F --&gt; G
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+</section>
+<section id="ページ一覧" class="level2">
+<h2 class="anchored" data-anchor-id="ページ一覧">ページ一覧</h2>
+<ol type="1">
+<li><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html">数学基礎理論演習１</a></li>
+<li><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/theory/vector-spaces.html">ベクトル空間の定義と判定</a></li>
+<li><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/theory/subspaces-and-spans.html">部分空間と生成系</a></li>
+<li><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/theory/polynomial-spaces.html">多項式空間</a></li>
+<li><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/theory/sums-and-direct-sums.html">部分空間の和と直和</a></li>
+</ol>
+</section>
+<section id="到達目標" class="level2">
+<h2 class="anchored" data-anchor-id="到達目標">到達目標</h2>
+<ul>
+<li>集合がベクトル空間か判定できる</li>
+<li>部分空間の三条件を使える</li>
+<li>反例を挙げて部分空間でないことを示せる</li>
+<li>パラメータ表示から生成系を求められる</li>
+<li>多項式の条件を係数条件に直せる</li>
+<li>三つ以上の部分空間の直和条件を説明できる</li>
+</ul>
+
+
+</section>
+
+ ]]></description>
+  <guid>https://RinMC6226.github.io/zR1N-note/notes/linear-algebra/quarto_linear_algebra_exercise1/</guid>
+  <pubDate>Fri, 24 Jul 2026 08:34:44 GMT</pubDate>
+</item>
+<item>
+  <title>数学基礎理論演習１</title>
+  <link>https://RinMC6226.github.io/zR1N-note/notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="はじめに" class="level2" data-number="0.1">
+<h2 data-number="0.1" class="anchored" data-anchor-id="はじめに"><span class="header-section-number">0.1</span> はじめに</h2>
+<p>この問題で最も重要なのは、<strong>部分空間の三条件</strong>です。</p>
+<div class="callout callout-style-default callout-tip callout-titled" title="部分空間の三条件">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>部分空間の三条件
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>集合 <img src="https://latex.codecogs.com/png.latex?W"> が部分空間であるか調べるときは、次を確認します。</p>
+<ol type="1">
+<li><img src="https://latex.codecogs.com/png.latex?%5Cboldsymbol%7B0%7D%5Cin%20W"></li>
+<li><img src="https://latex.codecogs.com/png.latex?%5Cboldsymbol%7Bu%7D,%5Cboldsymbol%7Bv%7D%5Cin%20W"> なら <img src="https://latex.codecogs.com/png.latex?%5Cboldsymbol%7Bu%7D+%5Cboldsymbol%7Bv%7D%5Cin%20W"></li>
+<li><img src="https://latex.codecogs.com/png.latex?%5Cboldsymbol%7Bu%7D%5Cin%20W">, <img src="https://latex.codecogs.com/png.latex?c%5Cin%20K"> なら <img src="https://latex.codecogs.com/png.latex?c%5Cboldsymbol%7Bu%7D%5Cin%20W"></li>
+</ol>
+<p>部分空間でないことを示すには、一つでも破れる反例を挙げれば十分です。</p>
+</div>
+</div>
+<p>詳しい理論は次のページにあります。</p>
+<ul>
+<li><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/theory/vector-spaces.html">ベクトル空間の定義と判定</a></li>
+<li><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/theory/subspaces-and-spans.html">部分空間と生成系</a></li>
+<li><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/theory/polynomial-spaces.html">多項式空間</a></li>
+<li><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/theory/sums-and-direct-sums.html">部分空間の和と直和</a></li>
+</ul>
+</section>
+<section id="ベクトル空間か" class="level1" data-number="1">
+<h1 data-number="1"><span class="header-section-number">1</span> [1] ベクトル空間か</h1>
+<section id="mathbbr-上の-mathbbc" class="level2" data-number="1.1">
+<h2 data-number="1.1" class="anchored" data-anchor-id="mathbbr-上の-mathbbc"><span class="header-section-number">1.1</span> (1) <img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BR%7D"> 上の <img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BC%7D"></h2>
+<section id="結論" class="level3" data-number="1.1.1">
+<h3 data-number="1.1.1" class="anchored" data-anchor-id="結論"><span class="header-section-number">1.1.1</span> 結論</h3>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboxed%7B%5Ctext%7B%E3%83%99%E3%82%AF%E3%83%88%E3%83%AB%E7%A9%BA%E9%96%93%E3%81%A7%E3%81%82%E3%82%8B%7D%7D%0A"></p>
+</section>
+<section id="解説" class="level3" data-number="1.1.2">
+<h3 data-number="1.1.2" class="anchored" data-anchor-id="解説"><span class="header-section-number">1.1.2</span> 解説</h3>
+<p>ここでのスカラーは実数、ベクトルは複素数です。</p>
+<p>任意の複素数は</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Az=a+bi%0A"></p>
+<p>と書けます。</p>
+<p>複素数同士を足しても複素数であり、実数倍しても複素数です。</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A(a+bi)+(c+di)%0A=%0A(a+c)+(b+d)i%0A"></p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Ar(a+bi)=ra+rbi%0A%5Cqquad%0A(r%5Cin%5Cmathbb%7BR%7D)%0A"></p>
+<p>また、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Aa+bi=a%5Ccdot1+b%5Ccdot%20i%0A"></p>
+<p>なので、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cmathbb%7BC%7D%0A=%0A%5Coperatorname%7Bspan%7D_%7B%5Cmathbb%7BR%7D%7D%5C%7B1,i%5C%7D%0A"></p>
+<p>です。</p>
+<p>したがって、<img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BC%7D"> は <img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BR%7D"> 上の二次元ベクトル空間です。</p>
+<p><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/theory/vector-spaces.html#mathbbr-上の-mathbbc">スカラー体と次元の説明</a></p>
+<hr>
+</section>
+</section>
+<section id="x2-y20-の実数解全体" class="level2" data-number="1.2">
+<h2 data-number="1.2" class="anchored" data-anchor-id="x2-y20-の実数解全体"><span class="header-section-number">1.2</span> (2) <img src="https://latex.codecogs.com/png.latex?x%5E2-y%5E2=0"> の実数解全体</h2>
+<p>集合を</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AS=%0A%5C%7B(x,y)%5Cin%5Cmathbb%7BR%7D%5E2%0A%5Cmid%0Ax%5E2-y%5E2=0%5C%7D%0A"></p>
+<p>とします。</p>
+<p>まず因数分解すると、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Ax%5E2-y%5E2=(x-y)(x+y)%0A"></p>
+<p>なので、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Ax=y%0A%5Cquad%5Ctext%7B%E3%81%BE%E3%81%9F%E3%81%AF%7D%5Cquad%0Ax=-y%0A"></p>
+<p>です。</p>
+<p>つまり、この集合は二本の直線</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Ay=x,%5Cqquad%20y=-x%0A"></p>
+<p>の和集合です。</p>
+<p>加法について調べます。</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A(1,1)%5Cin%20S,%0A%5Cqquad%0A(1,-1)%5Cin%20S%0A"></p>
+<p>ですが、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A(1,1)+(1,-1)=(2,0)%0A"></p>
+<p>であり、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A2%5E2-0%5E2=4%5Cneq0%0A"></p>
+<p>なので、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A(2,0)%5Cnotin%20S%0A"></p>
+<p>です。</p>
+<p>したがって、加法について閉じていません。</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboxed%7B%5Ctext%7B%E3%83%99%E3%82%AF%E3%83%88%E3%83%AB%E7%A9%BA%E9%96%93%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%84%7D%7D%0A"></p>
+<hr>
+</section>
+<section id="xyzleq1-の実数解全体" class="level2" data-number="1.3">
+<h2 data-number="1.3" class="anchored" data-anchor-id="xyzleq1-の実数解全体"><span class="header-section-number">1.3</span> (3) <img src="https://latex.codecogs.com/png.latex?x+y+z%5Cleq1"> の実数解全体</h2>
+<p>集合を</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AS=%0A%5C%7B(x,y,z)%5Cin%5Cmathbb%7BR%7D%5E3%0A%5Cmid%0Ax+y+z%5Cleq1%5C%7D%0A"></p>
+<p>とします。</p>
+<p>例えば、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A(1,0,0)%5Cin%20S%0A"></p>
+<p>です。</p>
+<p>しかし2倍すると、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A2(1,0,0)=(2,0,0)%0A"></p>
+<p>であり、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A2+0+0=2%3E1%0A"></p>
+<p>なので、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A(2,0,0)%5Cnotin%20S%0A"></p>
+<p>です。</p>
+<p>したがって、スカラー倍について閉じていません。</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboxed%7B%5Ctext%7B%E3%83%99%E3%82%AF%E3%83%88%E3%83%AB%E7%A9%BA%E9%96%93%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%84%7D%7D%0A"></p>
+</section>
+</section>
+<section id="部分空間か生成系" class="level1" data-number="2">
+<h1 data-number="2"><span class="header-section-number">2</span> [2] 部分空間か・生成系</h1>
+<section id="section" class="level2" data-number="2.1">
+<h2 data-number="2.1" class="anchored" data-anchor-id="section"><span class="header-section-number">2.1</span> (1)</h2>
+<p><img src="https://latex.codecogs.com/png.latex?%0AW=%0A%5C%7B%5Cboldsymbol%7Bx%7D%5Cin%5Cmathbb%7BR%7D%5E3%0A%5Cmid%0Ax_1x_2=0%5C%7D%0A"></p>
+<p>条件</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Ax_1x_2=0%0A"></p>
+<p>は、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Ax_1=0%0A%5Cquad%5Ctext%7B%E3%81%BE%E3%81%9F%E3%81%AF%7D%5Cquad%0Ax_2=0%0A"></p>
+<p>という意味です。</p>
+<p>つまり二つの平面の和集合です。</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7Bu%7D=(1,0,0)%5Cin%20W,%0A%5Cqquad%0A%5Cboldsymbol%7Bv%7D=(0,1,0)%5Cin%20W%0A"></p>
+<p>ですが、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7Bu%7D+%5Cboldsymbol%7Bv%7D%0A=%0A(1,1,0)%0A"></p>
+<p>について、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Ax_1x_2=1%5Cneq0%0A"></p>
+<p>です。</p>
+<p>したがって、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboxed%7BW%5Ctext%7B%E3%81%AF%E9%83%A8%E5%88%86%E7%A9%BA%E9%96%93%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%84%7D%7D%0A"></p>
+<p>です。</p>
+<hr>
+</section>
+<section id="section-1" class="level2" data-number="2.2">
+<h2 data-number="2.2" class="anchored" data-anchor-id="section-1"><span class="header-section-number">2.2</span> (2)</h2>
+<p><img src="https://latex.codecogs.com/png.latex?%0AW=%0A%5Cleft%5C%7B%0A%5Cbegin%7Bbmatrix%7D%0A5x%5C%5C%0A2y%5C%5C%0A-x+3y%0A%5Cend%7Bbmatrix%7D%0A%5C;%5Cmiddle%7C%5C;%0Ax,y%5Cin%5Cmathbb%7BR%7D%0A%5Cright%5C%7D%0A"></p>
+<p>パラメータごとに分けます。</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cbegin%7Bbmatrix%7D%0A5x%5C%5C%0A2y%5C%5C%0A-x+3y%0A%5Cend%7Bbmatrix%7D%0A=%0Ax%0A%5Cbegin%7Bbmatrix%7D%0A5%5C%5C%0A0%5C%5C%0A-1%0A%5Cend%7Bbmatrix%7D%0A+%0Ay%0A%5Cbegin%7Bbmatrix%7D%0A0%5C%5C%0A2%5C%5C%0A3%0A%5Cend%7Bbmatrix%7D%0A"></p>
+<p>したがって、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AW%0A=%0A%5Coperatorname%7Bspan%7D%0A%5Cleft%5C%7B%0A%5Cbegin%7Bbmatrix%7D%0A5%5C%5C0%5C%5C-1%0A%5Cend%7Bbmatrix%7D,%0A%5Cbegin%7Bbmatrix%7D%0A0%5C%5C2%5C%5C3%0A%5Cend%7Bbmatrix%7D%0A%5Cright%5C%7D%0A"></p>
+<p>です。</p>
+<p>一次結合全体は必ず部分空間なので、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboxed%7BW%5Ctext%7B%E3%81%AF%E9%83%A8%E5%88%86%E7%A9%BA%E9%96%93%E3%81%A7%E3%81%82%E3%82%8B%7D%7D%0A"></p>
+<p>です。</p>
+<p>生成するベクトルは、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboxed%7B%0A%5Cbegin%7Bbmatrix%7D%0A5%5C%5C0%5C%5C-1%0A%5Cend%7Bbmatrix%7D,%0A%5Cquad%0A%5Cbegin%7Bbmatrix%7D%0A0%5C%5C2%5C%5C3%0A%5Cend%7Bbmatrix%7D%0A%7D%0A"></p>
+<p>です。</p>
+<p>さらに、この二本は一次独立なので基底でもあり、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cdim%20W=2%0A"></p>
+<p>です。</p>
+<p><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/theory/subspaces-and-spans.html#パラメータ表示から生成系を求める">パラメータ表示と生成系</a></p>
+<hr>
+</section>
+<section id="section-2" class="level2" data-number="2.3">
+<h2 data-number="2.3" class="anchored" data-anchor-id="section-2"><span class="header-section-number">2.3</span> (3)</h2>
+<p><img src="https://latex.codecogs.com/png.latex?%0AW=%0A%5C%7Bf%5Cin%5Cmathbb%7BR%7D%5Bx%5D_3%0A%5Cmid%0Af(1)=0%5C%7D%0A"></p>
+<section id="部分空間の確認" class="level3" data-number="2.3.1">
+<h3 data-number="2.3.1" class="anchored" data-anchor-id="部分空間の確認"><span class="header-section-number">2.3.1</span> 部分空間の確認</h3>
+<p>零多項式は</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A0(1)=0%0A"></p>
+<p>を満たします。</p>
+<p>また、<img src="https://latex.codecogs.com/png.latex?f,g%5Cin%20W"> とすると、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Af(1)=g(1)=0%0A"></p>
+<p>です。</p>
+<p>任意の <img src="https://latex.codecogs.com/png.latex?a,b%5Cin%5Cmathbb%7BR%7D"> に対し、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A(af+bg)(1)%0A=%0Aaf(1)+bg(1)%0A=0%0A"></p>
+<p>なので、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Aaf+bg%5Cin%20W%0A"></p>
+<p>です。</p>
+<p>したがって、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboxed%7BW%5Ctext%7B%E3%81%AF%E9%83%A8%E5%88%86%E7%A9%BA%E9%96%93%E3%81%A7%E3%81%82%E3%82%8B%7D%7D%0A"></p>
+<p>です。</p>
+</section>
+<section id="生成系" class="level3" data-number="2.3.2">
+<h3 data-number="2.3.2" class="anchored" data-anchor-id="生成系"><span class="header-section-number">2.3.2</span> 生成系</h3>
+<p><img src="https://latex.codecogs.com/png.latex?f(1)=0"> なので、因数定理より、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Af(x)=(x-1)(a+bx+cx%5E2)%0A"></p>
+<p>と書けます。</p>
+<p>したがって、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Af(x)%0A=%0Aa(x-1)%0A+%0Ab(x%5E2-x)%0A+%0Ac(x%5E3-x%5E2)%0A"></p>
+<p>です。</p>
+<p>よって、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AW%0A=%0A%5Coperatorname%7Bspan%7D%0A%5C%7Bx-1,%5C%20x%5E2-x,%5C%20x%5E3-x%5E2%5C%7D%0A"></p>
+<p>です。</p>
+<p>生成するベクトルは、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboxed%7Bx-1,%5Cquad%20x%5E2-x,%5Cquad%20x%5E3-x%5E2%7D%0A"></p>
+<p>です。</p>
+<p>これらは一次独立なので基底でもあり、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cdim%20W=3%0A"></p>
+<p>です。</p>
+<p><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/theory/polynomial-spaces.html#条件-f10">多項式空間の詳しい説明</a></p>
+<hr>
+</section>
+</section>
+<section id="section-3" class="level2" data-number="2.4">
+<h2 data-number="2.4" class="anchored" data-anchor-id="section-3"><span class="header-section-number">2.4</span> (4)</h2>
+<p><img src="https://latex.codecogs.com/png.latex?%0AW=%0A%5C%7Bf%5Cin%5Cmathbb%7BR%7D%5Bx%5D_4%0A%5Cmid%0Af(x)-f(0)%5Ctext%7B%E3%81%AF%7Dx%5E2%5Ctext%7B%E3%81%A7%E5%89%B2%E3%82%8A%E5%88%87%E3%82%8C%E3%82%8B%7D%5C%7D%0A"></p>
+<p>一般の多項式を</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Af(x)%0A=%0Aa_0+a_1x+a_2x%5E2+a_3x%5E3+a_4x%5E4%0A"></p>
+<p>とします。</p>
+<p>このとき、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Af(0)=a_0%0A"></p>
+<p>なので、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Af(x)-f(0)%0A=%0Aa_1x+a_2x%5E2+a_3x%5E3+a_4x%5E4%0A"></p>
+<p>です。</p>
+<p>これが <img src="https://latex.codecogs.com/png.latex?x%5E2"> で割り切れるためには、<img src="https://latex.codecogs.com/png.latex?x"> の一次の項がなくなればよいので、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Aa_1=0%0A"></p>
+<p>です。</p>
+<p>したがって、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Af(x)%0A=%0Aa_0+a_2x%5E2+a_3x%5E3+a_4x%5E4%0A"></p>
+<p>であり、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AW%0A=%0A%5Coperatorname%7Bspan%7D%0A%5C%7B1,x%5E2,x%5E3,x%5E4%5C%7D%0A"></p>
+<p>です。</p>
+<p>よって、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboxed%7BW%5Ctext%7B%E3%81%AF%E9%83%A8%E5%88%86%E7%A9%BA%E9%96%93%E3%81%A7%E3%81%82%E3%82%8B%7D%7D%0A"></p>
+<p>であり、生成するベクトルは</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboxed%7B1,%5Cquad%20x%5E2,%5Cquad%20x%5E3,%5Cquad%20x%5E4%7D%0A"></p>
+<p>です。</p>
+<p>これらは基底でもあり、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cdim%20W=4%0A"></p>
+<p>です。</p>
+</section>
+</section>
+<section id="命題の真偽" class="level1" data-number="3">
+<h1 data-number="3"><span class="header-section-number">3</span> [3] 命題の真偽</h1>
+<section id="section-4" class="level2" data-number="3.1">
+<h2 data-number="3.1" class="anchored" data-anchor-id="section-4"><span class="header-section-number">3.1</span> (1)</h2>
+<blockquote class="blockquote">
+<p><img src="https://latex.codecogs.com/png.latex?W_1,W_2"> が <img src="https://latex.codecogs.com/png.latex?V"> の部分空間なら、<img src="https://latex.codecogs.com/png.latex?W_1%5Ccup%20W_2"> も部分空間である。</p>
+</blockquote>
+<section id="結論-1" class="level3" data-number="3.1.1">
+<h3 data-number="3.1.1" class="anchored" data-anchor-id="結論-1"><span class="header-section-number">3.1.1</span> 結論</h3>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboxed%7B%5Ctext%7B%E8%AA%A4%E3%82%8A%7D%7D%0A"></p>
+</section>
+<section id="反例" class="level3" data-number="3.1.2">
+<h3 data-number="3.1.2" class="anchored" data-anchor-id="反例"><span class="header-section-number">3.1.2</span> 反例</h3>
+<p><img src="https://latex.codecogs.com/png.latex?V=%5Cmathbb%7BR%7D%5E2"> とし、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AW_1=%5Coperatorname%7Bspan%7D%5C%7B(1,0)%5C%7D,%0A%5Cqquad%0AW_2=%5Coperatorname%7Bspan%7D%5C%7B(0,1)%5C%7D%0A"></p>
+<p>とします。</p>
+<p>すると、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A(1,0)%5Cin%20W_1%5Ccup%20W_2,%0A%5Cqquad%0A(0,1)%5Cin%20W_1%5Ccup%20W_2%0A"></p>
+<p>ですが、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A(1,0)+(0,1)=(1,1)%0A"></p>
+<p>は <img src="https://latex.codecogs.com/png.latex?W_1"> にも <img src="https://latex.codecogs.com/png.latex?W_2"> にも入りません。</p>
+<p>したがって、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AW_1%5Ccup%20W_2%0A"></p>
+<p>は加法について閉じておらず、部分空間ではありません。</p>
+<div class="callout callout-style-default callout-note callout-titled" title="例外">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>例外
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><img src="https://latex.codecogs.com/png.latex?W_1%5Csubset%20W_2"> または <img src="https://latex.codecogs.com/png.latex?W_2%5Csubset%20W_1"> なら、和集合は大きい方の部分空間に等しいので、部分空間になります。</p>
+</div>
+</div>
+<p><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/theory/sums-and-direct-sums.html#和集合との違い">和集合と部分空間の和</a></p>
+<hr>
+</section>
+</section>
+<section id="section-5" class="level2" data-number="3.2">
+<h2 data-number="3.2" class="anchored" data-anchor-id="section-5"><span class="header-section-number">3.2</span> (2)</h2>
+<blockquote class="blockquote">
+<p><img src="https://latex.codecogs.com/png.latex?V=W_1+W_2+W_3"> であり、各二つの共通部分が <img src="https://latex.codecogs.com/png.latex?%5C%7B%5Cboldsymbol%7B0%7D%5C%7D"> なら、 <img src="https://latex.codecogs.com/png.latex?V=W_1%5Coplus%20W_2%5Coplus%20W_3"> である。</p>
+</blockquote>
+<section id="結論-2" class="level3" data-number="3.2.1">
+<h3 data-number="3.2.1" class="anchored" data-anchor-id="結論-2"><span class="header-section-number">3.2.1</span> 結論</h3>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboxed%7B%5Ctext%7B%E8%AA%A4%E3%82%8A%7D%7D%0A"></p>
+</section>
+<section id="反例-1" class="level3" data-number="3.2.2">
+<h3 data-number="3.2.2" class="anchored" data-anchor-id="反例-1"><span class="header-section-number">3.2.2</span> 反例</h3>
+<p><img src="https://latex.codecogs.com/png.latex?V=%5Cmathbb%7BR%7D%5E2"> とし、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AW_1=%5Coperatorname%7Bspan%7D%5C%7B(1,0)%5C%7D,%0A"></p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AW_2=%5Coperatorname%7Bspan%7D%5C%7B(0,1)%5C%7D,%0A"></p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AW_3=%5Coperatorname%7Bspan%7D%5C%7B(1,1)%5C%7D%0A"></p>
+<p>とします。</p>
+<p>異なる二本の直線同士は原点でしか交わらないので、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AW_1%5Ccap%20W_2%0A=%0AW_2%5Ccap%20W_3%0A=%0AW_1%5Ccap%20W_3%0A=%0A%5C%7B%5Cboldsymbol%7B0%7D%5C%7D%0A"></p>
+<p>です。</p>
+<p>また、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AW_1+W_2=%5Cmathbb%7BR%7D%5E2%0A"></p>
+<p>なので、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AV=W_1+W_2+W_3%0A"></p>
+<p>も成立します。</p>
+<p>しかし、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A(1,0)+(0,1)+(-1,-1)=(0,0)%0A"></p>
+<p>です。</p>
+<p>ここで、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A(1,0)%5Cin%20W_1,%0A%5Cqquad%0A(0,1)%5Cin%20W_2,%0A%5Cqquad%0A(-1,-1)%5Cin%20W_3%0A"></p>
+<p>であり、三つとも零ベクトルではありません。</p>
+<p>したがって、零ベクトルの表し方が一意ではなく、直和ではありません。</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboxed%7B%0AV%5Cneq%20W_1%5Coplus%20W_2%5Coplus%20W_3%0A%7D%0A"></p>
+<p>三つ以上の場合、各二つの共通部分が0であるだけでは不十分です。</p>
+<p>必要なのは、例えば</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AW_1%5Ccap(W_2+W_3)=%5C%7B%5Cboldsymbol%7B0%7D%5C%7D%0A"></p>
+<p>のような、より強い条件です。</p>
+<p><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/theory/sums-and-direct-sums.html#三つの部分空間の直和">三つの部分空間の直和</a></p>
+<hr>
+</section>
+</section>
+<section id="section-6" class="level2" data-number="3.3">
+<h2 data-number="3.3" class="anchored" data-anchor-id="section-6"><span class="header-section-number">3.3</span> (3)</h2>
+<blockquote class="blockquote">
+<p><img src="https://latex.codecogs.com/png.latex?W"> は <img src="https://latex.codecogs.com/png.latex?V"> の零部分空間でも全体でもない部分空間とする。 <img src="https://latex.codecogs.com/png.latex?X=V%5Csetminus%20W"> としたとき、<img src="https://latex.codecogs.com/png.latex?X%5Ccup%5C%7B%5Cboldsymbol%7B0%7D%5C%7D"> は部分空間にならない。</p>
+</blockquote>
+<section id="結論-3" class="level3" data-number="3.3.1">
+<h3 data-number="3.3.1" class="anchored" data-anchor-id="結論-3"><span class="header-section-number">3.3.1</span> 結論</h3>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboxed%7B%5Ctext%7B%E6%AD%A3%E3%81%97%E3%81%84%7D%7D%0A"></p>
+</section>
+<section id="証明" class="level3" data-number="3.3.2">
+<h3 data-number="3.3.2" class="anchored" data-anchor-id="証明"><span class="header-section-number">3.3.2</span> 証明</h3>
+<p><img src="https://latex.codecogs.com/png.latex?W%5Cneq%5C%7B%5Cboldsymbol%7B0%7D%5C%7D"> なので、零でないベクトル</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7Bw%7D%5Cin%20W%0A"></p>
+<p>を取れます。</p>
+<p>また、<img src="https://latex.codecogs.com/png.latex?W%5Cneq%20V"> なので、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7Bx%7D%5Cin%20V%5Csetminus%20W=X%0A"></p>
+<p>を取れます。</p>
+<p>まず、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7Bx%7D+%5Cboldsymbol%7Bw%7D%5Cnotin%20W%0A"></p>
+<p>です。</p>
+<p>もし <img src="https://latex.codecogs.com/png.latex?%5Cboldsymbol%7Bx%7D+%5Cboldsymbol%7Bw%7D%5Cin%20W"> なら、<img src="https://latex.codecogs.com/png.latex?W"> は部分空間なので、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A(%5Cboldsymbol%7Bx%7D+%5Cboldsymbol%7Bw%7D)-%5Cboldsymbol%7Bw%7D%0A=%0A%5Cboldsymbol%7Bx%7D%0A"></p>
+<p>も <img src="https://latex.codecogs.com/png.latex?W"> に入ることになり、<img src="https://latex.codecogs.com/png.latex?%5Cboldsymbol%7Bx%7D%5Cnotin%20W"> に矛盾します。</p>
+<p>したがって、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7Bx%7D+%5Cboldsymbol%7Bw%7D%5Cin%20X%0A"></p>
+<p>です。</p>
+<p>また、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A-%5Cboldsymbol%7Bx%7D%5Cin%20X%0A"></p>
+<p>です。</p>
+<p>なぜなら、もし <img src="https://latex.codecogs.com/png.latex?-%5Cboldsymbol%7Bx%7D%5Cin%20W"> なら、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7Bx%7D=-1(-%5Cboldsymbol%7Bx%7D)%5Cin%20W%0A"></p>
+<p>となり矛盾するからです。</p>
+<p>ここで、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7Bu%7D%0A=%0A%5Cboldsymbol%7Bx%7D+%5Cboldsymbol%7Bw%7D%5Cin%20X,%0A%5Cqquad%0A%5Cboldsymbol%7Bv%7D%0A=%0A-%5Cboldsymbol%7Bx%7D%5Cin%20X%0A"></p>
+<p>とすると、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7Bu%7D+%5Cboldsymbol%7Bv%7D%0A=%0A(%5Cboldsymbol%7Bx%7D+%5Cboldsymbol%7Bw%7D)-%5Cboldsymbol%7Bx%7D%0A=%0A%5Cboldsymbol%7Bw%7D%0A"></p>
+<p>です。</p>
+<p><img src="https://latex.codecogs.com/png.latex?%5Cboldsymbol%7Bw%7D"> は零ではなく <img src="https://latex.codecogs.com/png.latex?W"> に属するため、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7Bw%7D%5Cnotin%20X%5Ccup%5C%7B%5Cboldsymbol%7B0%7D%5C%7D%0A"></p>
+<p>です。</p>
+<p>したがって、<img src="https://latex.codecogs.com/png.latex?X%5Ccup%5C%7B%5Cboldsymbol%7B0%7D%5C%7D"> は加法について閉じていません。</p>
+<p>よって、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboxed%7B%0AX%5Ccup%5C%7B%5Cboldsymbol%7B0%7D%5C%7D%0A%5Ctext%7B%E3%81%AF%E9%83%A8%E5%88%86%E7%A9%BA%E9%96%93%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%84%7D%0A%7D%0A"></p>
+<p>です。</p>
+</section>
+<section id="具体例" class="level3" data-number="3.3.3">
+<h3 data-number="3.3.3" class="anchored" data-anchor-id="具体例"><span class="header-section-number">3.3.3</span> 具体例</h3>
+<p><img src="https://latex.codecogs.com/png.latex?V=%5Cmathbb%7BR%7D%5E2">、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AW=%5Coperatorname%7Bspan%7D%5C%7B(1,0)%5C%7D%0A"></p>
+<p>とすると、<img src="https://latex.codecogs.com/png.latex?W"> は <img src="https://latex.codecogs.com/png.latex?x"> 軸です。</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A(0,1)%5Cin%20X,%0A%5Cqquad%0A(1,-1)%5Cin%20X%0A"></p>
+<p>ですが、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A(0,1)+(1,-1)=(1,0)%5Cin%20W%0A"></p>
+<p>であり、零ベクトルではありません。</p>
+<p>したがって、加法について閉じていません。</p>
+</section>
+</section>
+</section>
+<section id="まとめ" class="level1" data-number="4">
+<h1 data-number="4"><span class="header-section-number">4</span> まとめ</h1>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>問題</th>
+<th>結論</th>
+<th>理由</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="1">1</a></td>
+<td>ベクトル空間</td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BC%7D=%5Coperatorname%7Bspan%7D_%7B%5Cmathbb%7BR%7D%7D%5C%7B1,i%5C%7D"></td>
+</tr>
+<tr class="even">
+<td><a href="2">1</a></td>
+<td>ベクトル空間でない</td>
+<td>加法で閉じない</td>
+</tr>
+<tr class="odd">
+<td><a href="3">1</a></td>
+<td>ベクトル空間でない</td>
+<td>スカラー倍で閉じない</td>
+</tr>
+<tr class="even">
+<td><a href="1">2</a></td>
+<td>部分空間でない</td>
+<td>加法で閉じない</td>
+</tr>
+<tr class="odd">
+<td><a href="2">2</a></td>
+<td>部分空間</td>
+<td>二本のベクトルの一次結合全体</td>
+</tr>
+<tr class="even">
+<td><a href="3">2</a></td>
+<td>部分空間</td>
+<td><img src="https://latex.codecogs.com/png.latex?f(1)=0"> は線形条件</td>
+</tr>
+<tr class="odd">
+<td><a href="4">2</a></td>
+<td>部分空間</td>
+<td><img src="https://latex.codecogs.com/png.latex?x"> の係数が0という線形条件</td>
+</tr>
+<tr class="even">
+<td><a href="1">3</a></td>
+<td>誤り</td>
+<td>二本の軸の和集合</td>
+</tr>
+<tr class="odd">
+<td><a href="2">3</a></td>
+<td>誤り</td>
+<td>ペアごとの共通部分が0だけでは不足</td>
+</tr>
+<tr class="even">
+<td><a href="3">3</a></td>
+<td>正しい</td>
+<td>加法の閉性が必ず破れる</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="自力で解くための確認表" class="level1" data-number="5">
+<h1 data-number="5"><span class="header-section-number">5</span> 自力で解くための確認表</h1>
+<section id="ベクトル空間部分空間" class="level2" data-number="5.1">
+<h2 data-number="5.1" class="anchored" data-anchor-id="ベクトル空間部分空間"><span class="header-section-number">5.1</span> ベクトル空間・部分空間</h2>
+<ol type="1">
+<li>零ベクトルが入るか</li>
+<li>加法で閉じているか</li>
+<li>スカラー倍で閉じているか</li>
+</ol>
+</section>
+<section id="パラメータ表示" class="level2" data-number="5.2">
+<h2 data-number="5.2" class="anchored" data-anchor-id="パラメータ表示"><span class="header-section-number">5.2</span> パラメータ表示</h2>
+<p><img src="https://latex.codecogs.com/png.latex?%0Ax%5Cboldsymbol%7Bv%7D_1+y%5Cboldsymbol%7Bv%7D_2+%5Ccdots%0A"></p>
+<p>の形に分解します。</p>
+</section>
+<section id="多項式" class="level2" data-number="5.3">
+<h2 data-number="5.3" class="anchored" data-anchor-id="多項式"><span class="header-section-number">5.3</span> 多項式</h2>
+<p>一般形</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Af(x)=a_0+a_1x+%5Ccdots+a_nx%5En%0A"></p>
+<p>を書き、条件を係数条件へ変換します。</p>
+</section>
+<section id="直和" class="level2" data-number="5.4">
+<h2 data-number="5.4" class="anchored" data-anchor-id="直和"><span class="header-section-number">5.4</span> 直和</h2>
+<p>三つ以上の場合は、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7Bw%7D_1+%5Ccdots+%5Cboldsymbol%7Bw%7D_k=%5Cboldsymbol%7B0%7D%0A"></p>
+<p>から各 <img src="https://latex.codecogs.com/png.latex?%5Cboldsymbol%7Bw%7D_i=%5Cboldsymbol%7B0%7D"> が言えるか確認します。</p>
+
+
+</section>
+</section>
+
+ ]]></description>
+  <guid>https://RinMC6226.github.io/zR1N-note/notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html</guid>
+  <pubDate>Fri, 24 Jul 2026 08:34:44 GMT</pubDate>
+</item>
+<item>
+  <title>多項式空間</title>
+  <link>https://RinMC6226.github.io/zR1N-note/notes/linear-algebra/quarto_linear_algebra_exercise1/theory/polynomial-spaces.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="mathbbrx_nとは" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="mathbbrx_nとは"><span class="header-section-number">1</span> <img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BR%7D%5Bx%5D_n">とは</h2>
+<p><img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BR%7D%5Bx%5D_n"> は、次数が <img src="https://latex.codecogs.com/png.latex?n"> 以下の実係数多項式全体です。</p>
+<p>例えば、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cmathbb%7BR%7D%5Bx%5D_3%0A=%0A%5C%7Ba+bx+cx%5E2+dx%5E3%5Cmid%20a,b,c,d%5Cin%5Cmathbb%7BR%7D%5C%7D%0A"></p>
+<p>です。</p>
+<p>標準基底は</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5C%7B1,x,x%5E2,x%5E3%5C%7D%0A"></p>
+<p>なので、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cdim%5Cmathbb%7BR%7D%5Bx%5D_3=4%0A"></p>
+<p>です。</p>
+</section>
+<section id="条件-f10" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="条件-f10"><span class="header-section-number">2</span> 条件 <img src="https://latex.codecogs.com/png.latex?f(1)=0"></h2>
+<p>因数定理より、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Af(1)=0%0A"></p>
+<p>であることと、<img src="https://latex.codecogs.com/png.latex?f(x)"> が <img src="https://latex.codecogs.com/png.latex?x-1"> で割り切れることは同値です。</p>
+<p><img src="https://latex.codecogs.com/png.latex?f%5Cin%5Cmathbb%7BR%7D%5Bx%5D_3"> なら、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Af(x)=(x-1)(a+bx+cx%5E2)%0A"></p>
+<p>と書けます。</p>
+<p>したがって、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AW%0A=%0A%5Coperatorname%7Bspan%7D%0A%5C%7Bx-1,%5C%20x(x-1),%5C%20x%5E2(x-1)%5C%7D%0A"></p>
+<p>です。</p>
+<p>展開すると、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AW%0A=%0A%5Coperatorname%7Bspan%7D%0A%5C%7Bx-1,%5C%20x%5E2-x,%5C%20x%5E3-x%5E2%5C%7D%0A"></p>
+<p>です。</p>
+</section>
+<section id="条件fx-f0がx2で割り切れる" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="条件fx-f0がx2で割り切れる"><span class="header-section-number">3</span> 条件「<img src="https://latex.codecogs.com/png.latex?f(x)-f(0)">が<img src="https://latex.codecogs.com/png.latex?x%5E2">で割り切れる」</h2>
+<p>一般に、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Af(x)%0A=%0Aa_0+a_1x+a_2x%5E2+a_3x%5E3+a_4x%5E4%0A"></p>
+<p>と書けます。</p>
+<p>このとき、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Af(0)=a_0%0A"></p>
+<p>なので、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Af(x)-f(0)%0A=%0Aa_1x+a_2x%5E2+a_3x%5E3+a_4x%5E4%0A"></p>
+<p>です。</p>
+<p>これが <img src="https://latex.codecogs.com/png.latex?x%5E2"> で割り切れるためには、一次の項が消えればよいので、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Aa_1=0%0A"></p>
+<p>です。</p>
+<p>したがって、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Af(x)%0A=%0Aa_0+a_2x%5E2+a_3x%5E3+a_4x%5E4%0A"></p>
+<p>であり、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AW%0A=%0A%5Coperatorname%7Bspan%7D%0A%5C%7B1,x%5E2,x%5E3,x%5E4%5C%7D%0A"></p>
+<p>です。</p>
+</section>
+<section id="線形写像の核として見る" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="線形写像の核として見る"><span class="header-section-number">4</span> 線形写像の核として見る</h2>
+<p>写像</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AT:%5Cmathbb%7BR%7D%5Bx%5D_3%5Cto%5Cmathbb%7BR%7D,%0A%5Cqquad%0AT(f)=f(1)%0A"></p>
+<p>は線形写像です。</p>
+<p>条件 <img src="https://latex.codecogs.com/png.latex?f(1)=0"> を満たす多項式全体は、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cker%20T%0A"></p>
+<p>です。</p>
+<p>線形写像の核は必ず部分空間なので、この見方でも部分空間であることが分かります。</p>
+<p><a href="../../../../notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html">演習ページへ戻る</a></p>
+
+
+</section>
+
+ ]]></description>
+  <guid>https://RinMC6226.github.io/zR1N-note/notes/linear-algebra/quarto_linear_algebra_exercise1/theory/polynomial-spaces.html</guid>
+  <pubDate>Fri, 24 Jul 2026 08:34:44 GMT</pubDate>
+</item>
+<item>
+  <title>部分空間と生成系</title>
+  <link>https://RinMC6226.github.io/zR1N-note/notes/linear-algebra/quarto_linear_algebra_exercise1/theory/subspaces-and-spans.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="部分空間の三条件" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="部分空間の三条件"><span class="header-section-number">1</span> 部分空間の三条件</h2>
+<p><img src="https://latex.codecogs.com/png.latex?V"> をベクトル空間、<img src="https://latex.codecogs.com/png.latex?W%5Csubset%20V"> とします。</p>
+<p><img src="https://latex.codecogs.com/png.latex?W"> が <img src="https://latex.codecogs.com/png.latex?V"> の部分空間であるためには、次の三条件が必要です。</p>
+<ol type="1">
+<li><img src="https://latex.codecogs.com/png.latex?%5Cboldsymbol%7B0%7D%5Cin%20W"></li>
+<li><img src="https://latex.codecogs.com/png.latex?%5Cboldsymbol%7Bu%7D,%5Cboldsymbol%7Bv%7D%5Cin%20W"> なら <img src="https://latex.codecogs.com/png.latex?%5Cboldsymbol%7Bu%7D+%5Cboldsymbol%7Bv%7D%5Cin%20W"></li>
+<li><img src="https://latex.codecogs.com/png.latex?%5Cboldsymbol%7Bu%7D%5Cin%20W">, <img src="https://latex.codecogs.com/png.latex?c%5Cin%20K"> なら <img src="https://latex.codecogs.com/png.latex?c%5Cboldsymbol%7Bu%7D%5Cin%20W"></li>
+</ol>
+<p>二つ目と三つ目をまとめて、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7Bu%7D,%5Cboldsymbol%7Bv%7D%5Cin%20W,%5Cquad%0Aa,b%5Cin%20K%0A%5CLongrightarrow%0Aa%5Cboldsymbol%7Bu%7D+b%5Cboldsymbol%7Bv%7D%5Cin%20W%0A"></p>
+<p>と確認しても構いません。</p>
+</section>
+<section id="部分空間でないことを示すには" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="部分空間でないことを示すには"><span class="header-section-number">2</span> 部分空間でないことを示すには</h2>
+<p>三条件のうち、一つでも破れる反例を挙げれば十分です。</p>
+<p>例えば、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AW=%5C%7B(x,y)%5Cin%5Cmathbb%7BR%7D%5E2%5Cmid%20xy=0%5C%7D%0A"></p>
+<p>では、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A(1,0)%5Cin%20W,%5Cqquad%20(0,1)%5Cin%20W%0A"></p>
+<p>ですが、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A(1,0)+(0,1)=(1,1)%5Cnotin%20W%0A"></p>
+<p>です。</p>
+<p>したがって、<img src="https://latex.codecogs.com/png.latex?W"> は部分空間ではありません。</p>
+</section>
+<section id="一次結合" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="一次結合"><span class="header-section-number">3</span> 一次結合</h2>
+<p>ベクトル <img src="https://latex.codecogs.com/png.latex?%5Cboldsymbol%7Bv%7D_1,%5Cdots,%5Cboldsymbol%7Bv%7D_k"> に対し、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Aa_1%5Cboldsymbol%7Bv%7D_1+%5Ccdots+a_k%5Cboldsymbol%7Bv%7D_k%0A"></p>
+<p>を一次結合と呼びます。</p>
+</section>
+<section id="生成される部分空間" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="生成される部分空間"><span class="header-section-number">4</span> 生成される部分空間</h2>
+<p>すべての一次結合の集合を</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Coperatorname%7Bspan%7D%0A%5C%7B%5Cboldsymbol%7Bv%7D_1,%5Cdots,%5Cboldsymbol%7Bv%7D_k%5C%7D%0A"></p>
+<p>と書きます。</p>
+<p>この集合は必ず部分空間です。</p>
+</section>
+<section id="パラメータ表示から生成系を求める" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="パラメータ表示から生成系を求める"><span class="header-section-number">5</span> パラメータ表示から生成系を求める</h2>
+<p>例えば、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cbegin%7Bbmatrix%7D%0A5x%5C%5C%0A2y%5C%5C%0A-x+3y%0A%5Cend%7Bbmatrix%7D%0A"></p>
+<p>は、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Ax%0A%5Cbegin%7Bbmatrix%7D%0A5%5C%5C%0A0%5C%5C%0A-1%0A%5Cend%7Bbmatrix%7D%0A+%0Ay%0A%5Cbegin%7Bbmatrix%7D%0A0%5C%5C%0A2%5C%5C%0A3%0A%5Cend%7Bbmatrix%7D%0A"></p>
+<p>と書けます。</p>
+<p>したがって、この集合は</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Coperatorname%7Bspan%7D%0A%5Cleft%5C%7B%0A%5Cbegin%7Bbmatrix%7D%0A5%5C%5C0%5C%5C-1%0A%5Cend%7Bbmatrix%7D,%0A%5Cbegin%7Bbmatrix%7D%0A0%5C%5C2%5C%5C3%0A%5Cend%7Bbmatrix%7D%0A%5Cright%5C%7D%0A"></p>
+<p>です。</p>
+</section>
+<section id="生成系と基底" class="level2" data-number="6">
+<h2 data-number="6" class="anchored" data-anchor-id="生成系と基底"><span class="header-section-number">6</span> 生成系と基底</h2>
+<p>生成系は空間全体を表せればよく、余分なベクトルが入っていても構いません。</p>
+<p>基底は、</p>
+<ul>
+<li>空間を生成する</li>
+<li>一次独立である</li>
+</ul>
+<p>という二条件を満たす生成系です。</p>
+<p><a href="../../../../notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html">演習ページへ戻る</a></p>
+
+
+</section>
+
+ ]]></description>
+  <guid>https://RinMC6226.github.io/zR1N-note/notes/linear-algebra/quarto_linear_algebra_exercise1/theory/subspaces-and-spans.html</guid>
+  <pubDate>Fri, 24 Jul 2026 08:34:44 GMT</pubDate>
+</item>
+<item>
+  <title>部分空間の和と直和</title>
+  <link>https://RinMC6226.github.io/zR1N-note/notes/linear-algebra/quarto_linear_algebra_exercise1/theory/sums-and-direct-sums.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="部分空間の和" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="部分空間の和"><span class="header-section-number">1</span> 部分空間の和</h2>
+<p><img src="https://latex.codecogs.com/png.latex?W_1,W_2"> を <img src="https://latex.codecogs.com/png.latex?V"> の部分空間とするとき、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AW_1+W_2%0A=%0A%5C%7B%5Cboldsymbol%7Bw%7D_1+%5Cboldsymbol%7Bw%7D_2%0A%5Cmid%0A%5Cboldsymbol%7Bw%7D_1%5Cin%20W_1,%5C%0A%5Cboldsymbol%7Bw%7D_2%5Cin%20W_2%5C%7D%0A"></p>
+<p>と定義します。</p>
+<p>これは必ず部分空間です。</p>
+</section>
+<section id="和集合との違い" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="和集合との違い"><span class="header-section-number">2</span> 和集合との違い</h2>
+<p><img src="https://latex.codecogs.com/png.latex?%0AW_1%5Ccup%20W_2%0A"></p>
+<p>は、<img src="https://latex.codecogs.com/png.latex?W_1"> または <img src="https://latex.codecogs.com/png.latex?W_2"> のどちらかに入るベクトルの集合です。</p>
+<p>一方、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AW_1+W_2%0A"></p>
+<p>は、<img src="https://latex.codecogs.com/png.latex?W_1"> のベクトルと <img src="https://latex.codecogs.com/png.latex?W_2"> のベクトルを足したもの全体です。</p>
+<p>一般に、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AW_1%5Ccup%20W_2%0A"></p>
+<p>は部分空間ではありません。</p>
+<p>部分空間になるのは、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AW_1%5Csubset%20W_2%0A"></p>
+<p>または</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AW_2%5Csubset%20W_1%0A"></p>
+<p>のときに限ります。</p>
+</section>
+<section id="二つの部分空間の直和" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="二つの部分空間の直和"><span class="header-section-number">3</span> 二つの部分空間の直和</h2>
+<p><img src="https://latex.codecogs.com/png.latex?%0AV=W_1+W_2%0A"></p>
+<p>かつ</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AW_1%5Ccap%20W_2=%5C%7B%5Cboldsymbol%7B0%7D%5C%7D%0A"></p>
+<p>なら、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AV=W_1%5Coplus%20W_2%0A"></p>
+<p>と書きます。</p>
+<p>これは、任意の <img src="https://latex.codecogs.com/png.latex?%5Cboldsymbol%7Bv%7D%5Cin%20V"> が</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7Bv%7D%0A=%0A%5Cboldsymbol%7Bw%7D_1+%5Cboldsymbol%7Bw%7D_2%0A"></p>
+<p>と一意に表されることと同値です。</p>
+</section>
+<section id="三つの部分空間の直和" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="三つの部分空間の直和"><span class="header-section-number">4</span> 三つの部分空間の直和</h2>
+<p>三つの場合、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AV=W_1%5Coplus%20W_2%5Coplus%20W_3%0A"></p>
+<p>であるためには、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7Bw%7D_1+%5Cboldsymbol%7Bw%7D_2+%5Cboldsymbol%7Bw%7D_3%0A=%0A%5Cboldsymbol%7B0%7D%0A"></p>
+<p>ならば、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7Bw%7D_1%0A=%0A%5Cboldsymbol%7Bw%7D_2%0A=%0A%5Cboldsymbol%7Bw%7D_3%0A=%0A%5Cboldsymbol%7B0%7D%0A"></p>
+<p>となる必要があります。</p>
+<p>同値な条件の一つは、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AW_1%5Ccap(W_2+W_3)=%5C%7B%5Cboldsymbol%7B0%7D%5C%7D%0A"></p>
+<p>です。</p>
+</section>
+<section id="ペアごとの共通部分が0でも不十分" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="ペアごとの共通部分が0でも不十分"><span class="header-section-number">5</span> ペアごとの共通部分が0でも不十分</h2>
+<p><img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BR%7D%5E2"> で、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AW_1=%5Coperatorname%7Bspan%7D%5C%7B(1,0)%5C%7D,%0A"></p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AW_2=%5Coperatorname%7Bspan%7D%5C%7B(0,1)%5C%7D,%0A"></p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AW_3=%5Coperatorname%7Bspan%7D%5C%7B(1,1)%5C%7D%0A"></p>
+<p>とします。</p>
+<p>異なる直線同士は原点でしか交わらないので、ペアごとの共通部分はすべて <img src="https://latex.codecogs.com/png.latex?%5C%7B%5Cboldsymbol%7B0%7D%5C%7D"> です。</p>
+<p>しかし、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A(1,0)+(0,1)-(1,1)=(0,0)%0A"></p>
+<p>という非自明な関係があるため、直和ではありません。</p>
+<p><a href="../../../../notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html">演習ページへ戻る</a></p>
+
+
+</section>
+
+ ]]></description>
+  <guid>https://RinMC6226.github.io/zR1N-note/notes/linear-algebra/quarto_linear_algebra_exercise1/theory/sums-and-direct-sums.html</guid>
+  <pubDate>Fri, 24 Jul 2026 08:34:44 GMT</pubDate>
+</item>
+<item>
+  <title>ベクトル空間の定義と判定</title>
+  <link>https://RinMC6226.github.io/zR1N-note/notes/linear-algebra/quarto_linear_algebra_exercise1/theory/vector-spaces.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="ベクトル空間とは" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="ベクトル空間とは"><span class="header-section-number">1</span> ベクトル空間とは</h2>
+<p>集合 <img src="https://latex.codecogs.com/png.latex?V"> に、ベクトルの加法とスカラー倍が定義されているとします。</p>
+<p><img src="https://latex.codecogs.com/png.latex?V"> が体 <img src="https://latex.codecogs.com/png.latex?K"> 上のベクトル空間であるとは、加法とスカラー倍が、交換法則・結合法則・分配法則などの公理を満たすことです。</p>
+<p>ただし、実際の演習では、公理を毎回一つずつ確認するよりも、既知のベクトル空間の部分集合として扱い、<a href="../../../../notes/linear-algebra/quarto_linear_algebra_exercise1/theory/subspaces-and-spans.html">部分空間の判定法</a>を使うことが多いです。</p>
+</section>
+<section id="零ベクトルが必要な理由" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="零ベクトルが必要な理由"><span class="header-section-number">2</span> 零ベクトルが必要な理由</h2>
+<p>ベクトル空間には必ず零ベクトル <img src="https://latex.codecogs.com/png.latex?%5Cboldsymbol%7B0%7D"> が含まれます。</p>
+<p>なぜなら、任意のベクトル <img src="https://latex.codecogs.com/png.latex?%5Cboldsymbol%7Bv%7D"> に対して</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A0%5Cboldsymbol%7Bv%7D=%5Cboldsymbol%7B0%7D%0A"></p>
+<p>であり、スカラー倍について閉じているなら、零ベクトルも集合に入る必要があるからです。</p>
+</section>
+<section id="閉じているとは" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="閉じているとは"><span class="header-section-number">3</span> 閉じているとは</h2>
+<section id="加法について閉じている" class="level3" data-number="3.1">
+<h3 data-number="3.1" class="anchored" data-anchor-id="加法について閉じている"><span class="header-section-number">3.1</span> 加法について閉じている</h3>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7Bu%7D,%5Cboldsymbol%7Bv%7D%5Cin%20V%0A%5CLongrightarrow%0A%5Cboldsymbol%7Bu%7D+%5Cboldsymbol%7Bv%7D%5Cin%20V%0A"></p>
+<p>が成立することです。</p>
+</section>
+<section id="スカラー倍について閉じている" class="level3" data-number="3.2">
+<h3 data-number="3.2" class="anchored" data-anchor-id="スカラー倍について閉じている"><span class="header-section-number">3.2</span> スカラー倍について閉じている</h3>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7Bu%7D%5Cin%20V,%5C%20c%5Cin%20K%0A%5CLongrightarrow%0Ac%5Cboldsymbol%7Bu%7D%5Cin%20V%0A"></p>
+<p>が成立することです。</p>
+</section>
+</section>
+<section id="mathbbr-上の-mathbbc" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="mathbbr-上の-mathbbc"><span class="header-section-number">4</span> <img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BR%7D"> 上の <img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BC%7D"></h2>
+<p>「<img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BR%7D"> 上の <img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BC%7D">」とは、</p>
+<ul>
+<li>ベクトル：複素数</li>
+<li>スカラー：実数</li>
+</ul>
+<p>として考えるという意味です。</p>
+<p>任意の複素数は</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Az=a+bi%0A"></p>
+<p>と書けます。ここで <img src="https://latex.codecogs.com/png.latex?a,b%5Cin%5Cmathbb%7BR%7D"> です。</p>
+<p>さらに、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Az=a%5Ccdot1+b%5Ccdot%20i%0A"></p>
+<p>なので、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cmathbb%7BC%7D%0A=%0A%5Coperatorname%7Bspan%7D_%7B%5Cmathbb%7BR%7D%7D%5C%7B1,i%5C%7D%0A"></p>
+<p>です。</p>
+<p>したがって、<img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BC%7D"> は <img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BR%7D"> 上の二次元ベクトル空間です。</p>
+<div class="callout callout-style-default callout-note callout-titled" title="スカラー体によって次元が変わる">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>スカラー体によって次元が変わる
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BC%7D"> を <img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BC%7D"> 上のベクトル空間として見ると基底は <img src="https://latex.codecogs.com/png.latex?%5C%7B1%5C%7D"> で一次元ですが、<img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BR%7D"> 上では基底は <img src="https://latex.codecogs.com/png.latex?%5C%7B1,i%5C%7D"> で二次元です。</p>
+</div>
+</div>
+</section>
+<section id="ベクトル空間でないことを示す方法" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="ベクトル空間でないことを示す方法"><span class="header-section-number">5</span> ベクトル空間でないことを示す方法</h2>
+<p>一つでも条件が破れれば、ベクトル空間ではありません。</p>
+<p>よく使うのは次の三つです。</p>
+<ul>
+<li>零ベクトルが入らない</li>
+<li>加法について閉じていない</li>
+<li>スカラー倍について閉じていない</li>
+</ul>
+</section>
+<section id="方程式で定義された集合の見方" class="level2" data-number="6">
+<h2 data-number="6" class="anchored" data-anchor-id="方程式で定義された集合の見方"><span class="header-section-number">6</span> 方程式で定義された集合の見方</h2>
+<section id="同次線形方程式" class="level3" data-number="6.1">
+<h3 data-number="6.1" class="anchored" data-anchor-id="同次線形方程式"><span class="header-section-number">6.1</span> 同次線形方程式</h3>
+<p><img src="https://latex.codecogs.com/png.latex?%0AA%5Cboldsymbol%7Bx%7D=%5Cboldsymbol%7B0%7D%0A"></p>
+<p>の解集合は部分空間です。</p>
+</section>
+<section id="非同次線形方程式" class="level3" data-number="6.2">
+<h3 data-number="6.2" class="anchored" data-anchor-id="非同次線形方程式"><span class="header-section-number">6.2</span> 非同次線形方程式</h3>
+<p><img src="https://latex.codecogs.com/png.latex?%0AA%5Cboldsymbol%7Bx%7D=%5Cboldsymbol%7Bb%7D,%0A%5Cqquad%0A%5Cboldsymbol%7Bb%7D%5Cneq%5Cboldsymbol%7B0%7D%0A"></p>
+<p>の解集合は、普通は部分空間ではありません。</p>
+</section>
+<section id="非線形条件" class="level3" data-number="6.3">
+<h3 data-number="6.3" class="anchored" data-anchor-id="非線形条件"><span class="header-section-number">6.3</span> 非線形条件</h3>
+<p>積、二乗、不等号などが現れる条件は、一般には部分空間ではありません。ただし、必ず具体的に閉性を確認します。</p>
+<p><a href="../../../../notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html">演習ページへ戻る</a></p>
+
+
+</section>
+</section>
+
+ ]]></description>
+  <guid>https://RinMC6226.github.io/zR1N-note/notes/linear-algebra/quarto_linear_algebra_exercise1/theory/vector-spaces.html</guid>
+  <pubDate>Fri, 24 Jul 2026 08:34:44 GMT</pubDate>
 </item>
 </channel>
 </rss>

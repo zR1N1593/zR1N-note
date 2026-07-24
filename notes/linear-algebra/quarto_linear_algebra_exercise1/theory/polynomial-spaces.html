@@ -6,8 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="多項式をベクトルとして扱う方法と、条件付き部分空間の生成系を説明します。">
 
-<title>韓国語 – Math &amp; Physics Notes</title>
+<title>多項式空間 – Math &amp; Physics Notes</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -26,29 +27,27 @@ ul.task-list li input[type="checkbox"] {
 </style>
 
 
-<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="../site_libs/quarto-nav/headroom.min.js"></script>
-<script src="../site_libs/clipboard/clipboard.min.js"></script>
-<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="../site_libs/quarto-search/fuse.min.js"></script>
-<script src="../site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="../">
-<script src="../site_libs/quarto-listing/list.min.js"></script>
-<script src="../site_libs/quarto-listing/quarto-listing.js"></script>
-<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../site_libs/quarto-html/popper.min.js"></script>
-<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
-<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
-<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-2c169b83e1fc2996b25bcc8774810429.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-a961672161e59729fb17efcbc637b2b3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-2c169b83e1fc2996b25bcc8774810429.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script src="../../../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../../../">
+<script src="../../../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../../../site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../../../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../../../site_libs/bootstrap/bootstrap-c77c9138bec0b7f87654b70582999a87.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../../../site_libs/bootstrap/bootstrap-dark-ac5bb5289c2b1a5be279e62d808716b0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../../../site_libs/bootstrap/bootstrap-c77c9138bec0b7f87654b70582999a87.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -76,35 +75,6 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
-<script>
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-listing .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
-      
-      searchColumns: ["listing-categories"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
-  </script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
@@ -136,7 +106,7 @@ window.Quarto = {
 };
 </script>
 
-<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../../../../styles.css">
 </head>
 
 <body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
@@ -308,7 +278,7 @@ window.Quarto = {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
-    <a class="navbar-brand" href="../index.html">
+    <a class="navbar-brand" href="../../../../index.html">
     <span class="navbar-title">Math &amp; Physics Notes</span>
     </a>
   </div>
@@ -319,19 +289,19 @@ window.Quarto = {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../index.html"> 
+    <a class="nav-link" href="../../../../index.html"> 
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../subjects.html"> 
+    <a class="nav-link" href="../../../../subjects.html"> 
 <span class="menu-text">Subjects</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../notes.html"> 
+    <a class="nav-link" href="../../../../notes.html"> 
 <span class="menu-text">Notes</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../about.html"> 
+    <a class="nav-link" href="../../../../about.html"> 
 <span class="menu-text">About</span></a>
   </li>  
 </ul>
@@ -351,20 +321,27 @@ window.Quarto = {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#ノートの置き場所" id="toc-ノートの置き場所" class="nav-link active" data-scroll-target="#ノートの置き場所"><span class="header-section-number">1</span> ノートの置き場所</a></li>
-  <li><a href="#よく使う見出し" id="toc-よく使う見出し" class="nav-link" data-scroll-target="#よく使う見出し"><span class="header-section-number">2</span> よく使う見出し</a></li>
+  <li><a href="#mathbbrx_nとは" id="toc-mathbbrx_nとは" class="nav-link active" data-scroll-target="#mathbbrx_nとは"><span class="header-section-number">1</span> <span class="math inline">\(\mathbb{R}[x]_n\)</span>とは</a></li>
+  <li><a href="#条件-f10" id="toc-条件-f10" class="nav-link" data-scroll-target="#条件-f10"><span class="header-section-number">2</span> 条件 <span class="math inline">\(f(1)=0\)</span></a></li>
+  <li><a href="#条件fx-f0がx2で割り切れる" id="toc-条件fx-f0がx2で割り切れる" class="nav-link" data-scroll-target="#条件fx-f0がx2で割り切れる"><span class="header-section-number">3</span> 条件「<span class="math inline">\(f(x)-f(0)\)</span>が<span class="math inline">\(x^2\)</span>で割り切れる」</a></li>
+  <li><a href="#線形写像の核として見る" id="toc-線形写像の核として見る" class="nav-link" data-scroll-target="#線形写像の核として見る"><span class="header-section-number">4</span> 線形写像の核として見る</a></li>
   </ul>
 </nav>
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(0)</span></div></div></div>
+    </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">韓国語</h1>
+<h1 class="title">多項式空間</h1>
 </div>
 
+<div>
+  <div class="description">
+    多項式をベクトルとして扱う方法と、条件付き部分空間の生成系を説明します。
+  </div>
+</div>
 
 
 <div class="quarto-title-meta">
@@ -379,33 +356,117 @@ window.Quarto = {
 </header>
 
 
-<section id="ノートの置き場所" class="level2" data-number="1">
-<h2 data-number="1" class="anchored" data-anchor-id="ノートの置き場所"><span class="header-section-number">1</span> ノートの置き場所</h2>
-<p>韓国語の <code>.qmd</code> は <code>notes/korean/</code> に入れます。</p>
+<section id="mathbbrx_nとは" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="mathbbrx_nとは"><span class="header-section-number">1</span> <span class="math inline">\(\mathbb{R}[x]_n\)</span>とは</h2>
+<p><span class="math inline">\(\mathbb{R}[x]_n\)</span> は、次数が <span class="math inline">\(n\)</span> 以下の実係数多項式全体です。</p>
+<p>例えば、</p>
+<p><span class="math display">\[
+\mathbb{R}[x]_3
+=
+\{a+bx+cx^2+dx^3\mid a,b,c,d\in\mathbb{R}\}
+\]</span></p>
+<p>です。</p>
+<p>標準基底は</p>
+<p><span class="math display">\[
+\{1,x,x^2,x^3\}
+\]</span></p>
+<p>なので、</p>
+<p><span class="math display">\[
+\dim\mathbb{R}[x]_3=4
+\]</span></p>
+<p>です。</p>
 </section>
-<section id="よく使う見出し" class="level2" data-number="2">
-<h2 data-number="2" class="anchored" data-anchor-id="よく使う見出し"><span class="header-section-number">2</span> よく使う見出し</h2>
-<ul>
-<li>ハングル</li>
-<li>発音変化</li>
-<li>助詞</li>
-<li>用言の活用</li>
-<li>語彙メモ</li>
-<li>会話練習</li>
-</ul>
-
+<section id="条件-f10" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="条件-f10"><span class="header-section-number">2</span> 条件 <span class="math inline">\(f(1)=0\)</span></h2>
+<p>因数定理より、</p>
+<p><span class="math display">\[
+f(1)=0
+\]</span></p>
+<p>であることと、<span class="math inline">\(f(x)\)</span> が <span class="math inline">\(x-1\)</span> で割り切れることは同値です。</p>
+<p><span class="math inline">\(f\in\mathbb{R}[x]_3\)</span> なら、</p>
+<p><span class="math display">\[
+f(x)=(x-1)(a+bx+cx^2)
+\]</span></p>
+<p>と書けます。</p>
+<p>したがって、</p>
+<p><span class="math display">\[
+W
+=
+\operatorname{span}
+\{x-1,\ x(x-1),\ x^2(x-1)\}
+\]</span></p>
+<p>です。</p>
+<p>展開すると、</p>
+<p><span class="math display">\[
+W
+=
+\operatorname{span}
+\{x-1,\ x^2-x,\ x^3-x^2\}
+\]</span></p>
+<p>です。</p>
+</section>
+<section id="条件fx-f0がx2で割り切れる" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="条件fx-f0がx2で割り切れる"><span class="header-section-number">3</span> 条件「<span class="math inline">\(f(x)-f(0)\)</span>が<span class="math inline">\(x^2\)</span>で割り切れる」</h2>
+<p>一般に、</p>
+<p><span class="math display">\[
+f(x)
+=
+a_0+a_1x+a_2x^2+a_3x^3+a_4x^4
+\]</span></p>
+<p>と書けます。</p>
+<p>このとき、</p>
+<p><span class="math display">\[
+f(0)=a_0
+\]</span></p>
+<p>なので、</p>
+<p><span class="math display">\[
+f(x)-f(0)
+=
+a_1x+a_2x^2+a_3x^3+a_4x^4
+\]</span></p>
+<p>です。</p>
+<p>これが <span class="math inline">\(x^2\)</span> で割り切れるためには、一次の項が消えればよいので、</p>
+<p><span class="math display">\[
+a_1=0
+\]</span></p>
+<p>です。</p>
+<p>したがって、</p>
+<p><span class="math display">\[
+f(x)
+=
+a_0+a_2x^2+a_3x^3+a_4x^4
+\]</span></p>
+<p>であり、</p>
+<p><span class="math display">\[
+W
+=
+\operatorname{span}
+\{1,x^2,x^3,x^4\}
+\]</span></p>
+<p>です。</p>
+</section>
+<section id="線形写像の核として見る" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="線形写像の核として見る"><span class="header-section-number">4</span> 線形写像の核として見る</h2>
+<p>写像</p>
+<p><span class="math display">\[
+T:\mathbb{R}[x]_3\to\mathbb{R},
+\qquad
+T(f)=f(1)
+\]</span></p>
+<p>は線形写像です。</p>
+<p>条件 <span class="math inline">\(f(1)=0\)</span> を満たす多項式全体は、</p>
+<p><span class="math display">\[
+\ker T
+\]</span></p>
+<p>です。</p>
+<p>線形写像の核は必ず部分空間なので、この見方でも部分空間であることが分かります。</p>
+<p><a href="../../../../notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html">演習ページへ戻る</a></p>
 
 
 </section>
 
-<div class="quarto-listing quarto-listing-container-default" id="listing-listing">
-<div class="list quarto-listing-default">
-
-</div>
-<div class="listing-no-matching d-none">No matching items</div>
-</div></main> <!-- /main -->
-<script src="../bubble-nav.js"></script>
-
+</main> <!-- /main -->
+<script src="../../../../bubble-nav.js"></script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
@@ -492,7 +553,7 @@ window.Quarto = {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/RinMC6226\.github\.io\/zR1N-note\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
