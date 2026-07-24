@@ -1,0 +1,10 @@
+- section: "線形代数"
+  contents:
+    - linear-algebra/index.qmd
+    - linear-algebra/math-foundations-exercise-1.qmd
+    - section: "補助理論"
+      contents:
+        - linear-algebra/theory/vector-spaces.qmd
+        - linear-algebra/theory/subspaces-and-spans.qmd
+        - linear-algebra/theory/polynomial-spaces.qmd
+        - linear-algebra/theory/sums-and-direct-sums.qmd
