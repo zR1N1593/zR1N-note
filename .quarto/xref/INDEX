@@ -58,5 +58,8 @@
   },
   "subjects/quantum-mechanics.qmd": {
     "quantum-mechanics.html": "92a21d96"
+  },
+  "subjects/korean.qmd": {
+    "korean.html": "c2264feb"
   }
 }

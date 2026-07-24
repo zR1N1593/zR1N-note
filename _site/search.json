@@ -298,7 +298,7 @@
     "href": "index.html#科目割",
     "title": "Math & Physics Notes",
     "section": "1 科目割",
-    "text": "1 科目割\n\n  \n    \n    線型代数\n    ベクトル空間、行列、線型写像、固有値。\n  \n  \n    \n    微分積分学\n    極限、微分、積分、多変数関数。\n  \n  \n    \n    熱力学\n    熱、仕事、エントロピー、自由エネルギー。\n  \n  \n    \n    電磁気学\n    電場、磁場、Maxwell 方程式。\n  \n  \n    \n    常微分方程式\n    1階方程式、線型方程式、振動。\n  \n  \n    \n    量子力学\n    波動関数、演算子、固有状態、測定。\n  \n  \n    \n    ドイツ語\n    文法、語彙、発音、読解、作文。"
+    "text": "1 科目割\n\n  \n    \n    線型代数\n    ベクトル空間、行列、線型写像、固有値。\n  \n  \n    \n    微分積分学\n    極限、微分、積分、多変数関数。\n  \n  \n    \n    熱力学\n    熱、仕事、エントロピー、自由エネルギー。\n  \n  \n    \n    電磁気学\n    電場、磁場、Maxwell 方程式。\n  \n  \n    \n    常微分方程式\n    1階方程式、線型方程式、振動。\n  \n  \n    \n    量子力学\n    波動関数、演算子、固有状態、測定。\n  \n  \n    \n    ドイツ語\n    文法、語彙、発音、読解、作文。\n  \n  \n    \n    韓国語\n    ハングル、発音、文法、語彙、会話。"
   },
   {
     "objectID": "index.html#最近の記事",
@@ -593,5 +593,26 @@
     "title": "熱力学",
     "section": "2 よく使う見出し",
     "text": "2 よく使う見出し\n\n状態量\n熱と仕事\n熱力学第一法則\nエントロピー\n自由エネルギー"
+  },
+  {
+    "objectID": "subjects/korean.html",
+    "href": "subjects/korean.html",
+    "title": "韓国語",
+    "section": "",
+    "text": "韓国語の .qmd は notes/korean/ に入れます。"
+  },
+  {
+    "objectID": "subjects/korean.html#ノートの置き場所",
+    "href": "subjects/korean.html#ノートの置き場所",
+    "title": "韓国語",
+    "section": "",
+    "text": "韓国語の .qmd は notes/korean/ に入れます。"
+  },
+  {
+    "objectID": "subjects/korean.html#よく使う見出し",
+    "href": "subjects/korean.html#よく使う見出し",
+    "title": "韓国語",
+    "section": "2 よく使う見出し",
+    "text": "2 よく使う見出し\n\nハングル\n発音変化\n助詞\n用言の活用\n語彙メモ\n会話練習"
   }
 ]
