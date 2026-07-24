@@ -1,5 +1,17 @@
 [
   {
+    "listing": "/subjects/quantum-mechanics.html",
+    "items": []
+  },
+  {
+    "listing": "/subjects/linear-algebra.html",
+    "items": []
+  },
+  {
+    "listing": "/subjects/electromagnetism.html",
+    "items": []
+  },
+  {
     "listing": "/notes.html",
     "items": [
       "/notes/electromagnetism/index.html",
@@ -13,19 +25,11 @@
     ]
   },
   {
-    "listing": "/subjects/thermodynamics.html",
-    "items": []
-  },
-  {
-    "listing": "/subjects/linear-algebra.html",
-    "items": []
-  },
-  {
     "listing": "/subjects/calculus.html",
     "items": []
   },
   {
-    "listing": "/subjects/electromagnetism.html",
+    "listing": "/subjects/german.html",
     "items": []
   },
   {
@@ -33,7 +37,7 @@
     "items": []
   },
   {
-    "listing": "/subjects/german.html",
+    "listing": "/subjects/thermodynamics.html",
     "items": []
   }
 ]

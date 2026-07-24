@@ -1,28 +1,28 @@
 {
   "listingMap": {
     "notes.qmd": [
-      "notes",
       "notes/**/*.qmd"
     ],
     "subjects\\calculus.qmd": [
-      "../notes/calculus"
+      "notes/calculus"
     ],
     "subjects\\electromagnetism.qmd": [
-      "../notes/electromagnetism"
-    ],
-    "subjects\\linear-algebra.qmd": [
-      "../notes/linear-algebra",
-      "notes/linear-algebra"
-    ],
-    "subjects\\ordinary-differential-equations.qmd": [
-      "../notes/ordinary-differential-equations",
-      "notes/ordinary-differential-equations"
-    ],
-    "subjects\\thermodynamics.qmd": [
-      "../notes/thermodynamics"
+      "notes/electromagnetism"
     ],
     "subjects\\german.qmd": [
       "notes/german"
+    ],
+    "subjects\\linear-algebra.qmd": [
+      "notes/linear-algebra"
+    ],
+    "subjects\\ordinary-differential-equations.qmd": [
+      "notes/ordinary-differential-equations"
+    ],
+    "subjects\\quantum-mechanics.qmd": [
+      "notes/quantum-mechanics"
+    ],
+    "subjects\\thermodynamics.qmd": [
+      "notes/thermodynamics"
     ]
   }
 }

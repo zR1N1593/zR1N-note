@@ -55,5 +55,8 @@
   },
   "subjects/german.qmd": {
     "german.html": "8a814d1c"
+  },
+  "subjects/quantum-mechanics.qmd": {
+    "quantum-mechanics.html": "92a21d96"
   }
 }
