@@ -1,14 +1,14 @@
 [
   {
-    "listing": "/subjects/quantum-mechanics.html",
+    "listing": "/subjects/german.html",
     "items": []
   },
   {
-    "listing": "/subjects/linear-algebra.html",
+    "listing": "/subjects/ordinary-differential-equations.html",
     "items": []
   },
   {
-    "listing": "/subjects/electromagnetism.html",
+    "listing": "/subjects/thermodynamics.html",
     "items": []
   },
   {
@@ -25,19 +25,19 @@
     ]
   },
   {
+    "listing": "/subjects/electromagnetism.html",
+    "items": []
+  },
+  {
+    "listing": "/subjects/linear-algebra.html",
+    "items": []
+  },
+  {
     "listing": "/subjects/calculus.html",
     "items": []
   },
   {
-    "listing": "/subjects/german.html",
-    "items": []
-  },
-  {
-    "listing": "/subjects/ordinary-differential-equations.html",
-    "items": []
-  },
-  {
-    "listing": "/subjects/thermodynamics.html",
+    "listing": "/subjects/quantum-mechanics.html",
     "items": []
   }
 ]

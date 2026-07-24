@@ -1,0 +1,1023 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>Math &amp; Physics Notes</title>
+<link>https://RinMC6226.github.io/zR1N-note/notes.html</link>
+<atom:link href="https://RinMC6226.github.io/zR1N-note/notes.xml" rel="self" type="application/rss+xml"/>
+<description></description>
+<generator>quarto-1.9.38</generator>
+<lastBuildDate>Fri, 24 Jul 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>調和振動子の基本</title>
+  <link>https://RinMC6226.github.io/zR1N-note/notes/ordinary-differential-equations/harmonic-oscillator.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="問題設定" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="問題設定"><span class="header-section-number">1</span> 問題設定</h2>
+<p>質量 <img src="https://latex.codecogs.com/png.latex?m"> の物体がばね定数 <img src="https://latex.codecogs.com/png.latex?k"> のばねにつながれているとき、変位 <img src="https://latex.codecogs.com/png.latex?x(t)"> は次の運動方程式に従う。</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Am%20%5Cfrac%7Bd%5E2x%7D%7Bdt%5E2%7D%20=%20-kx%0A"></p>
+<p>両辺を <img src="https://latex.codecogs.com/png.latex?m"> で割り、<img src="https://latex.codecogs.com/png.latex?%5Comega%5E2%20=%20k/m"> と置くと、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cfrac%7Bd%5E2x%7D%7Bdt%5E2%7D%20+%20%5Comega%5E2%20x%20=%200%0A"></p>
+<p>となる。</p>
+</section>
+<section id="解" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="解"><span class="header-section-number">2</span> 解</h2>
+<p>一般解は次の形で書ける。</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Ax(t)%20=%20A%20%5Ccos(%5Comega%20t)%20+%20B%20%5Csin(%5Comega%20t)%0A"></p>
+<p>ここで <img src="https://latex.codecogs.com/png.latex?A"> と <img src="https://latex.codecogs.com/png.latex?B"> は初期条件で決まる定数である。</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>直感
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>加速度が常に変位と反対向きなので、物体はつり合いの位置へ戻される。戻りすぎると今度は逆向きに引き戻され、周期運動になる。</p>
+</div>
+</div>
+</section>
+<section id="次に調べること" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="次に調べること"><span class="header-section-number">3</span> 次に調べること</h2>
+<ul>
+<li>初期条件 <img src="https://latex.codecogs.com/png.latex?x(0)"> と <img src="https://latex.codecogs.com/png.latex?v(0)"> から <img src="https://latex.codecogs.com/png.latex?A,%20B"> を決める</li>
+<li>エネルギー保存</li>
+<li>減衰振動</li>
+<li>強制振動と共振</li>
+</ul>
+
+
+</section>
+
+ ]]></description>
+  <category>physics</category>
+  <category>ordinary-differential-equations</category>
+  <guid>https://RinMC6226.github.io/zR1N-note/notes/ordinary-differential-equations/harmonic-oscillator.html</guid>
+  <pubDate>Fri, 24 Jul 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>電磁気学</title>
+  <link>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="この単元で学ぶこと" class="level2">
+<h2 class="anchored" data-anchor-id="この単元で学ぶこと">この単元で学ぶこと</h2>
+<p>この単元では、電荷が作る電場を、<strong>静電ポテンシャル</strong>という一つのスカラー量で表す方法を学びます。その中心となる方程式が</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2%5Cphi=-%5Cfrac%7B%5Crho%7D%7B%5Cvarepsilon_0%7D%0A"></p>
+<p>です。これを<strong>ポアソン方程式</strong>と呼びます。</p>
+<div class="callout callout-style-default callout-note callout-titled" title="この問題の位置づけ">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>この問題の位置づけ
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>ポアソン方程式は量子力学ではなく、古典電磁気学の静電気学に属します。ただし、偏微分方程式・境界条件・一意性という考え方は、量子力学のシュレーディンガー方程式を学ぶときにも重要です。</p>
+</div>
+</div>
+</section>
+<section id="学習の順序" class="level2">
+<h2 class="anchored" data-anchor-id="学習の順序">学習の順序</h2>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart TD
+  A[ガウスの法則] --&gt; B[静電ポテンシャル]
+  B --&gt; C[ナブラ・発散・ラプラシアン]
+  A --&gt; D[ポアソン方程式の導出]
+  B --&gt; D
+  C --&gt; D
+  D --&gt; E[グリーンの第一恒等式]
+  E --&gt; F[一意性定理]
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<ol type="1">
+<li><a href="../../notes/electromagnetism/theory/maxwell-gauss-law.html">ガウスの法則とマクスウェル方程式</a></li>
+<li><a href="../../notes/electromagnetism/theory/electrostatic-potential.html">静電ポテンシャルと <img src="https://latex.codecogs.com/png.latex?%5Cboldsymbol%7BE%7D=-%5Cnabla%5Cphi"></a></li>
+<li><a href="../../notes/electromagnetism/theory/nabla-laplacian.html">ナブラ・発散・ラプラシアン</a></li>
+<li><a href="../../notes/electromagnetism/poisson-equation-uniqueness.html">ポアソン方程式と一意性定理の問題解説</a></li>
+<li><a href="../../notes/electromagnetism/theory/greens-first-identity.html">グリーンの第一恒等式</a></li>
+<li><a href="../../notes/electromagnetism/theory/boundary-value-problems.html">境界値問題と一意性定理</a></li>
+</ol>
+</section>
+<section id="到達目標" class="level2">
+<h2 class="anchored" data-anchor-id="到達目標">到達目標</h2>
+<p>この単元を終えたら、次のことを説明できることを目標にします。</p>
+<ul>
+<li>ガウスの法則からポアソン方程式を導ける</li>
+<li><img src="https://latex.codecogs.com/png.latex?%5Cnabla%5Cphi"> と <img src="https://latex.codecogs.com/png.latex?%5Cnabla%5E2%5Cphi"> の意味を区別できる</li>
+<li>二つの解の差を考える理由を説明できる</li>
+<li>ディリクレ境界条件のもとで解が一意になることを証明できる</li>
+<li>「解が存在すること」と「解が一意であること」の違いを理解できる</li>
+</ul>
+</section>
+<section id="中心となる問題" class="level2">
+<h2 class="anchored" data-anchor-id="中心となる問題">中心となる問題</h2>
+<div class="callout callout-style-default callout-important callout-titled" title="演習問題">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>演習問題
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>領域 <img src="https://latex.codecogs.com/png.latex?V"> 内の電荷密度 <img src="https://latex.codecogs.com/png.latex?%5Crho"> と、境界面 <img src="https://latex.codecogs.com/png.latex?S"> 上の静電ポテンシャル <img src="https://latex.codecogs.com/png.latex?%5Cphi%7C_S"> が与えられているとする。</p>
+<ol type="1">
+<li>マクスウェル方程式と静電ポテンシャルの定義から、ポアソン方程式を導け。</li>
+<li>領域内の静電ポテンシャルが一意に決定されることを、グリーンの恒等式を用いて示せ。</li>
+</ol>
+</div>
+</div>
+<p><a href="../../notes/electromagnetism/poisson-equation-uniqueness.html">詳しい解答と解説へ進む</a></p>
+
+
+</section>
+
+ ]]></description>
+  <guid>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/</guid>
+  <pubDate>Fri, 24 Jul 2026 08:11:59 GMT</pubDate>
+</item>
+<item>
+  <title>ポアソン方程式の導出と一意性定理</title>
+  <link>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/poisson-equation-uniqueness.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="問題" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="問題"><span class="header-section-number">1</span> 問題</h2>
+<p>静電ポテンシャルの基本方程式</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2%5Cphi=-%5Cfrac%7B%5Crho%7D%7B%5Cvarepsilon_0%7D%0A"></p>
+<p>について、次を示します。</p>
+<ol type="1">
+<li>マクスウェル方程式と静電ポテンシャルの定義から、この方程式を導く。</li>
+<li>領域 <img src="https://latex.codecogs.com/png.latex?V"> 内の電荷密度 <img src="https://latex.codecogs.com/png.latex?%5Crho"> と、その境界面 <img src="https://latex.codecogs.com/png.latex?S"> 上のポテンシャル <img src="https://latex.codecogs.com/png.latex?%5Cphi%7C_S"> が与えられると、領域内のポテンシャルが一意に定まることを示す。</li>
+</ol>
+<p>使用してよい恒等式は</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ciiint_V%5Cpsi%5Cnabla%5E2%5Cpsi%5C,dV%0A=%0A%5Ciint_S(%5Cpsi%5Cnabla%5Cpsi)%5Ccdot%20d%5Cboldsymbol%7BS%7D%0A-%0A%5Ciiint_V%7C%5Cnabla%5Cpsi%7C%5E2%5C,dV%0A"></p>
+<p>です。</p>
+<div class="callout callout-style-default callout-tip callout-titled" title="この問題の核心">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>この問題の核心
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>一意性を示すときは、解を直接求めるのではなく、<strong>二つの解が存在したと仮定して、その差が0になることを示します</strong>。</p>
+</div>
+</div>
+</section>
+<section id="準備必要な三つの式" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="準備必要な三つの式"><span class="header-section-number">2</span> 準備：必要な三つの式</h2>
+<section id="ガウスの法則" class="level3" data-number="2.1">
+<h3 data-number="2.1" class="anchored" data-anchor-id="ガウスの法則"><span class="header-section-number">2.1</span> ガウスの法則</h3>
+<p>静電場に対するマクスウェル方程式の一つは</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Ccdot%5Cboldsymbol%7BE%7D%0A=%0A%5Cfrac%7B%5Crho%7D%7B%5Cvarepsilon_0%7D%0A"></p>
+<p>です。</p>
+<p>左辺は電場の「湧き出し」、右辺はその場所にある電荷密度を表します。</p>
+<p>詳しくは、<a href="../../notes/electromagnetism/theory/maxwell-gauss-law.html">ガウスの法則の解説</a>を参照してください。</p>
+</section>
+<section id="静電ポテンシャルの定義" class="level3" data-number="2.2">
+<h3 data-number="2.2" class="anchored" data-anchor-id="静電ポテンシャルの定義"><span class="header-section-number">2.2</span> 静電ポテンシャルの定義</h3>
+<p>静電場では、電場を</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7BE%7D=-%5Cnabla%5Cphi%0A"></p>
+<p>と表せます。</p>
+<p>負号は、電場がポテンシャルの低くなる向きを向くことを表します。</p>
+<p>詳しくは、<a href="../../notes/electromagnetism/theory/electrostatic-potential.html">静電ポテンシャルの解説</a>を参照してください。</p>
+</section>
+<section id="ラプラシアン" class="level3" data-number="2.3">
+<h3 data-number="2.3" class="anchored" data-anchor-id="ラプラシアン"><span class="header-section-number">2.3</span> ラプラシアン</h3>
+<p>スカラー関数 <img src="https://latex.codecogs.com/png.latex?%5Cphi"> に対し、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2%5Cphi%0A=%0A%5Cnabla%5Ccdot(%5Cnabla%5Cphi)%0A"></p>
+<p>をラプラシアンと呼びます。直交座標では</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2%5Cphi%0A=%0A%5Cfrac%7B%5Cpartial%5E2%5Cphi%7D%7B%5Cpartial%20x%5E2%7D%0A+%0A%5Cfrac%7B%5Cpartial%5E2%5Cphi%7D%7B%5Cpartial%20y%5E2%7D%0A+%0A%5Cfrac%7B%5Cpartial%5E2%5Cphi%7D%7B%5Cpartial%20z%5E2%7D%0A"></p>
+<p>です。</p>
+<p>詳しくは、<a href="../../notes/electromagnetism/theory/nabla-laplacian.html">ナブラ・発散・ラプラシアンの解説</a>を参照してください。</p>
+</section>
+</section>
+<section id="derive-poisson" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="derive-poisson"><span class="header-section-number">3</span> （ア）ポアソン方程式の導出</h2>
+<p>ガウスの法則</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Ccdot%5Cboldsymbol%7BE%7D%0A=%0A%5Cfrac%7B%5Crho%7D%7B%5Cvarepsilon_0%7D%0A"></p>
+<p>に、静電ポテンシャルの定義</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7BE%7D=-%5Cnabla%5Cphi%0A"></p>
+<p>を代入します。</p>
+<p>すると、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Ccdot(-%5Cnabla%5Cphi)%0A=%0A%5Cfrac%7B%5Crho%7D%7B%5Cvarepsilon_0%7D%0A"></p>
+<p>となります。</p>
+<p>発散は線形なので、負号を外へ出せます。</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A-%5Cnabla%5Ccdot(%5Cnabla%5Cphi)%0A=%0A%5Cfrac%7B%5Crho%7D%7B%5Cvarepsilon_0%7D%0A"></p>
+<p>ここで</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Ccdot(%5Cnabla%5Cphi)=%5Cnabla%5E2%5Cphi%0A"></p>
+<p>だから、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A-%5Cnabla%5E2%5Cphi%0A=%0A%5Cfrac%7B%5Crho%7D%7B%5Cvarepsilon_0%7D%0A"></p>
+<p>したがって、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboxed%7B%0A%5Cnabla%5E2%5Cphi%0A=%0A-%5Cfrac%7B%5Crho%7D%7B%5Cvarepsilon_0%7D%0A%7D%0A"></p>
+<p>を得ます。これがポアソン方程式です。</p>
+<div class="callout callout-style-default callout-note callout-titled" title="電荷がない場所">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>電荷がない場所
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><img src="https://latex.codecogs.com/png.latex?%5Crho=0"> の領域では、ポアソン方程式は</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2%5Cphi=0%0A"></p>
+<p>となります。これを<strong>ラプラス方程式</strong>と呼びます。</p>
+</div>
+</div>
+</section>
+<section id="イ一意性の証明" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="イ一意性の証明"><span class="header-section-number">4</span> （イ）一意性の証明</h2>
+<section id="何を証明すればよいか" class="level3" data-number="4.1">
+<h3 data-number="4.1" class="anchored" data-anchor-id="何を証明すればよいか"><span class="header-section-number">4.1</span> 何を証明すればよいか</h3>
+<p>「解が一意である」とは、同じ電荷分布と同じ境界値を満たす二つの異なる解は存在しない、という意味です。</p>
+<p>そこで、あえて二つの解</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cphi_1,%5Cqquad%20%5Cphi_2%0A"></p>
+<p>があると仮定します。</p>
+<p>両方とも同じポアソン方程式を満たすので、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2%5Cphi_1%0A=%0A-%5Cfrac%7B%5Crho%7D%7B%5Cvarepsilon_0%7D,%0A%5Cqquad%0A%5Cnabla%5E2%5Cphi_2%0A=%0A-%5Cfrac%7B%5Crho%7D%7B%5Cvarepsilon_0%7D%0A"></p>
+<p>です。</p>
+<p>また、境界 <img src="https://latex.codecogs.com/png.latex?S"> では同じ値が指定されているため、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cleft.%5Cphi_1%5Cright%7C_S%0A=%0A%5Cleft.%5Cphi_2%5Cright%7C_S%0A"></p>
+<p>です。</p>
+<p>目標は</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cphi_1=%5Cphi_2%0A"></p>
+<p>を領域全体で示すことです。</p>
+</section>
+<section id="difference-step" class="level3" data-number="4.2">
+<h3 data-number="4.2" class="anchored" data-anchor-id="difference-step"><span class="header-section-number">4.2</span> Step 1：二つの解の差を定義する</h3>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cpsi=%5Cphi_2-%5Cphi_1%0A"></p>
+<p>とおきます。</p>
+<p>差を考える理由は、右辺の電荷密度を打ち消せるからです。</p>
+<p>実際、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2%5Cpsi%0A=%0A%5Cnabla%5E2(%5Cphi_2-%5Cphi_1)%0A"></p>
+<p>であり、ラプラシアンの線形性から</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2%5Cpsi%0A=%0A%5Cnabla%5E2%5Cphi_2-%5Cnabla%5E2%5Cphi_1%0A"></p>
+<p>です。</p>
+<p>両方に同じポアソン方程式を代入すると、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2%5Cpsi%0A=%0A-%5Cfrac%7B%5Crho%7D%7B%5Cvarepsilon_0%7D%0A-%0A%5Cleft(%0A-%5Cfrac%7B%5Crho%7D%7B%5Cvarepsilon_0%7D%0A%5Cright)%0A=0%0A"></p>
+<p>したがって、差 <img src="https://latex.codecogs.com/png.latex?%5Cpsi"> は領域内でラプラス方程式</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboxed%7B%5Cnabla%5E2%5Cpsi=0%7D%0A"></p>
+<p>を満たします。</p>
+</section>
+<section id="step-2境界上で差が0になる" class="level3" data-number="4.3">
+<h3 data-number="4.3" class="anchored" data-anchor-id="step-2境界上で差が0になる"><span class="header-section-number">4.3</span> Step 2：境界上で差が0になる</h3>
+<p>境界上では <img src="https://latex.codecogs.com/png.latex?%5Cphi_1"> と <img src="https://latex.codecogs.com/png.latex?%5Cphi_2"> が同じ値なので、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cleft.%5Cpsi%5Cright%7C_S%0A=%0A%5Cleft.(%5Cphi_2-%5Cphi_1)%5Cright%7C_S%0A=0%0A"></p>
+<p>です。</p>
+<p>したがって、差 <img src="https://latex.codecogs.com/png.latex?%5Cpsi"> は</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cbegin%7Bcases%7D%0A%5Cnabla%5E2%5Cpsi=0%20&amp;%20%5Ctext%7Bin%20%7DV,%5C%5C%0A%5Cpsi=0%20&amp;%20%5Ctext%7Bon%20%7DS%0A%5Cend%7Bcases%7D%0A"></p>
+<p>を満たします。</p>
+<p>ここまでで問題は、</p>
+<blockquote class="blockquote">
+<p>領域内部でラプラス方程式を満たし、境界上で0である関数は、内部でも必ず0か。</p>
+</blockquote>
+<p>という問題に変わりました。</p>
+</section>
+<section id="green-step" class="level3" data-number="4.4">
+<h3 data-number="4.4" class="anchored" data-anchor-id="green-step"><span class="header-section-number">4.4</span> Step 3：グリーンの第一恒等式を使う</h3>
+<p>与えられた恒等式</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ciiint_V%5Cpsi%5Cnabla%5E2%5Cpsi%5C,dV%0A=%0A%5Ciint_S(%5Cpsi%5Cnabla%5Cpsi)%5Ccdot%20d%5Cboldsymbol%7BS%7D%0A-%0A%5Ciiint_V%7C%5Cnabla%5Cpsi%7C%5E2%5C,dV%0A"></p>
+<p>を使います。</p>
+<section id="左辺" class="level4" data-number="4.4.1">
+<h4 data-number="4.4.1" class="anchored" data-anchor-id="左辺"><span class="header-section-number">4.4.1</span> 左辺</h4>
+<p>領域内で <img src="https://latex.codecogs.com/png.latex?%5Cnabla%5E2%5Cpsi=0"> なので、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ciiint_V%5Cpsi%5Cnabla%5E2%5Cpsi%5C,dV=0%0A"></p>
+<p>です。</p>
+</section>
+<section id="表面積分" class="level4" data-number="4.4.2">
+<h4 data-number="4.4.2" class="anchored" data-anchor-id="表面積分"><span class="header-section-number">4.4.2</span> 表面積分</h4>
+<p>境界上で <img src="https://latex.codecogs.com/png.latex?%5Cpsi=0"> なので、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ciint_S(%5Cpsi%5Cnabla%5Cpsi)%5Ccdot%20d%5Cboldsymbol%7BS%7D=0%0A"></p>
+<p>です。</p>
+<div class="callout callout-style-default callout-warning callout-titled" title="重要">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Warning</span>重要
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>境界上で <img src="https://latex.codecogs.com/png.latex?%5Cnabla%5Cpsi=0"> と言っているのではありません。<br>
+積の一方である <img src="https://latex.codecogs.com/png.latex?%5Cpsi"> が0なので、<img src="https://latex.codecogs.com/png.latex?%5Cpsi%5Cnabla%5Cpsi"> 全体が0になります。</p>
+</div>
+</div>
+<p>したがって恒等式は、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A0%0A=%0A0%0A-%0A%5Ciiint_V%7C%5Cnabla%5Cpsi%7C%5E2%5C,dV%0A"></p>
+<p>となります。つまり、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ciiint_V%7C%5Cnabla%5Cpsi%7C%5E2%5C,dV=0%0A"></p>
+<p>です。</p>
+</section>
+</section>
+<section id="step-4積分が0なら勾配は0" class="level3" data-number="4.5">
+<h3 data-number="4.5" class="anchored" data-anchor-id="step-4積分が0なら勾配は0"><span class="header-section-number">4.5</span> Step 4：積分が0なら勾配は0</h3>
+<p><img src="https://latex.codecogs.com/png.latex?%7C%5Cnabla%5Cpsi%7C%5E2"> は二乗なので、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%7C%5Cnabla%5Cpsi%7C%5E2%5Cgeq%200%0A"></p>
+<p>です。</p>
+<p>非負の量を領域全体で積分した結果が0なら、その量は領域内のすべての点で0でなければなりません。したがって、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%7C%5Cnabla%5Cpsi%7C%5E2=0%0A"></p>
+<p>であり、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Cpsi=%5Cboldsymbol%7B0%7D%0A"></p>
+<p>です。</p>
+<div class="callout callout-style-default callout-note callout-titled" title="なぜ「ほとんど至る所」ではなく全点か">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>なぜ「ほとんど至る所」ではなく全点か
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>積分論だけでは「ほとんど至る所で0」と結論するのが一般的です。しかし、ここでは通常 <img src="https://latex.codecogs.com/png.latex?%5Cpsi"> は十分滑らかであり、<img src="https://latex.codecogs.com/png.latex?%5Cnabla%5Cpsi"> は連続と考えます。もし一点で0でなければ、その近くでも正となり、積分が正になってしまいます。</p>
+</div>
+</div>
+</section>
+<section id="step-5勾配が0なら定数" class="level3" data-number="4.6">
+<h3 data-number="4.6" class="anchored" data-anchor-id="step-5勾配が0なら定数"><span class="header-section-number">4.6</span> Step 5：勾配が0なら定数</h3>
+<p>勾配が0であるとは、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cfrac%7B%5Cpartial%5Cpsi%7D%7B%5Cpartial%20x%7D%0A=%0A%5Cfrac%7B%5Cpartial%5Cpsi%7D%7B%5Cpartial%20y%7D%0A=%0A%5Cfrac%7B%5Cpartial%5Cpsi%7D%7B%5Cpartial%20z%7D%0A=0%0A"></p>
+<p>ということです。</p>
+<p>したがって、連結な領域 <img src="https://latex.codecogs.com/png.latex?V"> の中では <img src="https://latex.codecogs.com/png.latex?%5Cpsi"> は一定です。</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cpsi=C%0A"></p>
+<p>しかし境界上で <img src="https://latex.codecogs.com/png.latex?%5Cpsi=0"> なので、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AC=0%0A"></p>
+<p>です。</p>
+<p>よって、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cpsi=0%0A"></p>
+<p>すなわち、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cphi_2-%5Cphi_1=0%0A"></p>
+<p>となります。したがって、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboxed%7B%5Cphi_1=%5Cphi_2%7D%0A"></p>
+<p>です。</p>
+<p>以上により、領域内の電荷密度 <img src="https://latex.codecogs.com/png.latex?%5Crho"> と境界上のポテンシャル <img src="https://latex.codecogs.com/png.latex?%5Cphi%7C_S"> が与えられたとき、ポアソン方程式の解は一意に定まることが示されました。</p>
+</section>
+</section>
+<section id="証明全体の流れ" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="証明全体の流れ"><span class="header-section-number">5</span> 証明全体の流れ</h2>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart TD
+  A[同じ条件を満たす二つの解&lt;br/&gt;φ₁, φ₂を仮定] --&gt; B[差 ψ=φ₂-φ₁ を定義]
+  B --&gt; C[右辺が打ち消され&lt;br/&gt;∇²ψ=0]
+  B --&gt; D[境界値が同じなので&lt;br/&gt;ψ=0 on S]
+  C --&gt; E[グリーンの第一恒等式]
+  D --&gt; E
+  E --&gt; F[∫V |∇ψ|² dV=0]
+  F --&gt; G[∇ψ=0]
+  G --&gt; H[ψは定数]
+  H --&gt; I[境界で0なので ψ=0]
+  I --&gt; J[φ₁=φ₂]
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+</section>
+<section id="試験答案としてまとめる場合" class="level2" data-number="6">
+<h2 data-number="6" class="anchored" data-anchor-id="試験答案としてまとめる場合"><span class="header-section-number">6</span> 試験答案としてまとめる場合</h2>
+<div class="callout-example" title="答案例">
+<p>ガウスの法則と静電ポテンシャルの定義は、それぞれ</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Ccdot%5Cboldsymbol%7BE%7D=%5Cfrac%7B%5Crho%7D%7B%5Cvarepsilon_0%7D,%0A%5Cqquad%0A%5Cboldsymbol%7BE%7D=-%5Cnabla%5Cphi%0A"></p>
+<p>である。後者を前者に代入すると、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A-%5Cnabla%5Ccdot%5Cnabla%5Cphi%0A=%0A-%5Cnabla%5E2%5Cphi%0A=%0A%5Cfrac%7B%5Crho%7D%7B%5Cvarepsilon_0%7D%0A"></p>
+<p>であるから、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2%5Cphi=-%5Cfrac%7B%5Crho%7D%7B%5Cvarepsilon_0%7D%0A"></p>
+<p>を得る。</p>
+<p>次に、同じ電荷分布 <img src="https://latex.codecogs.com/png.latex?%5Crho"> と同じ境界値を満たす二つの解を <img src="https://latex.codecogs.com/png.latex?%5Cphi_1,%5Cphi_2"> とし、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cpsi=%5Cphi_2-%5Cphi_1%0A"></p>
+<p>とおく。両解のポアソン方程式を引くことにより</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2%5Cpsi=0%0A"></p>
+<p>であり、境界 <img src="https://latex.codecogs.com/png.latex?S"> 上では</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cpsi%7C_S=0%0A"></p>
+<p>である。グリーンの第一恒等式より、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ciiint_V%5Cpsi%5Cnabla%5E2%5Cpsi%5C,dV%0A=%0A%5Ciint_S(%5Cpsi%5Cnabla%5Cpsi)%5Ccdot%20d%5Cboldsymbol%7BS%7D%0A-%0A%5Ciiint_V%7C%5Cnabla%5Cpsi%7C%5E2%5C,dV%0A"></p>
+<p>である。左辺は <img src="https://latex.codecogs.com/png.latex?%5Cnabla%5E2%5Cpsi=0"> より0、表面積分は <img src="https://latex.codecogs.com/png.latex?%5Cpsi%7C_S=0"> より0であるため、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ciiint_V%7C%5Cnabla%5Cpsi%7C%5E2%5C,dV=0%0A"></p>
+<p>を得る。被積分関数は非負なので <img src="https://latex.codecogs.com/png.latex?%5Cnabla%5Cpsi=%5Cboldsymbol%7B0%7D"> である。したがって、連結な領域内で <img src="https://latex.codecogs.com/png.latex?%5Cpsi"> は定数であり、境界上で0であることから <img src="https://latex.codecogs.com/png.latex?%5Cpsi=0"> である。よって</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cphi_1=%5Cphi_2%0A"></p>
+<p>となり、解の一意性が示された。</p>
+</div>
+</section>
+<section id="よくある疑問" class="level2" data-number="7">
+<h2 data-number="7" class="anchored" data-anchor-id="よくある疑問"><span class="header-section-number">7</span> よくある疑問</h2>
+<section id="一意性を示したなら解が存在することも示したのか" class="level3" data-number="7.1">
+<h3 data-number="7.1" class="anchored" data-anchor-id="一意性を示したなら解が存在することも示したのか"><span class="header-section-number">7.1</span> 一意性を示したなら、解が存在することも示したのか</h3>
+<p>いいえ。</p>
+<ul>
+<li><strong>存在</strong>：条件を満たす解が少なくとも一つある</li>
+<li><strong>一意性</strong>：条件を満たす解が二つ以上はない</li>
+</ul>
+<p>今回示したのは一意性です。解の存在には、別の議論が必要です。</p>
+<p><a href="../../notes/electromagnetism/theory/boundary-value-problems.html">境界値問題と一意性定理の詳しい解説</a></p>
+</section>
+<section id="なぜ-phi_2phi_1f-と書けるのか" class="level3" data-number="7.2">
+<h3 data-number="7.2" class="anchored" data-anchor-id="なぜ-phi_2phi_1f-と書けるのか"><span class="header-section-number">7.2</span> なぜ <img src="https://latex.codecogs.com/png.latex?%5Cphi_2=%5Cphi_1+f"> と書けるのか</h3>
+<p>二つの関数の差を</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Af=%5Cphi_2-%5Cphi_1%0A"></p>
+<p>と定義すれば、必ず</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cphi_2=%5Cphi_1+f%0A"></p>
+<p>と書けます。特別な仮定ではなく、単なる差の定義です。</p>
+</section>
+<section id="なぜ差はラプラス方程式を満たすのか" class="level3" data-number="7.3">
+<h3 data-number="7.3" class="anchored" data-anchor-id="なぜ差はラプラス方程式を満たすのか"><span class="header-section-number">7.3</span> なぜ差はラプラス方程式を満たすのか</h3>
+<p>ポアソン方程式が線形だからです。同じ右辺を持つ二つの方程式を引くと、右辺が0になります。</p>
+</section>
+<section id="境界値がポテンシャルではなく法線微分ならどうなるか" class="level3" data-number="7.4">
+<h3 data-number="7.4" class="anchored" data-anchor-id="境界値がポテンシャルではなく法線微分ならどうなるか"><span class="header-section-number">7.4</span> 境界値がポテンシャルではなく法線微分ならどうなるか</h3>
+<p>それはノイマン境界条件です。この場合、ポテンシャルは一般に<strong>加法定数を除いて</strong>一意になります。</p>
+<p><a href="../../notes/electromagnetism/theory/boundary-value-problems.html#dirichlet-neumann">ディリクレ条件とノイマン条件</a></p>
+</section>
+</section>
+<section id="関連ページ" class="level2" data-number="8">
+<h2 data-number="8" class="anchored" data-anchor-id="関連ページ"><span class="header-section-number">8</span> 関連ページ</h2>
+<ul>
+<li><a href="../../notes/electromagnetism/theory/maxwell-gauss-law.html">ガウスの法則</a></li>
+<li><a href="../../notes/electromagnetism/theory/electrostatic-potential.html">静電ポテンシャル</a></li>
+<li><a href="../../notes/electromagnetism/theory/nabla-laplacian.html">ナブラ・発散・ラプラシアン</a></li>
+<li><a href="../../notes/electromagnetism/theory/greens-first-identity.html">グリーンの第一恒等式</a></li>
+<li><a href="../../notes/electromagnetism/theory/boundary-value-problems.html">境界値問題と一意性定理</a></li>
+</ul>
+
+
+</section>
+
+ ]]></description>
+  <guid>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/poisson-equation-uniqueness.html</guid>
+  <pubDate>Fri, 24 Jul 2026 08:11:59 GMT</pubDate>
+</item>
+<item>
+  <title>境界値問題と一意性定理</title>
+  <link>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/theory/boundary-value-problems.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="微分方程式だけでは解は決まらない" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="微分方程式だけでは解は決まらない"><span class="header-section-number">1</span> 微分方程式だけでは解は決まらない</h2>
+<p>簡単な例として、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cfrac%7Bd%5E2y%7D%7Bdx%5E2%7D=0%0A"></p>
+<p>を考えます。</p>
+<p>積分すると、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Ay=ax+b%0A"></p>
+<p>です。<img src="https://latex.codecogs.com/png.latex?a,b"> は自由なので、微分方程式だけでは解は一つに決まりません。</p>
+<p>そこで、端点での値などの追加条件が必要です。偏微分方程式では、この追加条件を境界条件と呼びます。</p>
+</section>
+<section id="dirichlet-neumann" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="dirichlet-neumann"><span class="header-section-number">2</span> ディリクレ境界条件</h2>
+<p>境界上で関数そのものを指定する条件です。</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cleft.%5Cphi%5Cright%7C_S=g%0A"></p>
+<p>ポアソン方程式</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2%5Cphi%0A=%0A-%5Cfrac%7B%5Crho%7D%7B%5Cvarepsilon_0%7D%0A"></p>
+<p>とディリクレ境界条件を組み合わせた問題を、ディリクレ境界値問題と呼びます。</p>
+<p>今回の問題はこの型です。</p>
+<section id="一意性" class="level3" data-number="2.1">
+<h3 data-number="2.1" class="anchored" data-anchor-id="一意性"><span class="header-section-number">2.1</span> 一意性</h3>
+<p>同じ <img src="https://latex.codecogs.com/png.latex?%5Crho"> と同じ境界値 <img src="https://latex.codecogs.com/png.latex?g"> を満たす二つの解の差 <img src="https://latex.codecogs.com/png.latex?%5Cpsi"> は、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2%5Cpsi=0,%0A%5Cqquad%0A%5Cpsi%7C_S=0%0A"></p>
+<p>を満たします。</p>
+<p>グリーンの第一恒等式から <img src="https://latex.codecogs.com/png.latex?%5Cnabla%5Cpsi=0"> となり、境界値より <img src="https://latex.codecogs.com/png.latex?%5Cpsi=0"> です。したがって解は一意です。</p>
+</section>
+</section>
+<section id="ノイマン境界条件" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="ノイマン境界条件"><span class="header-section-number">3</span> ノイマン境界条件</h2>
+<p>境界の法線方向微分を指定する条件です。</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cleft.%0A%5Cfrac%7B%5Cpartial%5Cphi%7D%7B%5Cpartial%20n%7D%0A%5Cright%7C_S%0A=h%0A"></p>
+<p>ここで、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cfrac%7B%5Cpartial%5Cphi%7D%7B%5Cpartial%20n%7D%0A=%0A%5Cnabla%5Cphi%5Ccdot%5Cboldsymbol%7Bn%7D%0A"></p>
+<p>です。</p>
+<p>静電場では、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7BE%7D=-%5Cnabla%5Cphi%0A"></p>
+<p>なので、法線方向の電場成分を指定する条件に対応します。</p>
+<section id="なぜ定数の自由が残るか" class="level3" data-number="3.1">
+<h3 data-number="3.1" class="anchored" data-anchor-id="なぜ定数の自由が残るか"><span class="header-section-number">3.1</span> なぜ定数の自由が残るか</h3>
+<p><img src="https://latex.codecogs.com/png.latex?%5Cphi"> が解なら、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cphi+C%0A"></p>
+<p>も同じ法線微分を持ちます。</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cfrac%7B%5Cpartial%7D%7B%5Cpartial%20n%7D(%5Cphi+C)%0A=%0A%5Cfrac%7B%5Cpartial%5Cphi%7D%7B%5Cpartial%20n%7D%0A"></p>
+<p>したがって、ノイマン問題では一般に、解は加法定数を除いて一意です。</p>
+</section>
+</section>
+<section id="ノイマン問題の整合条件" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="ノイマン問題の整合条件"><span class="header-section-number">4</span> ノイマン問題の整合条件</h2>
+<p>ポアソン方程式を領域で積分すると、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ciiint_V%5Cnabla%5E2%5Cphi%5C,dV%0A=%0A-%5Cfrac%7B1%7D%7B%5Cvarepsilon_0%7D%0A%5Ciiint_V%5Crho%5C,dV%0A"></p>
+<p>です。</p>
+<p>発散定理より、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ciint_S%5Cnabla%5Cphi%5Ccdot%20d%5Cboldsymbol%7BS%7D%0A=%0A-%5Cfrac%7BQ_%7B%5Cmathrm%7Bin%7D%7D%7D%7B%5Cvarepsilon_0%7D%0A"></p>
+<p>です。</p>
+<p>したがって、境界上で指定する法線微分は、領域内の総電荷と矛盾しない必要があります。</p>
+</section>
+<section id="存在と一意性の違い" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="存在と一意性の違い"><span class="header-section-number">5</span> 存在と一意性の違い</h2>
+<section id="存在" class="level3" data-number="5.1">
+<h3 data-number="5.1" class="anchored" data-anchor-id="存在"><span class="header-section-number">5.1</span> 存在</h3>
+<p>条件を満たす解が少なくとも一つあることです。</p>
+</section>
+<section id="一意性-1" class="level3" data-number="5.2">
+<h3 data-number="5.2" class="anchored" data-anchor-id="一意性-1"><span class="header-section-number">5.2</span> 一意性</h3>
+<p>条件を満たす解が二つ以上ないことです。</p>
+<p>一意性を証明しても、解の存在までは自動的には保証されません。</p>
+<p>たとえば「条件を満たすものは高々一つ」と分かっても、「実際に一つある」とは限らないからです。</p>
+</section>
+</section>
+<section id="線形方程式で差を考える一般原理" class="level2" data-number="6">
+<h2 data-number="6" class="anchored" data-anchor-id="線形方程式で差を考える一般原理"><span class="header-section-number">6</span> 線形方程式で差を考える一般原理</h2>
+<p>線形作用素 <img src="https://latex.codecogs.com/png.latex?L"> に対し、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AL%5Cphi=s%0A"></p>
+<p>を考えます。</p>
+<p>二つの解 <img src="https://latex.codecogs.com/png.latex?%5Cphi_1,%5Cphi_2"> が同じ右辺 <img src="https://latex.codecogs.com/png.latex?s"> を満たすなら、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AL(%5Cphi_2-%5Cphi_1)%0A=%0AL%5Cphi_2-L%5Cphi_1%0A=s-s=0%0A"></p>
+<p>です。</p>
+<p>したがって、一意性問題は斉次方程式</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AL%5Cpsi=0%0A"></p>
+<p>の解が境界条件のもとで <img src="https://latex.codecogs.com/png.latex?%5Cpsi=0"> だけか、という問題に帰着します。</p>
+<p>この考え方は、</p>
+<ul>
+<li>ポアソン方程式</li>
+<li>熱方程式</li>
+<li>波動方程式</li>
+<li>シュレーディンガー方程式</li>
+</ul>
+<p>など、多くの線形偏微分方程式で使われます。</p>
+</section>
+<section id="最大値原理による別証明" class="level2" data-number="7">
+<h2 data-number="7" class="anchored" data-anchor-id="最大値原理による別証明"><span class="header-section-number">7</span> 最大値原理による別証明</h2>
+<p>ラプラス方程式を満たす調和関数は、領域内部で境界値を超える最大値や最小値を取れない、という最大値原理があります。</p>
+<p><img src="https://latex.codecogs.com/png.latex?%5Cpsi"> が</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2%5Cpsi=0%0A"></p>
+<p>を満たし、境界上で</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cpsi=0%0A"></p>
+<p>なら、最大値も最小値も0です。したがって、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cpsi=0%0A"></p>
+<p>となります。</p>
+<p>これはグリーンの恒等式とは別の一意性証明です。</p>
+<div class="callout callout-style-default callout-note callout-titled" title="今回の答案では">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>今回の答案では
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>問題文でグリーンの恒等式が与えられているため、試験答案ではエネルギー積分を用いる証明を書くのが自然です。</p>
+</div>
+</div>
+<p><a href="../../../notes/electromagnetism/poisson-equation-uniqueness.html">問題解説へ戻る</a></p>
+
+
+</section>
+
+ ]]></description>
+  <guid>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/theory/boundary-value-problems.html</guid>
+  <pubDate>Fri, 24 Jul 2026 08:11:59 GMT</pubDate>
+</item>
+<item>
+  <title>静電ポテンシャルと電場</title>
+  <link>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/theory/electrostatic-potential.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="ポテンシャルを導入する理由" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="ポテンシャルを導入する理由"><span class="header-section-number">1</span> ポテンシャルを導入する理由</h2>
+<p>電場 <img src="https://latex.codecogs.com/png.latex?%5Cboldsymbol%7BE%7D"> は向きと大きさを持つベクトルです。三次元では、各点で三つの成分を扱う必要があります。</p>
+<p>一方、静電ポテンシャル <img src="https://latex.codecogs.com/png.latex?%5Cphi"> は各点に一つの数を割り当てるスカラーです。</p>
+<p>静電場では、ベクトル場 <img src="https://latex.codecogs.com/png.latex?%5Cboldsymbol%7BE%7D"> を一つのスカラー関数 <img src="https://latex.codecogs.com/png.latex?%5Cphi"> から復元できます。</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboxed%7B%0A%5Cboldsymbol%7BE%7D=-%5Cnabla%5Cphi%0A%7D%0A"></p>
+</section>
+<section id="電位差と仕事" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="電位差と仕事"><span class="header-section-number">2</span> 電位差と仕事</h2>
+<p>点 <img src="https://latex.codecogs.com/png.latex?A"> から点 <img src="https://latex.codecogs.com/png.latex?B"> まで単位正電荷をゆっくり運ぶとき、電位差は</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cphi(B)-%5Cphi(A)%0A=%0A-%5Cint_A%5EB%5Cboldsymbol%7BE%7D%5Ccdot%20d%5Cboldsymbol%7B%5Cell%7D%0A"></p>
+<p>で定義されます。</p>
+<p>静電場では</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Ctimes%5Cboldsymbol%7BE%7D=0%0A"></p>
+<p>なので、この積分は経路に依存せず、始点と終点だけで決まります。</p>
+</section>
+<section id="勾配の意味" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="勾配の意味"><span class="header-section-number">3</span> 勾配の意味</h2>
+<p>スカラー関数 <img src="https://latex.codecogs.com/png.latex?%5Cphi(x,y,z)"> の勾配は、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Cphi%0A=%0A%5Cleft(%0A%5Cfrac%7B%5Cpartial%5Cphi%7D%7B%5Cpartial%20x%7D,%0A%5Cfrac%7B%5Cpartial%5Cphi%7D%7B%5Cpartial%20y%7D,%0A%5Cfrac%7B%5Cpartial%5Cphi%7D%7B%5Cpartial%20z%7D%0A%5Cright)%0A"></p>
+<p>です。</p>
+<p>これは、<img src="https://latex.codecogs.com/png.latex?%5Cphi"> が最も急激に増える方向を向きます。</p>
+<p>したがって、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7BE%7D=-%5Cnabla%5Cphi%0A"></p>
+<p>は、電場がポテンシャルの最も急激に減少する方向を向くことを意味します。</p>
+</section>
+<section id="一次元の例" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="一次元の例"><span class="header-section-number">4</span> 一次元の例</h2>
+<p><img src="https://latex.codecogs.com/png.latex?%5Cphi(x)=ax+b"> とすると、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AE_x%0A=%0A-%5Cfrac%7Bd%5Cphi%7D%7Bdx%7D%0A=-a%0A"></p>
+<p>です。</p>
+<p>ポテンシャルが右へ行くほど増えるなら <img src="https://latex.codecogs.com/png.latex?a%3E0"> なので、電場は左向きです。</p>
+</section>
+<section id="等電位面" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="等電位面"><span class="header-section-number">5</span> 等電位面</h2>
+<p><img src="https://latex.codecogs.com/png.latex?%5Cphi"> が一定である面を等電位面と呼びます。</p>
+<p>等電位面に沿って移動すると、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Ad%5Cphi=0%0A"></p>
+<p>です。</p>
+<p>一方、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Ad%5Cphi%0A=%0A%5Cnabla%5Cphi%5Ccdot%20d%5Cboldsymbol%7B%5Cell%7D%0A"></p>
+<p>なので、等電位面に沿う変位は <img src="https://latex.codecogs.com/png.latex?%5Cnabla%5Cphi"> と垂直です。よって電場も等電位面に垂直です。</p>
+</section>
+<section id="ポテンシャルには基準の自由がある" class="level2" data-number="6">
+<h2 data-number="6" class="anchored" data-anchor-id="ポテンシャルには基準の自由がある"><span class="header-section-number">6</span> ポテンシャルには基準の自由がある</h2>
+<p><img src="https://latex.codecogs.com/png.latex?%5Cphi"> に定数 <img src="https://latex.codecogs.com/png.latex?C"> を加えても、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla(%5Cphi+C)=%5Cnabla%5Cphi%0A"></p>
+<p>なので、電場は変わりません。</p>
+<p>したがって、物理的に重要なのは絶対的なポテンシャルそのものではなく、主に電位差です。</p>
+<p>ただし、境界上のポテンシャルを具体的に指定するディリクレ境界条件では、その基準も固定されます。</p>
+</section>
+<section id="元の問題との関係" class="level2" data-number="7">
+<h2 data-number="7" class="anchored" data-anchor-id="元の問題との関係"><span class="header-section-number">7</span> 元の問題との関係</h2>
+<p>ガウスの法則へ</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7BE%7D=-%5Cnabla%5Cphi%0A"></p>
+<p>を代入すると、ポアソン方程式が得られます。</p>
+<p><a href="../../../notes/electromagnetism/poisson-equation-uniqueness.html#derive-poisson">問題解説へ戻る</a></p>
+
+
+</section>
+
+ ]]></description>
+  <guid>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/theory/electrostatic-potential.html</guid>
+  <pubDate>Fri, 24 Jul 2026 08:11:59 GMT</pubDate>
+</item>
+<item>
+  <title>グリーンの第一恒等式</title>
+  <link>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/theory/greens-first-identity.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="恒等式" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="恒等式"><span class="header-section-number">1</span> 恒等式</h2>
+<p>十分滑らかなスカラー関数 <img src="https://latex.codecogs.com/png.latex?u,v"> に対し、グリーンの第一恒等式は</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ciiint_V%0A%5Cleft(%0Au%5Cnabla%5E2v+%5Cnabla%20u%5Ccdot%5Cnabla%20v%0A%5Cright)dV%0A=%0A%5Ciint_S%0Au%5Cnabla%20v%5Ccdot%20d%5Cboldsymbol%7BS%7D%0A"></p>
+<p>です。</p>
+<p>整理すると、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboxed%7B%0A%5Ciiint_Vu%5Cnabla%5E2v%5C,dV%0A=%0A%5Ciint_Su%5Cnabla%20v%5Ccdot%20d%5Cboldsymbol%7BS%7D%0A-%0A%5Ciiint_V%5Cnabla%20u%5Ccdot%5Cnabla%20v%5C,dV%0A%7D%0A"></p>
+<p>となります。</p>
+<p><img src="https://latex.codecogs.com/png.latex?u=v=%5Cpsi"> とすれば、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ciiint_V%5Cpsi%5Cnabla%5E2%5Cpsi%5C,dV%0A=%0A%5Ciint_S(%5Cpsi%5Cnabla%5Cpsi)%5Ccdot%20d%5Cboldsymbol%7BS%7D%0A-%0A%5Ciiint_V%7C%5Cnabla%5Cpsi%7C%5E2%5C,dV%0A"></p>
+<p>です。</p>
+</section>
+<section id="どこから出てくるか" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="どこから出てくるか"><span class="header-section-number">2</span> どこから出てくるか</h2>
+<p>積の発散について、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Ccdot(u%5Cnabla%20v)%0A=%0A%5Cnabla%20u%5Ccdot%5Cnabla%20v%0A+%0Au%5Cnabla%5E2v%0A"></p>
+<p>が成立します。</p>
+<p>これは一次元の積の微分</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cfrac%7Bd%7D%7Bdx%7D%0A%5Cleft(%0Au%5Cfrac%7Bdv%7D%7Bdx%7D%0A%5Cright)%0A=%0A%5Cfrac%7Bdu%7D%7Bdx%7D%5Cfrac%7Bdv%7D%7Bdx%7D%0A+%0Au%5Cfrac%7Bd%5E2v%7D%7Bdx%5E2%7D%0A"></p>
+<p>の三次元版です。</p>
+<p>両辺を領域 <img src="https://latex.codecogs.com/png.latex?V"> で積分すると、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ciiint_V%5Cnabla%5Ccdot(u%5Cnabla%20v)%5C,dV%0A=%0A%5Ciiint_V%0A%5Cleft(%0A%5Cnabla%20u%5Ccdot%5Cnabla%20v%0A+%0Au%5Cnabla%5E2v%0A%5Cright)dV%0A"></p>
+<p>です。</p>
+<p>左辺へ発散定理を使えば、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ciint_Su%5Cnabla%20v%5Ccdot%20d%5Cboldsymbol%7BS%7D%0A=%0A%5Ciiint_V%0A%5Cleft(%0A%5Cnabla%20u%5Ccdot%5Cnabla%20v%0A+%0Au%5Cnabla%5E2v%0A%5Cright)dV%0A"></p>
+<p>となり、グリーンの第一恒等式が得られます。</p>
+</section>
+<section id="一次元の部分積分との対応" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="一次元の部分積分との対応"><span class="header-section-number">3</span> 一次元の部分積分との対応</h2>
+<p>一次元の部分積分は、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cint_a%5Ebu%5C,v''%5C,dx%0A=%0A%5Cleft%5Buv'%5Cright%5D_a%5Eb%0A-%0A%5Cint_a%5Ebu'v'%5C,dx%0A"></p>
+<p>です。</p>
+<p>対応は次のとおりです。</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>一次元</th>
+<th>三次元</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>区間 <img src="https://latex.codecogs.com/png.latex?%5Ba,b%5D"></td>
+<td>領域 <img src="https://latex.codecogs.com/png.latex?V"></td>
+</tr>
+<tr class="even">
+<td>端点 <img src="https://latex.codecogs.com/png.latex?a,b"></td>
+<td>境界面 <img src="https://latex.codecogs.com/png.latex?S"></td>
+</tr>
+<tr class="odd">
+<td><img src="https://latex.codecogs.com/png.latex?v'"></td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cnabla%20v"></td>
+</tr>
+<tr class="even">
+<td><img src="https://latex.codecogs.com/png.latex?v''"></td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cnabla%5E2v"></td>
+</tr>
+<tr class="odd">
+<td>端点項 <img src="https://latex.codecogs.com/png.latex?%5Buv'%5D_a%5Eb"></td>
+<td>表面積分</td>
+</tr>
+</tbody>
+</table>
+<p>したがって、グリーンの第一恒等式は「多次元の部分積分」と考えられます。</p>
+</section>
+<section id="一意性証明で何をしているか" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="一意性証明で何をしているか"><span class="header-section-number">4</span> 一意性証明で何をしているか</h2>
+<p>一意性証明では、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2%5Cpsi=0%0A"></p>
+<p>かつ</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cpsi%7C_S=0%0A"></p>
+<p>です。</p>
+<p>このため、</p>
+<ul>
+<li>体積積分 <img src="https://latex.codecogs.com/png.latex?%5Cint%5Cpsi%5Cnabla%5E2%5Cpsi"> は0</li>
+<li>境界積分 <img src="https://latex.codecogs.com/png.latex?%5Cint_S%5Cpsi%5Cnabla%5Cpsi%5Ccdot%20d%5Cboldsymbol%7BS%7D"> も0</li>
+</ul>
+<p>となり、残るのは</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ciiint_V%7C%5Cnabla%5Cpsi%7C%5E2%5C,dV=0%0A"></p>
+<p>です。</p>
+<p>これは「関数の変化の大きさ」が領域全体で0であることを表します。したがって、<img src="https://latex.codecogs.com/png.latex?%5Cpsi"> は変化せず、定数になります。</p>
+</section>
+<section id="エネルギーとの関係" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="エネルギーとの関係"><span class="header-section-number">5</span> エネルギーとの関係</h2>
+<p>静電場では、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7BE%7D=-%5Cnabla%5Cphi%0A"></p>
+<p>なので、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%7C%5Cnabla%5Cphi%7C%5E2=%7C%5Cboldsymbol%7BE%7D%7C%5E2%0A"></p>
+<p>です。</p>
+<p>電場のエネルギー密度は</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Au_E=%5Cfrac%7B%5Cvarepsilon_0%7D%7B2%7D%7C%5Cboldsymbol%7BE%7D%7C%5E2%0A"></p>
+<p>です。</p>
+<p>したがって、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ciiint_V%7C%5Cnabla%5Cpsi%7C%5E2%5C,dV%0A"></p>
+<p>は、差のポテンシャルが作る仮想的な電場のエネルギーに対応します。これが0なら、その電場は存在せず、二つの解は同じであると理解できます。</p>
+<p><a href="../../../notes/electromagnetism/poisson-equation-uniqueness.html#green-step">問題解説へ戻る</a></p>
+
+
+</section>
+
+ ]]></description>
+  <guid>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/theory/greens-first-identity.html</guid>
+  <pubDate>Fri, 24 Jul 2026 08:11:59 GMT</pubDate>
+</item>
+<item>
+  <title>ガウスの法則とマクスウェル方程式</title>
+  <link>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/theory/maxwell-gauss-law.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="ガウスの法則とは" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="ガウスの法則とは"><span class="header-section-number">1</span> ガウスの法則とは</h2>
+<p>ガウスの法則は、電荷が電場の源であることを表す法則です。</p>
+<p>積分形では、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ciint_S%5Cboldsymbol%7BE%7D%5Ccdot%20d%5Cboldsymbol%7BS%7D%0A=%0A%5Cfrac%7BQ_%7B%5Cmathrm%7Bin%7D%7D%7D%7B%5Cvarepsilon_0%7D%0A"></p>
+<p>と書きます。</p>
+<p>左辺は閉曲面 <img src="https://latex.codecogs.com/png.latex?S"> を外向きに通り抜ける電場の総量、右辺はその曲面の内部にある全電荷です。</p>
+</section>
+<section id="電束の意味" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="電束の意味"><span class="header-section-number">2</span> 電束の意味</h2>
+<p>面積ベクトル <img src="https://latex.codecogs.com/png.latex?d%5Cboldsymbol%7BS%7D"> は、面に垂直で外向きの微小ベクトルです。</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7BE%7D%5Ccdot%20d%5Cboldsymbol%7BS%7D%0A"></p>
+<p>は、電場のうち面を垂直に貫く成分を数えます。</p>
+<ul>
+<li>電場が外向きなら正</li>
+<li>電場が内向きなら負</li>
+<li>電場が面に平行なら0</li>
+</ul>
+</section>
+<section id="微分形" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="微分形"><span class="header-section-number">3</span> 微分形</h2>
+<p>電荷が連続的に分布しているとき、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AQ_%7B%5Cmathrm%7Bin%7D%7D%0A=%0A%5Ciiint_V%5Crho%5C,dV%0A"></p>
+<p>です。</p>
+<p>また、発散定理より、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ciint_S%5Cboldsymbol%7BE%7D%5Ccdot%20d%5Cboldsymbol%7BS%7D%0A=%0A%5Ciiint_V%5Cnabla%5Ccdot%5Cboldsymbol%7BE%7D%5C,dV%0A"></p>
+<p>です。</p>
+<p>したがって、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ciiint_V%5Cnabla%5Ccdot%5Cboldsymbol%7BE%7D%5C,dV%0A=%0A%5Ciiint_V%5Cfrac%7B%5Crho%7D%7B%5Cvarepsilon_0%7D%5C,dV%0A"></p>
+<p>となります。</p>
+<p>任意の領域 <img src="https://latex.codecogs.com/png.latex?V"> で成立するため、被積分関数が等しく、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboxed%7B%0A%5Cnabla%5Ccdot%5Cboldsymbol%7BE%7D%0A=%0A%5Cfrac%7B%5Crho%7D%7B%5Cvarepsilon_0%7D%0A%7D%0A"></p>
+<p>を得ます。これがガウスの法則の微分形です。</p>
+</section>
+<section id="直感的な意味" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="直感的な意味"><span class="header-section-number">4</span> 直感的な意味</h2>
+<p>発散</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Ccdot%5Cboldsymbol%7BE%7D%0A"></p>
+<p>は、一点の近くから電場がどれだけ湧き出しているかを表します。</p>
+<ul>
+<li>正電荷の近く：電場が外向きに出るので正</li>
+<li>負電荷の近く：電場が内向きに入るので負</li>
+<li>電荷のない場所：正味の湧き出しがないので0</li>
+</ul>
+</section>
+<section id="マクスウェル方程式の中での位置" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="マクスウェル方程式の中での位置"><span class="header-section-number">5</span> マクスウェル方程式の中での位置</h2>
+<p>真空中のマクスウェル方程式は、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Ccdot%5Cboldsymbol%7BE%7D%0A=%0A%5Cfrac%7B%5Crho%7D%7B%5Cvarepsilon_0%7D,%0A"></p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Ccdot%5Cboldsymbol%7BB%7D=0,%0A"></p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Ctimes%5Cboldsymbol%7BE%7D%0A=%0A-%5Cfrac%7B%5Cpartial%5Cboldsymbol%7BB%7D%7D%7B%5Cpartial%20t%7D,%0A"></p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Ctimes%5Cboldsymbol%7BB%7D%0A=%0A%5Cmu_0%5Cboldsymbol%7BJ%7D%0A+%0A%5Cmu_0%5Cvarepsilon_0%0A%5Cfrac%7B%5Cpartial%5Cboldsymbol%7BE%7D%7D%7B%5Cpartial%20t%7D%0A"></p>
+<p>です。</p>
+<p>静電場では時間変化がないため、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cfrac%7B%5Cpartial%5Cboldsymbol%7BB%7D%7D%7B%5Cpartial%20t%7D=0%0A"></p>
+<p>となり、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Ctimes%5Cboldsymbol%7BE%7D=0%0A"></p>
+<p>です。この性質によって静電ポテンシャルを導入できます。</p>
+<p><a href="../../../notes/electromagnetism/theory/electrostatic-potential.html">静電ポテンシャルの解説へ</a></p>
+</section>
+<section id="元の問題との関係" class="level2" data-number="6">
+<h2 data-number="6" class="anchored" data-anchor-id="元の問題との関係"><span class="header-section-number">6</span> 元の問題との関係</h2>
+<p>ポアソン方程式の導出では、微分形</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Ccdot%5Cboldsymbol%7BE%7D%0A=%0A%5Cfrac%7B%5Crho%7D%7B%5Cvarepsilon_0%7D%0A"></p>
+<p>に</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7BE%7D=-%5Cnabla%5Cphi%0A"></p>
+<p>を代入します。</p>
+<p><a href="../../../notes/electromagnetism/poisson-equation-uniqueness.html#derive-poisson">問題解説へ戻る</a></p>
+
+
+</section>
+
+ ]]></description>
+  <guid>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/theory/maxwell-gauss-law.html</guid>
+  <pubDate>Fri, 24 Jul 2026 08:11:59 GMT</pubDate>
+</item>
+<item>
+  <title>ナブラ・発散・ラプラシアン</title>
+  <link>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/theory/nabla-laplacian.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="ナブラとは" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="ナブラとは"><span class="header-section-number">1</span> ナブラとは</h2>
+<p>直交座標では、ナブラを形式的に</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%0A=%0A%5Cleft(%0A%5Cfrac%7B%5Cpartial%7D%7B%5Cpartial%20x%7D,%0A%5Cfrac%7B%5Cpartial%7D%7B%5Cpartial%20y%7D,%0A%5Cfrac%7B%5Cpartial%7D%7B%5Cpartial%20z%7D%0A%5Cright)%0A"></p>
+<p>と書きます。</p>
+<p>ナブラは単独で一つの物理量を表すというより、後ろに置く関数やベクトル場によって役割が変わる微分演算子です。</p>
+</section>
+<section id="勾配nablaphi" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="勾配nablaphi"><span class="header-section-number">2</span> 勾配：<img src="https://latex.codecogs.com/png.latex?%5Cnabla%5Cphi"></h2>
+<p>スカラー関数 <img src="https://latex.codecogs.com/png.latex?%5Cphi"> にナブラを作用させると、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Cphi%0A=%0A%5Cleft(%0A%5Cfrac%7B%5Cpartial%5Cphi%7D%7B%5Cpartial%20x%7D,%0A%5Cfrac%7B%5Cpartial%5Cphi%7D%7B%5Cpartial%20y%7D,%0A%5Cfrac%7B%5Cpartial%5Cphi%7D%7B%5Cpartial%20z%7D%0A%5Cright)%0A"></p>
+<p>となります。</p>
+<p>結果はベクトルです。これは <img src="https://latex.codecogs.com/png.latex?%5Cphi"> が最も急に増える方向と、その増加率を表します。</p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+  A[スカラー φ] --&gt;|勾配 grad| B[ベクトル ∇φ]
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+</section>
+<section id="発散nablacdotboldsymbola" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="発散nablacdotboldsymbola"><span class="header-section-number">3</span> 発散：<img src="https://latex.codecogs.com/png.latex?%5Cnabla%5Ccdot%5Cboldsymbol%7BA%7D"></h2>
+<p>ベクトル場</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7BA%7D=(A_x,A_y,A_z)%0A"></p>
+<p>に対し、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Ccdot%5Cboldsymbol%7BA%7D%0A=%0A%5Cfrac%7B%5Cpartial%20A_x%7D%7B%5Cpartial%20x%7D%0A+%0A%5Cfrac%7B%5Cpartial%20A_y%7D%7B%5Cpartial%20y%7D%0A+%0A%5Cfrac%7B%5Cpartial%20A_z%7D%7B%5Cpartial%20z%7D%0A"></p>
+<p>です。</p>
+<p>結果はスカラーです。発散は、その点からベクトル場がどれだけ湧き出しているかを表します。</p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+  A[ベクトル A] --&gt;|発散 div| B[スカラー ∇·A]
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+</section>
+<section id="ラプラシアンnabla2phi" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="ラプラシアンnabla2phi"><span class="header-section-number">4</span> ラプラシアン：<img src="https://latex.codecogs.com/png.latex?%5Cnabla%5E2%5Cphi"></h2>
+<p>スカラー関数に勾配を作用させるとベクトル <img src="https://latex.codecogs.com/png.latex?%5Cnabla%5Cphi"> が得られます。そのベクトルの発散を取ると、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Ccdot(%5Cnabla%5Cphi)%0A"></p>
+<p>となります。</p>
+<p>これを</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2%5Cphi%0A"></p>
+<p>と書き、ラプラシアンと呼びます。</p>
+<p>直交座標では、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboxed%7B%0A%5Cnabla%5E2%5Cphi%0A=%0A%5Cfrac%7B%5Cpartial%5E2%5Cphi%7D%7B%5Cpartial%20x%5E2%7D%0A+%0A%5Cfrac%7B%5Cpartial%5E2%5Cphi%7D%7B%5Cpartial%20y%5E2%7D%0A+%0A%5Cfrac%7B%5Cpartial%5E2%5Cphi%7D%7B%5Cpartial%20z%5E2%7D%0A%7D%0A"></p>
+<p>です。</p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+  A[スカラー φ] --&gt;|勾配| B[ベクトル ∇φ]
+  B --&gt;|発散| C[スカラー ∇²φ]
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+</section>
+<section id="一次元での意味" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="一次元での意味"><span class="header-section-number">5</span> 一次元での意味</h2>
+<p>一次元では、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2%5Cphi%0A%5Clongrightarrow%0A%5Cfrac%7Bd%5E2%5Cphi%7D%7Bdx%5E2%7D%0A"></p>
+<p>です。</p>
+<p>二階微分はグラフの曲がり方を表します。</p>
+<ul>
+<li><img src="https://latex.codecogs.com/png.latex?%5Cphi''%3E0">：下に凸</li>
+<li><img src="https://latex.codecogs.com/png.latex?%5Cphi''%3C0">：上に凸</li>
+<li><img src="https://latex.codecogs.com/png.latex?%5Cphi''=0">：直線</li>
+</ul>
+<p>ポアソン方程式</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cphi''(x)%0A=%0A-%5Cfrac%7B%5Crho(x)%7D%7B%5Cvarepsilon_0%7D%0A"></p>
+<p>は、電荷密度がポテンシャルの曲がり方を決めることを表します。</p>
+</section>
+<section id="例" class="level2" data-number="6">
+<h2 data-number="6" class="anchored" data-anchor-id="例"><span class="header-section-number">6</span> 例</h2>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cphi=x%5E2+y%5E2+z%5E2%0A"></p>
+<p>なら、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cfrac%7B%5Cpartial%5E2%5Cphi%7D%7B%5Cpartial%20x%5E2%7D=2,%0A%5Cqquad%0A%5Cfrac%7B%5Cpartial%5E2%5Cphi%7D%7B%5Cpartial%20y%5E2%7D=2,%0A%5Cqquad%0A%5Cfrac%7B%5Cpartial%5E2%5Cphi%7D%7B%5Cpartial%20z%5E2%7D=2%0A"></p>
+<p>なので、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2%5Cphi=6%0A"></p>
+<p>です。</p>
+<p>一方、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cphi=x%5E2-y%5E2%0A"></p>
+<p>なら、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2%5Cphi=2-2=0%0A"></p>
+<p>です。この関数はラプラス方程式を満たします。</p>
+</section>
+<section id="線形性" class="level2" data-number="7">
+<h2 data-number="7" class="anchored" data-anchor-id="線形性"><span class="header-section-number">7</span> 線形性</h2>
+<p>ラプラシアンには、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2(a%5Cphi+b%5Cchi)%0A=%0Aa%5Cnabla%5E2%5Cphi+b%5Cnabla%5E2%5Cchi%0A"></p>
+<p>という線形性があります。</p>
+<p>特に、</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2(%5Cphi_2-%5Cphi_1)%0A=%0A%5Cnabla%5E2%5Cphi_2-%5Cnabla%5E2%5Cphi_1%0A"></p>
+<p>です。</p>
+<p>この性質が、一意性の証明で二つの解の差を考える根拠です。</p>
+<p><a href="../../../notes/electromagnetism/poisson-equation-uniqueness.html#difference-step">問題解説へ戻る</a></p>
+
+
+</section>
+
+ ]]></description>
+  <guid>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/theory/nabla-laplacian.html</guid>
+  <pubDate>Fri, 24 Jul 2026 08:11:59 GMT</pubDate>
+</item>
+</channel>
+</rss>
