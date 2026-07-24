@@ -1,0 +1,37 @@
+---
+title: "Subjects"
+---
+
+## 科目一覧
+
+::: {.subject-grid}
+::: {.subject-card}
+### [線型代数](subjects/linear-algebra.qmd)
+
+ベクトル空間、行列、線型写像、固有値、対角化。
+:::
+
+::: {.subject-card}
+### [微分積分学](subjects/calculus.qmd)
+
+極限、微分、積分、多変数関数、級数。
+:::
+
+::: {.subject-card}
+### [熱力学](subjects/thermodynamics.qmd)
+
+状態量、熱、仕事、エントロピー、熱力学ポテンシャル。
+:::
+
+::: {.subject-card}
+### [電磁気学](subjects/electromagnetism.qmd)
+
+静電場、静磁場、Maxwell 方程式、電磁波。
+:::
+
+::: {.subject-card}
+### [常微分方程式](subjects/ordinary-differential-equations.qmd)
+
+1階方程式、線型方程式、連立方程式、振動。
+:::
+:::

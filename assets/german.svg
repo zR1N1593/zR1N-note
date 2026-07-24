@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title">
+  <title id="title">ドイツ語の本と会話</title>
+  <defs>
+    <linearGradient id="bg" x1="24" x2="218" y1="20" y2="218" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff0d8"/>
+      <stop offset="1" stop-color="#e7f4ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="40" fill="url(#bg)"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="7">
+    <path d="M58 74h58c13 0 23 10 23 23v80H82c-13 0-24-11-24-24V74Z" stroke="#2f4a63"/>
+    <path d="M139 97c0-13 10-23 23-23h20v88h-43V97Z" stroke="#2f4a63"/>
+    <path d="M82 105h34M82 130h31M82 155h24" stroke="#d94f45"/>
+    <path d="M153 111h17M153 136h17" stroke="#f1b53b"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-weight="700">
+    <text x="72" y="60" fill="#2f4a63" font-size="26">Deutsch</text>
+    <text x="128" y="188" fill="#d94f45" font-size="28">ß</text>
+  </g>
+  <circle cx="183" cy="57" r="16" fill="#d94f45"/>
+  <circle cx="203" cy="57" r="16" fill="#f1b53b"/>
+  <circle cx="193" cy="39" r="16" fill="#2f4a63"/>
+</svg>
