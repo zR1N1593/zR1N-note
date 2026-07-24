@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="dcterms.date" content="2026-07-24">
+<meta name="description" content="ポアソン方程式に現れる grad、div、Laplacian を初学者向けに整理します。">
 
-<title>調和振動子の基本 – Math &amp; Physics Notes</title>
+<title>ナブラ・発散・ラプラシアン – Math &amp; Physics Notes</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -27,27 +27,27 @@ ul.task-list li input[type="checkbox"] {
 </style>
 
 
-<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="../site_libs/quarto-nav/headroom.min.js"></script>
-<script src="../site_libs/clipboard/clipboard.min.js"></script>
-<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="../site_libs/quarto-search/fuse.min.js"></script>
-<script src="../site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="../">
-<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../site_libs/quarto-html/popper.min.js"></script>
-<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
-<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
-<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-2c169b83e1fc2996b25bcc8774810429.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-a961672161e59729fb17efcbc637b2b3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-2c169b83e1fc2996b25bcc8774810429.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-c77c9138bec0b7f87654b70582999a87.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-ac5bb5289c2b1a5be279e62d808716b0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-c77c9138bec0b7f87654b70582999a87.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -75,6 +75,9 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script src="../../site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="../../site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="../../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
@@ -106,7 +109,7 @@ window.Quarto = {
 };
 </script>
 
-<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../../styles.css">
 </head>
 
 <body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
@@ -278,7 +281,7 @@ window.Quarto = {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
-    <a class="navbar-brand" href="../index.html">
+    <a class="navbar-brand" href="../../index.html">
     <span class="navbar-title">Math &amp; Physics Notes</span>
     </a>
   </div>
@@ -289,15 +292,23 @@ window.Quarto = {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../index.html"> 
+    <a class="nav-link" href="../../index.html"> 
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../notes.html"> 
+    <a class="nav-link" href="../../subjects.html"> 
+<span class="menu-text">Subjects</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../notes.html"> 
 <span class="menu-text">Notes</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../about.html"> 
+    <a class="nav-link" href="../../theory.html"> 
+<span class="menu-text">Theory</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
 <span class="menu-text">About</span></a>
   </li>  
 </ul>
@@ -317,9 +328,13 @@ window.Quarto = {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#問題設定" id="toc-問題設定" class="nav-link active" data-scroll-target="#問題設定"><span class="header-section-number">1</span> 問題設定</a></li>
-  <li><a href="#解" id="toc-解" class="nav-link" data-scroll-target="#解"><span class="header-section-number">2</span> 解</a></li>
-  <li><a href="#次に調べること" id="toc-次に調べること" class="nav-link" data-scroll-target="#次に調べること"><span class="header-section-number">3</span> 次に調べること</a></li>
+  <li><a href="#ナブラとは" id="toc-ナブラとは" class="nav-link active" data-scroll-target="#ナブラとは"><span class="header-section-number">1</span> ナブラとは</a></li>
+  <li><a href="#勾配nablaphi" id="toc-勾配nablaphi" class="nav-link" data-scroll-target="#勾配nablaphi"><span class="header-section-number">2</span> 勾配：<span class="math inline">\(\nabla\phi\)</span></a></li>
+  <li><a href="#発散nablacdotboldsymbola" id="toc-発散nablacdotboldsymbola" class="nav-link" data-scroll-target="#発散nablacdotboldsymbola"><span class="header-section-number">3</span> 発散：<span class="math inline">\(\nabla\cdot\boldsymbol{A}\)</span></a></li>
+  <li><a href="#ラプラシアンnabla2phi" id="toc-ラプラシアンnabla2phi" class="nav-link" data-scroll-target="#ラプラシアンnabla2phi"><span class="header-section-number">4</span> ラプラシアン：<span class="math inline">\(\nabla^2\phi\)</span></a></li>
+  <li><a href="#一次元での意味" id="toc-一次元での意味" class="nav-link" data-scroll-target="#一次元での意味"><span class="header-section-number">5</span> 一次元での意味</a></li>
+  <li><a href="#例" id="toc-例" class="nav-link" data-scroll-target="#例"><span class="header-section-number">6</span> 例</a></li>
+  <li><a href="#線形性" id="toc-線形性" class="nav-link" data-scroll-target="#線形性"><span class="header-section-number">7</span> 線形性</a></li>
   </ul>
 </nav>
     </div>
@@ -329,24 +344,19 @@ window.Quarto = {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">調和振動子の基本</h1>
-  <div class="quarto-categories">
-    <div class="quarto-category">physics</div>
-    <div class="quarto-category">differential-equations</div>
-  </div>
-  </div>
+<h1 class="title">ナブラ・発散・ラプラシアン</h1>
+</div>
 
+<div>
+  <div class="description">
+    ポアソン方程式に現れる grad、div、Laplacian を初学者向けに整理します。
+  </div>
+</div>
 
 
 <div class="quarto-title-meta">
 
     
-    <div>
-    <div class="quarto-title-meta-heading">Published</div>
-    <div class="quarto-title-meta-contents">
-      <p class="date">July 24, 2026</p>
-    </div>
-  </div>
   
     
   </div>
@@ -356,53 +366,196 @@ window.Quarto = {
 </header>
 
 
-<section id="問題設定" class="level2" data-number="1">
-<h2 data-number="1" class="anchored" data-anchor-id="問題設定"><span class="header-section-number">1</span> 問題設定</h2>
-<p>質量 <span class="math inline">\(m\)</span> の物体がばね定数 <span class="math inline">\(k\)</span> のばねにつながれているとき、変位 <span class="math inline">\(x(t)\)</span> は次の運動方程式に従う。</p>
+<section id="ナブラとは" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="ナブラとは"><span class="header-section-number">1</span> ナブラとは</h2>
+<p>直交座標では、ナブラを形式的に</p>
 <p><span class="math display">\[
-m \frac{d^2x}{dt^2} = -kx
+\nabla
+=
+\left(
+\frac{\partial}{\partial x},
+\frac{\partial}{\partial y},
+\frac{\partial}{\partial z}
+\right)
 \]</span></p>
-<p>両辺を <span class="math inline">\(m\)</span> で割り、<span class="math inline">\(\omega^2 = k/m\)</span> と置くと、</p>
-<p><span class="math display">\[
-\frac{d^2x}{dt^2} + \omega^2 x = 0
-\]</span></p>
-<p>となる。</p>
+<p>と書きます。</p>
+<p>ナブラは単独で一つの物理量を表すというより、後ろに置く関数やベクトル場によって役割が変わる微分演算子です。</p>
 </section>
-<section id="解" class="level2" data-number="2">
-<h2 data-number="2" class="anchored" data-anchor-id="解"><span class="header-section-number">2</span> 解</h2>
-<p>一般解は次の形で書ける。</p>
+<section id="勾配nablaphi" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="勾配nablaphi"><span class="header-section-number">2</span> 勾配：<span class="math inline">\(\nabla\phi\)</span></h2>
+<p>スカラー関数 <span class="math inline">\(\phi\)</span> にナブラを作用させると、</p>
 <p><span class="math display">\[
-x(t) = A \cos(\omega t) + B \sin(\omega t)
+\nabla\phi
+=
+\left(
+\frac{\partial\phi}{\partial x},
+\frac{\partial\phi}{\partial y},
+\frac{\partial\phi}{\partial z}
+\right)
 \]</span></p>
-<p>ここで <span class="math inline">\(A\)</span> と <span class="math inline">\(B\)</span> は初期条件で決まる定数である。</p>
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
+<p>となります。</p>
+<p>結果はベクトルです。これは <span class="math inline">\(\phi\)</span> が最も急に増える方向と、その増加率を表します。</p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+  A[スカラー φ] --&gt;|勾配 grad| B[ベクトル ∇φ]
+</pre>
 </div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>直感
+<p></p></figure><p></p>
 </div>
-</div>
-<div class="callout-body-container callout-body">
-<p>加速度が常に変位と反対向きなので、物体はつり合いの位置へ戻される。戻りすぎると今度は逆向きに引き戻され、周期運動になる。</p>
 </div>
 </div>
 </section>
-<section id="次に調べること" class="level2" data-number="3">
-<h2 data-number="3" class="anchored" data-anchor-id="次に調べること"><span class="header-section-number">3</span> 次に調べること</h2>
+<section id="発散nablacdotboldsymbola" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="発散nablacdotboldsymbola"><span class="header-section-number">3</span> 発散：<span class="math inline">\(\nabla\cdot\boldsymbol{A}\)</span></h2>
+<p>ベクトル場</p>
+<p><span class="math display">\[
+\boldsymbol{A}=(A_x,A_y,A_z)
+\]</span></p>
+<p>に対し、</p>
+<p><span class="math display">\[
+\nabla\cdot\boldsymbol{A}
+=
+\frac{\partial A_x}{\partial x}
++
+\frac{\partial A_y}{\partial y}
++
+\frac{\partial A_z}{\partial z}
+\]</span></p>
+<p>です。</p>
+<p>結果はスカラーです。発散は、その点からベクトル場がどれだけ湧き出しているかを表します。</p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+  A[ベクトル A] --&gt;|発散 div| B[スカラー ∇·A]
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+</section>
+<section id="ラプラシアンnabla2phi" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="ラプラシアンnabla2phi"><span class="header-section-number">4</span> ラプラシアン：<span class="math inline">\(\nabla^2\phi\)</span></h2>
+<p>スカラー関数に勾配を作用させるとベクトル <span class="math inline">\(\nabla\phi\)</span> が得られます。そのベクトルの発散を取ると、</p>
+<p><span class="math display">\[
+\nabla\cdot(\nabla\phi)
+\]</span></p>
+<p>となります。</p>
+<p>これを</p>
+<p><span class="math display">\[
+\nabla^2\phi
+\]</span></p>
+<p>と書き、ラプラシアンと呼びます。</p>
+<p>直交座標では、</p>
+<p><span class="math display">\[
+\boxed{
+\nabla^2\phi
+=
+\frac{\partial^2\phi}{\partial x^2}
++
+\frac{\partial^2\phi}{\partial y^2}
++
+\frac{\partial^2\phi}{\partial z^2}
+}
+\]</span></p>
+<p>です。</p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+  A[スカラー φ] --&gt;|勾配| B[ベクトル ∇φ]
+  B --&gt;|発散| C[スカラー ∇²φ]
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+</section>
+<section id="一次元での意味" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="一次元での意味"><span class="header-section-number">5</span> 一次元での意味</h2>
+<p>一次元では、</p>
+<p><span class="math display">\[
+\nabla^2\phi
+\longrightarrow
+\frac{d^2\phi}{dx^2}
+\]</span></p>
+<p>です。</p>
+<p>二階微分はグラフの曲がり方を表します。</p>
 <ul>
-<li>初期条件 <span class="math inline">\(x(0)\)</span> と <span class="math inline">\(v(0)\)</span> から <span class="math inline">\(A, B\)</span> を決める</li>
-<li>エネルギー保存</li>
-<li>減衰振動</li>
-<li>強制振動と共振</li>
+<li><span class="math inline">\(\phi''&gt;0\)</span>：下に凸</li>
+<li><span class="math inline">\(\phi''&lt;0\)</span>：上に凸</li>
+<li><span class="math inline">\(\phi''=0\)</span>：直線</li>
 </ul>
+<p>ポアソン方程式</p>
+<p><span class="math display">\[
+\phi''(x)
+=
+-\frac{\rho(x)}{\varepsilon_0}
+\]</span></p>
+<p>は、電荷密度がポテンシャルの曲がり方を決めることを表します。</p>
+</section>
+<section id="例" class="level2" data-number="6">
+<h2 data-number="6" class="anchored" data-anchor-id="例"><span class="header-section-number">6</span> 例</h2>
+<p><span class="math display">\[
+\phi=x^2+y^2+z^2
+\]</span></p>
+<p>なら、</p>
+<p><span class="math display">\[
+\frac{\partial^2\phi}{\partial x^2}=2,
+\qquad
+\frac{\partial^2\phi}{\partial y^2}=2,
+\qquad
+\frac{\partial^2\phi}{\partial z^2}=2
+\]</span></p>
+<p>なので、</p>
+<p><span class="math display">\[
+\nabla^2\phi=6
+\]</span></p>
+<p>です。</p>
+<p>一方、</p>
+<p><span class="math display">\[
+\phi=x^2-y^2
+\]</span></p>
+<p>なら、</p>
+<p><span class="math display">\[
+\nabla^2\phi=2-2=0
+\]</span></p>
+<p>です。この関数はラプラス方程式を満たします。</p>
+</section>
+<section id="線形性" class="level2" data-number="7">
+<h2 data-number="7" class="anchored" data-anchor-id="線形性"><span class="header-section-number">7</span> 線形性</h2>
+<p>ラプラシアンには、</p>
+<p><span class="math display">\[
+\nabla^2(a\phi+b\chi)
+=
+a\nabla^2\phi+b\nabla^2\chi
+\]</span></p>
+<p>という線形性があります。</p>
+<p>特に、</p>
+<p><span class="math display">\[
+\nabla^2(\phi_2-\phi_1)
+=
+\nabla^2\phi_2-\nabla^2\phi_1
+\]</span></p>
+<p>です。</p>
+<p>この性質が、一意性の証明で二つの解の差を考える根拠です。</p>
+<p><a href="../../notes/electromagnetism/poisson-equation-uniqueness.html#difference-step">問題解説へ戻る</a></p>
 
 
 </section>
 
 </main> <!-- /main -->
-<script src="/bubble-nav.js"></script>
+<script src="../../bubble-nav.js"></script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
@@ -489,7 +642,7 @@ x(t) = A \cos(\omega t) + B \sin(\omega t)
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/RinMC6226\.github\.io\/zR1N-note\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -835,4 +988,3 @@ x(t) = A \cos(\omega t) + B \sin(\omega t)
 
 
 </body></html>
-

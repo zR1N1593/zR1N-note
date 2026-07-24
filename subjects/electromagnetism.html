@@ -86,9 +86,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-title','listing-author','listing-subtitle','listing-image','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
-      searchColumns: ["listing-categories"],
+      searchColumns: ["listing-title","listing-author","listing-subtitle","listing-image","listing-description","listing-categories"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -331,6 +331,10 @@ window.Quarto = {
 <span class="menu-text">Notes</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="../theory.html"> 
+<span class="menu-text">Theory</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="../about.html"> 
 <span class="menu-text">About</span></a>
   </li>  
@@ -355,7 +359,7 @@ window.Quarto = {
   <li><a href="#よく使う見出し" id="toc-よく使う見出し" class="nav-link" data-scroll-target="#よく使う見出し"><span class="header-section-number">2</span> よく使う見出し</a></li>
   </ul>
 </nav>
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(0)</span></div></div></div>
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(2)</span></div></div></div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -399,7 +403,50 @@ window.Quarto = {
 
 <div class="quarto-listing quarto-listing-container-default" id="listing-listing">
 <div class="list quarto-listing-default">
+<div class="quarto-post image-right" data-index="0" data-listing-file-modified-sort="1784883496439" data-listing-reading-time-sort="1" data-listing-word-count-sort="62">
+<div class="thumbnail"><a href="../notes/electromagnetism/index.html" class="no-external">
 
+<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../notes/electromagnetism/index.html" class="no-external">電磁気学</a>
+</h3>
+<div class="listing-subtitle">
+<a href="../notes/electromagnetism/index.html" class="no-external">静電場・ポテンシャル・ポアソン方程式</a>
+</div>
+<div class="delink listing-description"><a href="../notes/electromagnetism/index.html" class="no-external">
+<p>電磁気学のうち、静電場の基礎からポアソン方程式と一意性定理までを学ぶ科目ページです。</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="../notes/electromagnetism/index.html" class="no-external">
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="1" data-listing-file-modified-sort="1784883496439" data-listing-reading-time-sort="1" data-listing-word-count-sort="182">
+<div class="thumbnail"><a href="../notes/electromagnetism/poisson-equation-uniqueness.html" class="no-external">
+
+<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../notes/electromagnetism/poisson-equation-uniqueness.html" class="no-external">ポアソン方程式の導出と一意性定理</a>
+</h3>
+<div class="listing-subtitle">
+<a href="../notes/electromagnetism/poisson-equation-uniqueness.html" class="no-external">二つの解の差を考える</a>
+</div>
+<div class="delink listing-description"><a href="../notes/electromagnetism/poisson-equation-uniqueness.html" class="no-external">
+<p>ガウスの法則からポアソン方程式を導き、グリーンの第一恒等式を使ってディリクレ境界値問題の解の一意性を示します。</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="../notes/electromagnetism/poisson-equation-uniqueness.html" class="no-external">
+</a>
+</div>
+</div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div></main> <!-- /main -->

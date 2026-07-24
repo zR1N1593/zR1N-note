@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="ポアソン方程式に現れる grad、div、Laplacian を初学者向けに整理します。">
+<meta name="description" content="ベクトル空間の意味と、演習でよく用いる判定方法を説明します。">
 
-<title>ナブラ・発散・ラプラシアン – Math &amp; Physics Notes</title>
+<title>ベクトル空間の定義と判定 – Math &amp; Physics Notes</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -27,27 +27,27 @@ ul.task-list li input[type="checkbox"] {
 </style>
 
 
-<script src="../../../site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="../../../site_libs/quarto-nav/headroom.min.js"></script>
-<script src="../../../site_libs/clipboard/clipboard.min.js"></script>
-<script src="../../../site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="../../../site_libs/quarto-search/fuse.min.js"></script>
-<script src="../../../site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="../../../">
-<script src="../../../site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="../../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../../../site_libs/quarto-html/popper.min.js"></script>
-<script src="../../../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../../../site_libs/quarto-html/anchor.min.js"></script>
-<link href="../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
-<script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-c77c9138bec0b7f87654b70582999a87.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-dark-ac5bb5289c2b1a5be279e62d808716b0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../../../site_libs/bootstrap/bootstrap-c77c9138bec0b7f87654b70582999a87.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-c77c9138bec0b7f87654b70582999a87.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-ac5bb5289c2b1a5be279e62d808716b0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-c77c9138bec0b7f87654b70582999a87.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -75,9 +75,6 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
-<script src="../../../site_libs/quarto-diagram/mermaid.min.js"></script>
-<script src="../../../site_libs/quarto-diagram/mermaid-init.js"></script>
-<link href="../../../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
@@ -109,7 +106,7 @@ window.Quarto = {
 };
 </script>
 
-<link rel="stylesheet" href="../../../styles.css">
+<link rel="stylesheet" href="../../styles.css">
 </head>
 
 <body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
@@ -281,7 +278,7 @@ window.Quarto = {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
-    <a class="navbar-brand" href="../../../index.html">
+    <a class="navbar-brand" href="../../index.html">
     <span class="navbar-title">Math &amp; Physics Notes</span>
     </a>
   </div>
@@ -292,19 +289,23 @@ window.Quarto = {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../../../index.html"> 
+    <a class="nav-link" href="../../index.html"> 
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../../subjects.html"> 
+    <a class="nav-link" href="../../subjects.html"> 
 <span class="menu-text">Subjects</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../../notes.html"> 
+    <a class="nav-link" href="../../notes.html"> 
 <span class="menu-text">Notes</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../../about.html"> 
+    <a class="nav-link" href="../../theory.html"> 
+<span class="menu-text">Theory</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
 <span class="menu-text">About</span></a>
   </li>  
 </ul>
@@ -324,13 +325,21 @@ window.Quarto = {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#ナブラとは" id="toc-ナブラとは" class="nav-link active" data-scroll-target="#ナブラとは"><span class="header-section-number">1</span> ナブラとは</a></li>
-  <li><a href="#勾配nablaphi" id="toc-勾配nablaphi" class="nav-link" data-scroll-target="#勾配nablaphi"><span class="header-section-number">2</span> 勾配：<span class="math inline">\(\nabla\phi\)</span></a></li>
-  <li><a href="#発散nablacdotboldsymbola" id="toc-発散nablacdotboldsymbola" class="nav-link" data-scroll-target="#発散nablacdotboldsymbola"><span class="header-section-number">3</span> 発散：<span class="math inline">\(\nabla\cdot\boldsymbol{A}\)</span></a></li>
-  <li><a href="#ラプラシアンnabla2phi" id="toc-ラプラシアンnabla2phi" class="nav-link" data-scroll-target="#ラプラシアンnabla2phi"><span class="header-section-number">4</span> ラプラシアン：<span class="math inline">\(\nabla^2\phi\)</span></a></li>
-  <li><a href="#一次元での意味" id="toc-一次元での意味" class="nav-link" data-scroll-target="#一次元での意味"><span class="header-section-number">5</span> 一次元での意味</a></li>
-  <li><a href="#例" id="toc-例" class="nav-link" data-scroll-target="#例"><span class="header-section-number">6</span> 例</a></li>
-  <li><a href="#線形性" id="toc-線形性" class="nav-link" data-scroll-target="#線形性"><span class="header-section-number">7</span> 線形性</a></li>
+  <li><a href="#ベクトル空間とは" id="toc-ベクトル空間とは" class="nav-link active" data-scroll-target="#ベクトル空間とは"><span class="header-section-number">1</span> ベクトル空間とは</a></li>
+  <li><a href="#零ベクトルが必要な理由" id="toc-零ベクトルが必要な理由" class="nav-link" data-scroll-target="#零ベクトルが必要な理由"><span class="header-section-number">2</span> 零ベクトルが必要な理由</a></li>
+  <li><a href="#閉じているとは" id="toc-閉じているとは" class="nav-link" data-scroll-target="#閉じているとは"><span class="header-section-number">3</span> 閉じているとは</a>
+  <ul class="collapse">
+  <li><a href="#加法について閉じている" id="toc-加法について閉じている" class="nav-link" data-scroll-target="#加法について閉じている"><span class="header-section-number">3.1</span> 加法について閉じている</a></li>
+  <li><a href="#スカラー倍について閉じている" id="toc-スカラー倍について閉じている" class="nav-link" data-scroll-target="#スカラー倍について閉じている"><span class="header-section-number">3.2</span> スカラー倍について閉じている</a></li>
+  </ul></li>
+  <li><a href="#mathbbr-上の-mathbbc" id="toc-mathbbr-上の-mathbbc" class="nav-link" data-scroll-target="#mathbbr-上の-mathbbc"><span class="header-section-number">4</span> <span class="math inline">\(\mathbb{R}\)</span> 上の <span class="math inline">\(\mathbb{C}\)</span></a></li>
+  <li><a href="#ベクトル空間でないことを示す方法" id="toc-ベクトル空間でないことを示す方法" class="nav-link" data-scroll-target="#ベクトル空間でないことを示す方法"><span class="header-section-number">5</span> ベクトル空間でないことを示す方法</a></li>
+  <li><a href="#方程式で定義された集合の見方" id="toc-方程式で定義された集合の見方" class="nav-link" data-scroll-target="#方程式で定義された集合の見方"><span class="header-section-number">6</span> 方程式で定義された集合の見方</a>
+  <ul class="collapse">
+  <li><a href="#同次線形方程式" id="toc-同次線形方程式" class="nav-link" data-scroll-target="#同次線形方程式"><span class="header-section-number">6.1</span> 同次線形方程式</a></li>
+  <li><a href="#非同次線形方程式" id="toc-非同次線形方程式" class="nav-link" data-scroll-target="#非同次線形方程式"><span class="header-section-number">6.2</span> 非同次線形方程式</a></li>
+  <li><a href="#非線形条件" id="toc-非線形条件" class="nav-link" data-scroll-target="#非線形条件"><span class="header-section-number">6.3</span> 非線形条件</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -340,12 +349,12 @@ window.Quarto = {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">ナブラ・発散・ラプラシアン</h1>
+<h1 class="title">ベクトル空間の定義と判定</h1>
 </div>
 
 <div>
   <div class="description">
-    ポアソン方程式に現れる grad、div、Laplacian を初学者向けに整理します。
+    ベクトル空間の意味と、演習でよく用いる判定方法を説明します。
   </div>
 </div>
 
@@ -362,196 +371,120 @@ window.Quarto = {
 </header>
 
 
-<section id="ナブラとは" class="level2" data-number="1">
-<h2 data-number="1" class="anchored" data-anchor-id="ナブラとは"><span class="header-section-number">1</span> ナブラとは</h2>
-<p>直交座標では、ナブラを形式的に</p>
-<p><span class="math display">\[
-\nabla
-=
-\left(
-\frac{\partial}{\partial x},
-\frac{\partial}{\partial y},
-\frac{\partial}{\partial z}
-\right)
-\]</span></p>
-<p>と書きます。</p>
-<p>ナブラは単独で一つの物理量を表すというより、後ろに置く関数やベクトル場によって役割が変わる微分演算子です。</p>
+<section id="ベクトル空間とは" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="ベクトル空間とは"><span class="header-section-number">1</span> ベクトル空間とは</h2>
+<p>集合 <span class="math inline">\(V\)</span> に、ベクトルの加法とスカラー倍が定義されているとします。</p>
+<p><span class="math inline">\(V\)</span> が体 <span class="math inline">\(K\)</span> 上のベクトル空間であるとは、加法とスカラー倍が、交換法則・結合法則・分配法則などの公理を満たすことです。</p>
+<p>ただし、実際の演習では、公理を毎回一つずつ確認するよりも、既知のベクトル空間の部分集合として扱い、<a href="../../theory/linear-algebra/subspaces-and-spans.html">部分空間の判定法</a>を使うことが多いです。</p>
 </section>
-<section id="勾配nablaphi" class="level2" data-number="2">
-<h2 data-number="2" class="anchored" data-anchor-id="勾配nablaphi"><span class="header-section-number">2</span> 勾配：<span class="math inline">\(\nabla\phi\)</span></h2>
-<p>スカラー関数 <span class="math inline">\(\phi\)</span> にナブラを作用させると、</p>
+<section id="零ベクトルが必要な理由" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="零ベクトルが必要な理由"><span class="header-section-number">2</span> 零ベクトルが必要な理由</h2>
+<p>ベクトル空間には必ず零ベクトル <span class="math inline">\(\boldsymbol{0}\)</span> が含まれます。</p>
+<p>なぜなら、任意のベクトル <span class="math inline">\(\boldsymbol{v}\)</span> に対して</p>
 <p><span class="math display">\[
-\nabla\phi
-=
-\left(
-\frac{\partial\phi}{\partial x},
-\frac{\partial\phi}{\partial y},
-\frac{\partial\phi}{\partial z}
-\right)
+0\boldsymbol{v}=\boldsymbol{0}
 \]</span></p>
-<p>となります。</p>
-<p>結果はベクトルです。これは <span class="math inline">\(\phi\)</span> が最も急に増える方向と、その増加率を表します。</p>
-<div class="cell" data-layout-align="default">
-<div class="cell-output-display">
-<div>
-<p></p><figure class="figure"><p></p>
-<div>
-<pre class="mermaid mermaid-js">flowchart LR
-  A[スカラー φ] --&gt;|勾配 grad| B[ベクトル ∇φ]
-</pre>
-</div>
-<p></p></figure><p></p>
-</div>
-</div>
-</div>
+<p>であり、スカラー倍について閉じているなら、零ベクトルも集合に入る必要があるからです。</p>
 </section>
-<section id="発散nablacdotboldsymbola" class="level2" data-number="3">
-<h2 data-number="3" class="anchored" data-anchor-id="発散nablacdotboldsymbola"><span class="header-section-number">3</span> 発散：<span class="math inline">\(\nabla\cdot\boldsymbol{A}\)</span></h2>
-<p>ベクトル場</p>
+<section id="閉じているとは" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="閉じているとは"><span class="header-section-number">3</span> 閉じているとは</h2>
+<section id="加法について閉じている" class="level3" data-number="3.1">
+<h3 data-number="3.1" class="anchored" data-anchor-id="加法について閉じている"><span class="header-section-number">3.1</span> 加法について閉じている</h3>
 <p><span class="math display">\[
-\boldsymbol{A}=(A_x,A_y,A_z)
+\boldsymbol{u},\boldsymbol{v}\in V
+\Longrightarrow
+\boldsymbol{u}+\boldsymbol{v}\in V
 \]</span></p>
-<p>に対し、</p>
-<p><span class="math display">\[
-\nabla\cdot\boldsymbol{A}
-=
-\frac{\partial A_x}{\partial x}
-+
-\frac{\partial A_y}{\partial y}
-+
-\frac{\partial A_z}{\partial z}
-\]</span></p>
-<p>です。</p>
-<p>結果はスカラーです。発散は、その点からベクトル場がどれだけ湧き出しているかを表します。</p>
-<div class="cell" data-layout-align="default">
-<div class="cell-output-display">
-<div>
-<p></p><figure class="figure"><p></p>
-<div>
-<pre class="mermaid mermaid-js">flowchart LR
-  A[ベクトル A] --&gt;|発散 div| B[スカラー ∇·A]
-</pre>
-</div>
-<p></p></figure><p></p>
-</div>
-</div>
-</div>
+<p>が成立することです。</p>
 </section>
-<section id="ラプラシアンnabla2phi" class="level2" data-number="4">
-<h2 data-number="4" class="anchored" data-anchor-id="ラプラシアンnabla2phi"><span class="header-section-number">4</span> ラプラシアン：<span class="math inline">\(\nabla^2\phi\)</span></h2>
-<p>スカラー関数に勾配を作用させるとベクトル <span class="math inline">\(\nabla\phi\)</span> が得られます。そのベクトルの発散を取ると、</p>
+<section id="スカラー倍について閉じている" class="level3" data-number="3.2">
+<h3 data-number="3.2" class="anchored" data-anchor-id="スカラー倍について閉じている"><span class="header-section-number">3.2</span> スカラー倍について閉じている</h3>
 <p><span class="math display">\[
-\nabla\cdot(\nabla\phi)
+\boldsymbol{u}\in V,\ c\in K
+\Longrightarrow
+c\boldsymbol{u}\in V
 \]</span></p>
-<p>となります。</p>
-<p>これを</p>
-<p><span class="math display">\[
-\nabla^2\phi
-\]</span></p>
-<p>と書き、ラプラシアンと呼びます。</p>
-<p>直交座標では、</p>
-<p><span class="math display">\[
-\boxed{
-\nabla^2\phi
-=
-\frac{\partial^2\phi}{\partial x^2}
-+
-\frac{\partial^2\phi}{\partial y^2}
-+
-\frac{\partial^2\phi}{\partial z^2}
-}
-\]</span></p>
-<p>です。</p>
-<div class="cell" data-layout-align="default">
-<div class="cell-output-display">
-<div>
-<p></p><figure class="figure"><p></p>
-<div>
-<pre class="mermaid mermaid-js">flowchart LR
-  A[スカラー φ] --&gt;|勾配| B[ベクトル ∇φ]
-  B --&gt;|発散| C[スカラー ∇²φ]
-</pre>
-</div>
-<p></p></figure><p></p>
-</div>
-</div>
-</div>
+<p>が成立することです。</p>
 </section>
-<section id="一次元での意味" class="level2" data-number="5">
-<h2 data-number="5" class="anchored" data-anchor-id="一次元での意味"><span class="header-section-number">5</span> 一次元での意味</h2>
-<p>一次元では、</p>
-<p><span class="math display">\[
-\nabla^2\phi
-\longrightarrow
-\frac{d^2\phi}{dx^2}
-\]</span></p>
-<p>です。</p>
-<p>二階微分はグラフの曲がり方を表します。</p>
+</section>
+<section id="mathbbr-上の-mathbbc" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="mathbbr-上の-mathbbc"><span class="header-section-number">4</span> <span class="math inline">\(\mathbb{R}\)</span> 上の <span class="math inline">\(\mathbb{C}\)</span></h2>
+<p>「<span class="math inline">\(\mathbb{R}\)</span> 上の <span class="math inline">\(\mathbb{C}\)</span>」とは、</p>
 <ul>
-<li><span class="math inline">\(\phi''&gt;0\)</span>：下に凸</li>
-<li><span class="math inline">\(\phi''&lt;0\)</span>：上に凸</li>
-<li><span class="math inline">\(\phi''=0\)</span>：直線</li>
+<li>ベクトル：複素数</li>
+<li>スカラー：実数</li>
 </ul>
-<p>ポアソン方程式</p>
+<p>として考えるという意味です。</p>
+<p>任意の複素数は</p>
 <p><span class="math display">\[
-\phi''(x)
-=
--\frac{\rho(x)}{\varepsilon_0}
+z=a+bi
 \]</span></p>
-<p>は、電荷密度がポテンシャルの曲がり方を決めることを表します。</p>
-</section>
-<section id="例" class="level2" data-number="6">
-<h2 data-number="6" class="anchored" data-anchor-id="例"><span class="header-section-number">6</span> 例</h2>
+<p>と書けます。ここで <span class="math inline">\(a,b\in\mathbb{R}\)</span> です。</p>
+<p>さらに、</p>
 <p><span class="math display">\[
-\phi=x^2+y^2+z^2
-\]</span></p>
-<p>なら、</p>
-<p><span class="math display">\[
-\frac{\partial^2\phi}{\partial x^2}=2,
-\qquad
-\frac{\partial^2\phi}{\partial y^2}=2,
-\qquad
-\frac{\partial^2\phi}{\partial z^2}=2
+z=a\cdot1+b\cdot i
 \]</span></p>
 <p>なので、</p>
 <p><span class="math display">\[
-\nabla^2\phi=6
+\mathbb{C}
+=
+\operatorname{span}_{\mathbb{R}}\{1,i\}
 \]</span></p>
 <p>です。</p>
-<p>一方、</p>
-<p><span class="math display">\[
-\phi=x^2-y^2
-\]</span></p>
-<p>なら、</p>
-<p><span class="math display">\[
-\nabla^2\phi=2-2=0
-\]</span></p>
-<p>です。この関数はラプラス方程式を満たします。</p>
+<p>したがって、<span class="math inline">\(\mathbb{C}\)</span> は <span class="math inline">\(\mathbb{R}\)</span> 上の二次元ベクトル空間です。</p>
+<div class="callout callout-style-default callout-note callout-titled" title="スカラー体によって次元が変わる">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>スカラー体によって次元が変わる
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><span class="math inline">\(\mathbb{C}\)</span> を <span class="math inline">\(\mathbb{C}\)</span> 上のベクトル空間として見ると基底は <span class="math inline">\(\{1\}\)</span> で一次元ですが、<span class="math inline">\(\mathbb{R}\)</span> 上では基底は <span class="math inline">\(\{1,i\}\)</span> で二次元です。</p>
+</div>
+</div>
 </section>
-<section id="線形性" class="level2" data-number="7">
-<h2 data-number="7" class="anchored" data-anchor-id="線形性"><span class="header-section-number">7</span> 線形性</h2>
-<p>ラプラシアンには、</p>
+<section id="ベクトル空間でないことを示す方法" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="ベクトル空間でないことを示す方法"><span class="header-section-number">5</span> ベクトル空間でないことを示す方法</h2>
+<p>一つでも条件が破れれば、ベクトル空間ではありません。</p>
+<p>よく使うのは次の三つです。</p>
+<ul>
+<li>零ベクトルが入らない</li>
+<li>加法について閉じていない</li>
+<li>スカラー倍について閉じていない</li>
+</ul>
+</section>
+<section id="方程式で定義された集合の見方" class="level2" data-number="6">
+<h2 data-number="6" class="anchored" data-anchor-id="方程式で定義された集合の見方"><span class="header-section-number">6</span> 方程式で定義された集合の見方</h2>
+<section id="同次線形方程式" class="level3" data-number="6.1">
+<h3 data-number="6.1" class="anchored" data-anchor-id="同次線形方程式"><span class="header-section-number">6.1</span> 同次線形方程式</h3>
 <p><span class="math display">\[
-\nabla^2(a\phi+b\chi)
-=
-a\nabla^2\phi+b\nabla^2\chi
+A\boldsymbol{x}=\boldsymbol{0}
 \]</span></p>
-<p>という線形性があります。</p>
-<p>特に、</p>
+<p>の解集合は部分空間です。</p>
+</section>
+<section id="非同次線形方程式" class="level3" data-number="6.2">
+<h3 data-number="6.2" class="anchored" data-anchor-id="非同次線形方程式"><span class="header-section-number">6.2</span> 非同次線形方程式</h3>
 <p><span class="math display">\[
-\nabla^2(\phi_2-\phi_1)
-=
-\nabla^2\phi_2-\nabla^2\phi_1
+A\boldsymbol{x}=\boldsymbol{b},
+\qquad
+\boldsymbol{b}\neq\boldsymbol{0}
 \]</span></p>
-<p>です。</p>
-<p>この性質が、一意性の証明で二つの解の差を考える根拠です。</p>
-<p><a href="../../../notes/electromagnetism/poisson-equation-uniqueness.html#difference-step">問題解説へ戻る</a></p>
+<p>の解集合は、普通は部分空間ではありません。</p>
+</section>
+<section id="非線形条件" class="level3" data-number="6.3">
+<h3 data-number="6.3" class="anchored" data-anchor-id="非線形条件"><span class="header-section-number">6.3</span> 非線形条件</h3>
+<p>積、二乗、不等号などが現れる条件は、一般には部分空間ではありません。ただし、必ず具体的に閉性を確認します。</p>
+<p><a href="../../notes/linear-algebra/math-foundations-exercise-1.html">演習ページへ戻る</a></p>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->
-<script src="../../../bubble-nav.js"></script>
+<script src="../../bubble-nav.js"></script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right

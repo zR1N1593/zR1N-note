@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="ポアソン方程式のディリクレ境界条件・ノイマン境界条件・一意性定理を整理します。">
+<meta name="description" content="ベクトル空間、部分空間、生成系、多項式空間、直和を演習を通して学ぶページです。">
 
-<title>境界値問題と一意性定理 – Math &amp; Physics Notes</title>
+<title>線形代数 – Math &amp; Physics Notes</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -27,27 +27,27 @@ ul.task-list li input[type="checkbox"] {
 </style>
 
 
-<script src="../../../site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="../../../site_libs/quarto-nav/headroom.min.js"></script>
-<script src="../../../site_libs/clipboard/clipboard.min.js"></script>
-<script src="../../../site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="../../../site_libs/quarto-search/fuse.min.js"></script>
-<script src="../../../site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="../../../">
-<script src="../../../site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="../../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../../../site_libs/quarto-html/popper.min.js"></script>
-<script src="../../../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../../../site_libs/quarto-html/anchor.min.js"></script>
-<link href="../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
-<script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-c77c9138bec0b7f87654b70582999a87.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-dark-ac5bb5289c2b1a5be279e62d808716b0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../../../site_libs/bootstrap/bootstrap-c77c9138bec0b7f87654b70582999a87.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-c77c9138bec0b7f87654b70582999a87.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-ac5bb5289c2b1a5be279e62d808716b0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-c77c9138bec0b7f87654b70582999a87.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -75,38 +75,12 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script src="../../site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="../../site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="../../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
 
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
-
-<link rel="stylesheet" href="../../../styles.css">
+<link rel="stylesheet" href="../../styles.css">
 </head>
 
 <body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
@@ -278,7 +252,7 @@ window.Quarto = {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
-    <a class="navbar-brand" href="../../../index.html">
+    <a class="navbar-brand" href="../../index.html">
     <span class="navbar-title">Math &amp; Physics Notes</span>
     </a>
   </div>
@@ -289,19 +263,23 @@ window.Quarto = {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../../../index.html"> 
+    <a class="nav-link" href="../../index.html"> 
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../../subjects.html"> 
+    <a class="nav-link" href="../../subjects.html"> 
 <span class="menu-text">Subjects</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../../notes.html"> 
+    <a class="nav-link" href="../../notes.html"> 
 <span class="menu-text">Notes</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../../about.html"> 
+    <a class="nav-link" href="../../theory.html"> 
+<span class="menu-text">Theory</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
 <span class="menu-text">About</span></a>
   </li>  
 </ul>
@@ -321,23 +299,10 @@ window.Quarto = {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#微分方程式だけでは解は決まらない" id="toc-微分方程式だけでは解は決まらない" class="nav-link active" data-scroll-target="#微分方程式だけでは解は決まらない"><span class="header-section-number">1</span> 微分方程式だけでは解は決まらない</a></li>
-  <li><a href="#dirichlet-neumann" id="toc-dirichlet-neumann" class="nav-link" data-scroll-target="#dirichlet-neumann"><span class="header-section-number">2</span> ディリクレ境界条件</a>
-  <ul class="collapse">
-  <li><a href="#一意性" id="toc-一意性" class="nav-link" data-scroll-target="#一意性"><span class="header-section-number">2.1</span> 一意性</a></li>
-  </ul></li>
-  <li><a href="#ノイマン境界条件" id="toc-ノイマン境界条件" class="nav-link" data-scroll-target="#ノイマン境界条件"><span class="header-section-number">3</span> ノイマン境界条件</a>
-  <ul class="collapse">
-  <li><a href="#なぜ定数の自由が残るか" id="toc-なぜ定数の自由が残るか" class="nav-link" data-scroll-target="#なぜ定数の自由が残るか"><span class="header-section-number">3.1</span> なぜ定数の自由が残るか</a></li>
-  </ul></li>
-  <li><a href="#ノイマン問題の整合条件" id="toc-ノイマン問題の整合条件" class="nav-link" data-scroll-target="#ノイマン問題の整合条件"><span class="header-section-number">4</span> ノイマン問題の整合条件</a></li>
-  <li><a href="#存在と一意性の違い" id="toc-存在と一意性の違い" class="nav-link" data-scroll-target="#存在と一意性の違い"><span class="header-section-number">5</span> 存在と一意性の違い</a>
-  <ul class="collapse">
-  <li><a href="#存在" id="toc-存在" class="nav-link" data-scroll-target="#存在"><span class="header-section-number">5.1</span> 存在</a></li>
-  <li><a href="#一意性-1" id="toc-一意性-1" class="nav-link" data-scroll-target="#一意性-1"><span class="header-section-number">5.2</span> 一意性</a></li>
-  </ul></li>
-  <li><a href="#線形方程式で差を考える一般原理" id="toc-線形方程式で差を考える一般原理" class="nav-link" data-scroll-target="#線形方程式で差を考える一般原理"><span class="header-section-number">6</span> 線形方程式で差を考える一般原理</a></li>
-  <li><a href="#最大値原理による別証明" id="toc-最大値原理による別証明" class="nav-link" data-scroll-target="#最大値原理による別証明"><span class="header-section-number">7</span> 最大値原理による別証明</a></li>
+  <li><a href="#この単元で学ぶこと" id="toc-この単元で学ぶこと" class="nav-link active" data-scroll-target="#この単元で学ぶこと">この単元で学ぶこと</a></li>
+  <li><a href="#学習順序" id="toc-学習順序" class="nav-link" data-scroll-target="#学習順序">学習順序</a></li>
+  <li><a href="#ページ一覧" id="toc-ページ一覧" class="nav-link" data-scroll-target="#ページ一覧">ページ一覧</a></li>
+  <li><a href="#到達目標" id="toc-到達目標" class="nav-link" data-scroll-target="#到達目標">到達目標</a></li>
   </ul>
 </nav>
     </div>
@@ -347,12 +312,13 @@ window.Quarto = {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">境界値問題と一意性定理</h1>
+<h1 class="title">線形代数</h1>
+<p class="subtitle lead">ベクトル空間・部分空間・直和</p>
 </div>
 
 <div>
   <div class="description">
-    ポアソン方程式のディリクレ境界条件・ノイマン境界条件・一意性定理を整理します。
+    ベクトル空間、部分空間、生成系、多項式空間、直和を演習を通して学ぶページです。
   </div>
 </div>
 
@@ -369,180 +335,70 @@ window.Quarto = {
 </header>
 
 
-<section id="微分方程式だけでは解は決まらない" class="level2" data-number="1">
-<h2 data-number="1" class="anchored" data-anchor-id="微分方程式だけでは解は決まらない"><span class="header-section-number">1</span> 微分方程式だけでは解は決まらない</h2>
-<p>簡単な例として、</p>
-<p><span class="math display">\[
-\frac{d^2y}{dx^2}=0
-\]</span></p>
-<p>を考えます。</p>
-<p>積分すると、</p>
-<p><span class="math display">\[
-y=ax+b
-\]</span></p>
-<p>です。<span class="math inline">\(a,b\)</span> は自由なので、微分方程式だけでは解は一つに決まりません。</p>
-<p>そこで、端点での値などの追加条件が必要です。偏微分方程式では、この追加条件を境界条件と呼びます。</p>
-</section>
-<section id="dirichlet-neumann" class="level2" data-number="2">
-<h2 data-number="2" class="anchored" data-anchor-id="dirichlet-neumann"><span class="header-section-number">2</span> ディリクレ境界条件</h2>
-<p>境界上で関数そのものを指定する条件です。</p>
-<p><span class="math display">\[
-\left.\phi\right|_S=g
-\]</span></p>
-<p>ポアソン方程式</p>
-<p><span class="math display">\[
-\nabla^2\phi
-=
--\frac{\rho}{\varepsilon_0}
-\]</span></p>
-<p>とディリクレ境界条件を組み合わせた問題を、ディリクレ境界値問題と呼びます。</p>
-<p>今回の問題はこの型です。</p>
-<section id="一意性" class="level3" data-number="2.1">
-<h3 data-number="2.1" class="anchored" data-anchor-id="一意性"><span class="header-section-number">2.1</span> 一意性</h3>
-<p>同じ <span class="math inline">\(\rho\)</span> と同じ境界値 <span class="math inline">\(g\)</span> を満たす二つの解の差 <span class="math inline">\(\psi\)</span> は、</p>
-<p><span class="math display">\[
-\nabla^2\psi=0,
-\qquad
-\psi|_S=0
-\]</span></p>
-<p>を満たします。</p>
-<p>グリーンの第一恒等式から <span class="math inline">\(\nabla\psi=0\)</span> となり、境界値より <span class="math inline">\(\psi=0\)</span> です。したがって解は一意です。</p>
-</section>
-</section>
-<section id="ノイマン境界条件" class="level2" data-number="3">
-<h2 data-number="3" class="anchored" data-anchor-id="ノイマン境界条件"><span class="header-section-number">3</span> ノイマン境界条件</h2>
-<p>境界の法線方向微分を指定する条件です。</p>
-<p><span class="math display">\[
-\left.
-\frac{\partial\phi}{\partial n}
-\right|_S
-=h
-\]</span></p>
-<p>ここで、</p>
-<p><span class="math display">\[
-\frac{\partial\phi}{\partial n}
-=
-\nabla\phi\cdot\boldsymbol{n}
-\]</span></p>
-<p>です。</p>
-<p>静電場では、</p>
-<p><span class="math display">\[
-\boldsymbol{E}=-\nabla\phi
-\]</span></p>
-<p>なので、法線方向の電場成分を指定する条件に対応します。</p>
-<section id="なぜ定数の自由が残るか" class="level3" data-number="3.1">
-<h3 data-number="3.1" class="anchored" data-anchor-id="なぜ定数の自由が残るか"><span class="header-section-number">3.1</span> なぜ定数の自由が残るか</h3>
-<p><span class="math inline">\(\phi\)</span> が解なら、</p>
-<p><span class="math display">\[
-\phi+C
-\]</span></p>
-<p>も同じ法線微分を持ちます。</p>
-<p><span class="math display">\[
-\frac{\partial}{\partial n}(\phi+C)
-=
-\frac{\partial\phi}{\partial n}
-\]</span></p>
-<p>したがって、ノイマン問題では一般に、解は加法定数を除いて一意です。</p>
-</section>
-</section>
-<section id="ノイマン問題の整合条件" class="level2" data-number="4">
-<h2 data-number="4" class="anchored" data-anchor-id="ノイマン問題の整合条件"><span class="header-section-number">4</span> ノイマン問題の整合条件</h2>
-<p>ポアソン方程式を領域で積分すると、</p>
-<p><span class="math display">\[
-\iiint_V\nabla^2\phi\,dV
-=
--\frac{1}{\varepsilon_0}
-\iiint_V\rho\,dV
-\]</span></p>
-<p>です。</p>
-<p>発散定理より、</p>
-<p><span class="math display">\[
-\iint_S\nabla\phi\cdot d\boldsymbol{S}
-=
--\frac{Q_{\mathrm{in}}}{\varepsilon_0}
-\]</span></p>
-<p>です。</p>
-<p>したがって、境界上で指定する法線微分は、領域内の総電荷と矛盾しない必要があります。</p>
-</section>
-<section id="存在と一意性の違い" class="level2" data-number="5">
-<h2 data-number="5" class="anchored" data-anchor-id="存在と一意性の違い"><span class="header-section-number">5</span> 存在と一意性の違い</h2>
-<section id="存在" class="level3" data-number="5.1">
-<h3 data-number="5.1" class="anchored" data-anchor-id="存在"><span class="header-section-number">5.1</span> 存在</h3>
-<p>条件を満たす解が少なくとも一つあることです。</p>
-</section>
-<section id="一意性-1" class="level3" data-number="5.2">
-<h3 data-number="5.2" class="anchored" data-anchor-id="一意性-1"><span class="header-section-number">5.2</span> 一意性</h3>
-<p>条件を満たす解が二つ以上ないことです。</p>
-<p>一意性を証明しても、解の存在までは自動的には保証されません。</p>
-<p>たとえば「条件を満たすものは高々一つ」と分かっても、「実際に一つある」とは限らないからです。</p>
-</section>
-</section>
-<section id="線形方程式で差を考える一般原理" class="level2" data-number="6">
-<h2 data-number="6" class="anchored" data-anchor-id="線形方程式で差を考える一般原理"><span class="header-section-number">6</span> 線形方程式で差を考える一般原理</h2>
-<p>線形作用素 <span class="math inline">\(L\)</span> に対し、</p>
-<p><span class="math display">\[
-L\phi=s
-\]</span></p>
-<p>を考えます。</p>
-<p>二つの解 <span class="math inline">\(\phi_1,\phi_2\)</span> が同じ右辺 <span class="math inline">\(s\)</span> を満たすなら、</p>
-<p><span class="math display">\[
-L(\phi_2-\phi_1)
-=
-L\phi_2-L\phi_1
-=s-s=0
-\]</span></p>
-<p>です。</p>
-<p>したがって、一意性問題は斉次方程式</p>
-<p><span class="math display">\[
-L\psi=0
-\]</span></p>
-<p>の解が境界条件のもとで <span class="math inline">\(\psi=0\)</span> だけか、という問題に帰着します。</p>
-<p>この考え方は、</p>
+<section id="この単元で学ぶこと" class="level2">
+<h2 class="anchored" data-anchor-id="この単元で学ぶこと">この単元で学ぶこと</h2>
+<p>線形代数では、数の組だけでなく、複素数・多項式・行列・関数なども、共通の規則のもとで「ベクトル」として扱います。</p>
+<p>この単元では、特に次を扱います。</p>
 <ul>
-<li>ポアソン方程式</li>
-<li>熱方程式</li>
-<li>波動方程式</li>
-<li>シュレーディンガー方程式</li>
+<li>ベクトル空間の判定</li>
+<li>部分空間の三条件</li>
+<li>一次結合と生成系</li>
+<li>多項式空間</li>
+<li>部分空間の和と直和</li>
+<li>反例を用いた命題の否定</li>
 </ul>
-<p>など、多くの線形偏微分方程式で使われます。</p>
 </section>
-<section id="最大値原理による別証明" class="level2" data-number="7">
-<h2 data-number="7" class="anchored" data-anchor-id="最大値原理による別証明"><span class="header-section-number">7</span> 最大値原理による別証明</h2>
-<p>ラプラス方程式を満たす調和関数は、領域内部で境界値を超える最大値や最小値を取れない、という最大値原理があります。</p>
-<p><span class="math inline">\(\psi\)</span> が</p>
-<p><span class="math display">\[
-\nabla^2\psi=0
-\]</span></p>
-<p>を満たし、境界上で</p>
-<p><span class="math display">\[
-\psi=0
-\]</span></p>
-<p>なら、最大値も最小値も0です。したがって、</p>
-<p><span class="math display">\[
-\psi=0
-\]</span></p>
-<p>となります。</p>
-<p>これはグリーンの恒等式とは別の一意性証明です。</p>
-<div class="callout callout-style-default callout-note callout-titled" title="今回の答案では">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
+<section id="学習順序" class="level2">
+<h2 class="anchored" data-anchor-id="学習順序">学習順序</h2>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart TD
+  A[ベクトル空間の定義] --&gt; B[部分空間の判定]
+  B --&gt; C[一次結合と生成系]
+  C --&gt; D[多項式空間]
+  B --&gt; E[部分空間の和]
+  E --&gt; F[直和]
+  A --&gt; G[数学基礎理論演習1]
+  B --&gt; G
+  C --&gt; G
+  D --&gt; G
+  F --&gt; G
+</pre>
 </div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>今回の答案では
+<p></p></figure><p></p>
 </div>
 </div>
-<div class="callout-body-container callout-body">
-<p>問題文でグリーンの恒等式が与えられているため、試験答案ではエネルギー積分を用いる証明を書くのが自然です。</p>
 </div>
-</div>
-<p><a href="../../../notes/electromagnetism/poisson-equation-uniqueness.html">問題解説へ戻る</a></p>
+</section>
+<section id="ページ一覧" class="level2">
+<h2 class="anchored" data-anchor-id="ページ一覧">ページ一覧</h2>
+<ol type="1">
+<li><a href="../../notes/linear-algebra/math-foundations-exercise-1.html">数学基礎理論演習１</a></li>
+<li><a href="../../theory/linear-algebra/vector-spaces.html">ベクトル空間の定義と判定</a></li>
+<li><a href="../../theory/linear-algebra/subspaces-and-spans.html">部分空間と生成系</a></li>
+<li><a href="../../theory/linear-algebra/polynomial-spaces.html">多項式空間</a></li>
+<li><a href="../../theory/linear-algebra/sums-and-direct-sums.html">部分空間の和と直和</a></li>
+</ol>
+</section>
+<section id="到達目標" class="level2">
+<h2 class="anchored" data-anchor-id="到達目標">到達目標</h2>
+<ul>
+<li>集合がベクトル空間か判定できる</li>
+<li>部分空間の三条件を使える</li>
+<li>反例を挙げて部分空間でないことを示せる</li>
+<li>パラメータ表示から生成系を求められる</li>
+<li>多項式の条件を係数条件に直せる</li>
+<li>三つ以上の部分空間の直和条件を説明できる</li>
+</ul>
 
 
 </section>
 
 </main> <!-- /main -->
-<script src="../../../bubble-nav.js"></script>
+<script src="../../bubble-nav.js"></script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right

@@ -28,88 +28,298 @@
     "text": "3 書き方の最小例\n本文中の数式は $E = mc^2$ のように書けます。\n独立した数式は次のように書きます。\n\\[\n\\frac{d^2 x}{dt^2} + \\omega^2 x = 0\n\\]\n\n\n\n\n\n\nTip勉強ログのすすめ\n\n\n\n「定義」「導出」「直感」「例」「疑問」「次に調べること」を分けて書くと、あとで読み返しやすくなります。"
   },
   {
-    "objectID": "subjects/german.html",
-    "href": "subjects/german.html",
-    "title": "ドイツ語",
+    "objectID": "subjects/quantum-mechanics.html",
+    "href": "subjects/quantum-mechanics.html",
+    "title": "量子力学",
     "section": "",
-    "text": "ドイツ語の .qmd は notes/german/ に入れます。"
+    "text": "量子力学の .qmd は notes/quantum-mechanics/ に入れます。"
   },
   {
-    "objectID": "subjects/german.html#ノートの置き場所",
-    "href": "subjects/german.html#ノートの置き場所",
-    "title": "ドイツ語",
+    "objectID": "subjects/quantum-mechanics.html#ノートの置き場所",
+    "href": "subjects/quantum-mechanics.html#ノートの置き場所",
+    "title": "量子力学",
     "section": "",
-    "text": "ドイツ語の .qmd は notes/german/ に入れます。"
+    "text": "量子力学の .qmd は notes/quantum-mechanics/ に入れます。"
   },
   {
-    "objectID": "subjects/german.html#よく使う見出し",
-    "href": "subjects/german.html#よく使う見出し",
-    "title": "ドイツ語",
+    "objectID": "subjects/quantum-mechanics.html#よく使う見出し",
+    "href": "subjects/quantum-mechanics.html#よく使う見出し",
+    "title": "量子力学",
     "section": "2 よく使う見出し",
-    "text": "2 よく使う見出し\n\n発音\n名詞の性と格変化\n動詞の現在人称変化\n語順\n読解メモ\n作文練習"
+    "text": "2 よく使う見出し\n\n波動関数\nSchrödinger 方程式\n演算子と固有状態\n交換関係\n測定と期待値"
   },
   {
-    "objectID": "subjects/ordinary-differential-equations.html",
-    "href": "subjects/ordinary-differential-equations.html",
-    "title": "常微分方程式",
+    "objectID": "subjects/calculus.html",
+    "href": "subjects/calculus.html",
+    "title": "微分積分学",
     "section": "",
-    "text": "常微分方程式の .qmd は notes/ordinary-differential-equations/ に入れます。"
+    "text": "微分積分学の .qmd は notes/calculus/ に入れます。"
   },
   {
-    "objectID": "subjects/ordinary-differential-equations.html#ノートの置き場所",
-    "href": "subjects/ordinary-differential-equations.html#ノートの置き場所",
-    "title": "常微分方程式",
+    "objectID": "subjects/calculus.html#ノートの置き場所",
+    "href": "subjects/calculus.html#ノートの置き場所",
+    "title": "微分積分学",
     "section": "",
-    "text": "常微分方程式の .qmd は notes/ordinary-differential-equations/ に入れます。"
+    "text": "微分積分学の .qmd は notes/calculus/ に入れます。"
   },
   {
-    "objectID": "subjects/ordinary-differential-equations.html#よく使う見出し",
-    "href": "subjects/ordinary-differential-equations.html#よく使う見出し",
-    "title": "常微分方程式",
+    "objectID": "subjects/calculus.html#よく使う見出し",
+    "href": "subjects/calculus.html#よく使う見出し",
+    "title": "微分積分学",
     "section": "2 よく使う見出し",
-    "text": "2 よく使う見出し\n\n変数分離形\n1階線型微分方程式\n2階線型微分方程式\n連立微分方程式\n振動方程式"
+    "text": "2 よく使う見出し\n\n極限\n微分\n積分\n多変数関数\n級数"
   },
   {
-    "objectID": "subjects/thermodynamics.html",
-    "href": "subjects/thermodynamics.html",
-    "title": "熱力学",
+    "objectID": "subjects/linear-algebra.html",
+    "href": "subjects/linear-algebra.html",
+    "title": "線型代数",
     "section": "",
-    "text": "熱力学の .qmd は notes/thermodynamics/ に入れます。"
+    "text": "線型代数の .qmd は notes/linear-algebra/ に入れます。"
   },
   {
-    "objectID": "subjects/thermodynamics.html#ノートの置き場所",
-    "href": "subjects/thermodynamics.html#ノートの置き場所",
-    "title": "熱力学",
+    "objectID": "subjects/linear-algebra.html#ノートの置き場所",
+    "href": "subjects/linear-algebra.html#ノートの置き場所",
+    "title": "線型代数",
     "section": "",
-    "text": "熱力学の .qmd は notes/thermodynamics/ に入れます。"
+    "text": "線型代数の .qmd は notes/linear-algebra/ に入れます。"
   },
   {
-    "objectID": "subjects/thermodynamics.html#よく使う見出し",
-    "href": "subjects/thermodynamics.html#よく使う見出し",
-    "title": "熱力学",
+    "objectID": "subjects/linear-algebra.html#よく使う見出し",
+    "href": "subjects/linear-algebra.html#よく使う見出し",
+    "title": "線型代数",
     "section": "2 よく使う見出し",
-    "text": "2 よく使う見出し\n\n状態量\n熱と仕事\n熱力学第一法則\nエントロピー\n自由エネルギー"
+    "text": "2 よく使う見出し\n\nベクトル空間\n基底と次元\n行列と線型写像\n固有値と固有ベクトル\n対角化"
   },
   {
-    "objectID": "subjects/korean.html",
-    "href": "subjects/korean.html",
-    "title": "韓国語",
+    "objectID": "subjects/electromagnetism.html",
+    "href": "subjects/electromagnetism.html",
+    "title": "電磁気学",
     "section": "",
-    "text": "韓国語の .qmd は notes/korean/ に入れます。"
+    "text": "電磁気学の .qmd は notes/electromagnetism/ に入れます。"
   },
   {
-    "objectID": "subjects/korean.html#ノートの置き場所",
-    "href": "subjects/korean.html#ノートの置き場所",
-    "title": "韓国語",
+    "objectID": "subjects/electromagnetism.html#ノートの置き場所",
+    "href": "subjects/electromagnetism.html#ノートの置き場所",
+    "title": "電磁気学",
     "section": "",
-    "text": "韓国語の .qmd は notes/korean/ に入れます。"
+    "text": "電磁気学の .qmd は notes/electromagnetism/ に入れます。"
   },
   {
-    "objectID": "subjects/korean.html#よく使う見出し",
-    "href": "subjects/korean.html#よく使う見出し",
-    "title": "韓国語",
+    "objectID": "subjects/electromagnetism.html#よく使う見出し",
+    "href": "subjects/electromagnetism.html#よく使う見出し",
+    "title": "電磁気学",
     "section": "2 よく使う見出し",
-    "text": "2 よく使う見出し\n\nハングル\n発音変化\n助詞\n用言の活用\n語彙メモ\n会話練習"
+    "text": "2 よく使う見出し\n\n静電場\nGauss の法則\n静磁場\nFaraday の法則\nMaxwell 方程式"
+  },
+  {
+    "objectID": "notes.html",
+    "href": "notes.html",
+    "title": "Notes",
+    "section": "",
+    "text": "数学・物理のノート一覧です。\n理論だけを読みたい場合は Theory を使います。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n電磁気学\n\n\n静電場・ポテンシャル・ポアソン方程式\n\n\n電磁気学のうち、静電場の基礎からポアソン方程式と一意性定理までを学ぶ科目ページです。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nポアソン方程式の導出と一意性定理\n\n\n二つの解の差を考える\n\n\nガウスの法則からポアソン方程式を導き、グリーンの第一恒等式を使ってディリクレ境界値問題の解の一意性を示します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n線形代数\n\n\nベクトル空間・部分空間・直和\n\n\nベクトル空間、部分空間、生成系、多項式空間、直和を演習を通して学ぶページです。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n数学基礎理論演習１\n\n\nベクトル空間・部分空間・直和\n\n\nベクトル空間、部分空間、生成系、直和に関する演習を初学者向けに詳しく解説します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n微分積分学ノート\n\n\n\n\n\n\n微分積分学\n\nindex\n\n\n\n\n\n\n\n\n\nJul 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nドイツ語ノート\n\n\n\n\n\n\nドイツ語\n\nindex\n\n\n\n\n\n\n\n\n\nJul 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n韓国語ノート\n\n\n\n\n\n\n韓国語\n\nindex\n\n\n\n\n\n\n\n\n\nJul 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n調和振動子の基本\n\n\n\n\n\n\nphysics\n\nordinary-differential-equations\n\n\n\n\n\n\n\n\n\nJul 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n量子力学ノート\n\n\n\n\n\n\n量子力学\n\nindex\n\n\n\n\n\n\n\n\n\nJul 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n熱力学ノート\n\n\n\n\n\n\n熱力学\n\nindex\n\n\n\n\n\n\n\n\n\nJul 24, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "theory/linear-algebra/sums-and-direct-sums.html",
+    "href": "theory/linear-algebra/sums-and-direct-sums.html",
+    "title": "部分空間の和と直和",
+    "section": "",
+    "text": "\\(W_1,W_2\\) を \\(V\\) の部分空間とするとき、\n\\[\nW_1+W_2\n=\n\\{\\boldsymbol{w}_1+\\boldsymbol{w}_2\n\\mid\n\\boldsymbol{w}_1\\in W_1,\\\n\\boldsymbol{w}_2\\in W_2\\}\n\\]\nと定義します。\nこれは必ず部分空間です。"
+  },
+  {
+    "objectID": "theory/linear-algebra/sums-and-direct-sums.html#部分空間の和",
+    "href": "theory/linear-algebra/sums-and-direct-sums.html#部分空間の和",
+    "title": "部分空間の和と直和",
+    "section": "",
+    "text": "\\(W_1,W_2\\) を \\(V\\) の部分空間とするとき、\n\\[\nW_1+W_2\n=\n\\{\\boldsymbol{w}_1+\\boldsymbol{w}_2\n\\mid\n\\boldsymbol{w}_1\\in W_1,\\\n\\boldsymbol{w}_2\\in W_2\\}\n\\]\nと定義します。\nこれは必ず部分空間です。"
+  },
+  {
+    "objectID": "theory/linear-algebra/sums-and-direct-sums.html#和集合との違い",
+    "href": "theory/linear-algebra/sums-and-direct-sums.html#和集合との違い",
+    "title": "部分空間の和と直和",
+    "section": "2 和集合との違い",
+    "text": "2 和集合との違い\n\\[\nW_1\\cup W_2\n\\]\nは、\\(W_1\\) または \\(W_2\\) のどちらかに入るベクトルの集合です。\n一方、\n\\[\nW_1+W_2\n\\]\nは、\\(W_1\\) のベクトルと \\(W_2\\) のベクトルを足したもの全体です。\n一般に、\n\\[\nW_1\\cup W_2\n\\]\nは部分空間ではありません。\n部分空間になるのは、\n\\[\nW_1\\subset W_2\n\\]\nまたは\n\\[\nW_2\\subset W_1\n\\]\nのときに限ります。"
+  },
+  {
+    "objectID": "theory/linear-algebra/sums-and-direct-sums.html#二つの部分空間の直和",
+    "href": "theory/linear-algebra/sums-and-direct-sums.html#二つの部分空間の直和",
+    "title": "部分空間の和と直和",
+    "section": "3 二つの部分空間の直和",
+    "text": "3 二つの部分空間の直和\n\\[\nV=W_1+W_2\n\\]\nかつ\n\\[\nW_1\\cap W_2=\\{\\boldsymbol{0}\\}\n\\]\nなら、\n\\[\nV=W_1\\oplus W_2\n\\]\nと書きます。\nこれは、任意の \\(\\boldsymbol{v}\\in V\\) が\n\\[\n\\boldsymbol{v}\n=\n\\boldsymbol{w}_1+\\boldsymbol{w}_2\n\\]\nと一意に表されることと同値です。"
+  },
+  {
+    "objectID": "theory/linear-algebra/sums-and-direct-sums.html#三つの部分空間の直和",
+    "href": "theory/linear-algebra/sums-and-direct-sums.html#三つの部分空間の直和",
+    "title": "部分空間の和と直和",
+    "section": "4 三つの部分空間の直和",
+    "text": "4 三つの部分空間の直和\n三つの場合、\n\\[\nV=W_1\\oplus W_2\\oplus W_3\n\\]\nであるためには、\n\\[\n\\boldsymbol{w}_1+\\boldsymbol{w}_2+\\boldsymbol{w}_3\n=\n\\boldsymbol{0}\n\\]\nならば、\n\\[\n\\boldsymbol{w}_1\n=\n\\boldsymbol{w}_2\n=\n\\boldsymbol{w}_3\n=\n\\boldsymbol{0}\n\\]\nとなる必要があります。\n同値な条件の一つは、\n\\[\nW_1\\cap(W_2+W_3)=\\{\\boldsymbol{0}\\}\n\\]\nです。"
+  },
+  {
+    "objectID": "theory/linear-algebra/sums-and-direct-sums.html#ペアごとの共通部分が0でも不十分",
+    "href": "theory/linear-algebra/sums-and-direct-sums.html#ペアごとの共通部分が0でも不十分",
+    "title": "部分空間の和と直和",
+    "section": "5 ペアごとの共通部分が0でも不十分",
+    "text": "5 ペアごとの共通部分が0でも不十分\n\\(\\mathbb{R}^2\\) で、\n\\[\nW_1=\\operatorname{span}\\{(1,0)\\},\n\\]\n\\[\nW_2=\\operatorname{span}\\{(0,1)\\},\n\\]\n\\[\nW_3=\\operatorname{span}\\{(1,1)\\}\n\\]\nとします。\n異なる直線同士は原点でしか交わらないので、ペアごとの共通部分はすべて \\(\\{\\boldsymbol{0}\\}\\) です。\nしかし、\n\\[\n(1,0)+(0,1)-(1,1)=(0,0)\n\\]\nという非自明な関係があるため、直和ではありません。\n演習ページへ戻る"
+  },
+  {
+    "objectID": "theory/linear-algebra/subspaces-and-spans.html",
+    "href": "theory/linear-algebra/subspaces-and-spans.html",
+    "title": "部分空間と生成系",
+    "section": "",
+    "text": "\\(V\\) をベクトル空間、\\(W\\subset V\\) とします。\n\\(W\\) が \\(V\\) の部分空間であるためには、次の三条件が必要です。\n\n\\(\\boldsymbol{0}\\in W\\)\n\\(\\boldsymbol{u},\\boldsymbol{v}\\in W\\) なら \\(\\boldsymbol{u}+\\boldsymbol{v}\\in W\\)\n\\(\\boldsymbol{u}\\in W\\), \\(c\\in K\\) なら \\(c\\boldsymbol{u}\\in W\\)\n\n二つ目と三つ目をまとめて、\n\\[\n\\boldsymbol{u},\\boldsymbol{v}\\in W,\\quad\na,b\\in K\n\\Longrightarrow\na\\boldsymbol{u}+b\\boldsymbol{v}\\in W\n\\]\nと確認しても構いません。"
+  },
+  {
+    "objectID": "theory/linear-algebra/subspaces-and-spans.html#部分空間の三条件",
+    "href": "theory/linear-algebra/subspaces-and-spans.html#部分空間の三条件",
+    "title": "部分空間と生成系",
+    "section": "",
+    "text": "\\(V\\) をベクトル空間、\\(W\\subset V\\) とします。\n\\(W\\) が \\(V\\) の部分空間であるためには、次の三条件が必要です。\n\n\\(\\boldsymbol{0}\\in W\\)\n\\(\\boldsymbol{u},\\boldsymbol{v}\\in W\\) なら \\(\\boldsymbol{u}+\\boldsymbol{v}\\in W\\)\n\\(\\boldsymbol{u}\\in W\\), \\(c\\in K\\) なら \\(c\\boldsymbol{u}\\in W\\)\n\n二つ目と三つ目をまとめて、\n\\[\n\\boldsymbol{u},\\boldsymbol{v}\\in W,\\quad\na,b\\in K\n\\Longrightarrow\na\\boldsymbol{u}+b\\boldsymbol{v}\\in W\n\\]\nと確認しても構いません。"
+  },
+  {
+    "objectID": "theory/linear-algebra/subspaces-and-spans.html#部分空間でないことを示すには",
+    "href": "theory/linear-algebra/subspaces-and-spans.html#部分空間でないことを示すには",
+    "title": "部分空間と生成系",
+    "section": "2 部分空間でないことを示すには",
+    "text": "2 部分空間でないことを示すには\n三条件のうち、一つでも破れる反例を挙げれば十分です。\n例えば、\n\\[\nW=\\{(x,y)\\in\\mathbb{R}^2\\mid xy=0\\}\n\\]\nでは、\n\\[\n(1,0)\\in W,\\qquad (0,1)\\in W\n\\]\nですが、\n\\[\n(1,0)+(0,1)=(1,1)\\notin W\n\\]\nです。\nしたがって、\\(W\\) は部分空間ではありません。"
+  },
+  {
+    "objectID": "theory/linear-algebra/subspaces-and-spans.html#一次結合",
+    "href": "theory/linear-algebra/subspaces-and-spans.html#一次結合",
+    "title": "部分空間と生成系",
+    "section": "3 一次結合",
+    "text": "3 一次結合\nベクトル \\(\\boldsymbol{v}_1,\\dots,\\boldsymbol{v}_k\\) に対し、\n\\[\na_1\\boldsymbol{v}_1+\\cdots+a_k\\boldsymbol{v}_k\n\\]\nを一次結合と呼びます。"
+  },
+  {
+    "objectID": "theory/linear-algebra/subspaces-and-spans.html#生成される部分空間",
+    "href": "theory/linear-algebra/subspaces-and-spans.html#生成される部分空間",
+    "title": "部分空間と生成系",
+    "section": "4 生成される部分空間",
+    "text": "4 生成される部分空間\nすべての一次結合の集合を\n\\[\n\\operatorname{span}\n\\{\\boldsymbol{v}_1,\\dots,\\boldsymbol{v}_k\\}\n\\]\nと書きます。\nこの集合は必ず部分空間です。"
+  },
+  {
+    "objectID": "theory/linear-algebra/subspaces-and-spans.html#パラメータ表示から生成系を求める",
+    "href": "theory/linear-algebra/subspaces-and-spans.html#パラメータ表示から生成系を求める",
+    "title": "部分空間と生成系",
+    "section": "5 パラメータ表示から生成系を求める",
+    "text": "5 パラメータ表示から生成系を求める\n例えば、\n\\[\n\\begin{bmatrix}\n5x\\\\\n2y\\\\\n-x+3y\n\\end{bmatrix}\n\\]\nは、\n\\[\nx\n\\begin{bmatrix}\n5\\\\\n0\\\\\n-1\n\\end{bmatrix}\n+\ny\n\\begin{bmatrix}\n0\\\\\n2\\\\\n3\n\\end{bmatrix}\n\\]\nと書けます。\nしたがって、この集合は\n\\[\n\\operatorname{span}\n\\left\\{\n\\begin{bmatrix}\n5\\\\0\\\\-1\n\\end{bmatrix},\n\\begin{bmatrix}\n0\\\\2\\\\3\n\\end{bmatrix}\n\\right\\}\n\\]\nです。"
+  },
+  {
+    "objectID": "theory/linear-algebra/subspaces-and-spans.html#生成系と基底",
+    "href": "theory/linear-algebra/subspaces-and-spans.html#生成系と基底",
+    "title": "部分空間と生成系",
+    "section": "6 生成系と基底",
+    "text": "6 生成系と基底\n生成系は空間全体を表せればよく、余分なベクトルが入っていても構いません。\n基底は、\n\n空間を生成する\n一次独立である\n\nという二条件を満たす生成系です。\n演習ページへ戻る"
+  },
+  {
+    "objectID": "theory/electromagnetism/nabla-laplacian.html",
+    "href": "theory/electromagnetism/nabla-laplacian.html",
+    "title": "ナブラ・発散・ラプラシアン",
+    "section": "",
+    "text": "直交座標では、ナブラを形式的に\n\\[\n\\nabla\n=\n\\left(\n\\frac{\\partial}{\\partial x},\n\\frac{\\partial}{\\partial y},\n\\frac{\\partial}{\\partial z}\n\\right)\n\\]\nと書きます。\nナブラは単独で一つの物理量を表すというより、後ろに置く関数やベクトル場によって役割が変わる微分演算子です。"
+  },
+  {
+    "objectID": "theory/electromagnetism/nabla-laplacian.html#ナブラとは",
+    "href": "theory/electromagnetism/nabla-laplacian.html#ナブラとは",
+    "title": "ナブラ・発散・ラプラシアン",
+    "section": "",
+    "text": "直交座標では、ナブラを形式的に\n\\[\n\\nabla\n=\n\\left(\n\\frac{\\partial}{\\partial x},\n\\frac{\\partial}{\\partial y},\n\\frac{\\partial}{\\partial z}\n\\right)\n\\]\nと書きます。\nナブラは単独で一つの物理量を表すというより、後ろに置く関数やベクトル場によって役割が変わる微分演算子です。"
+  },
+  {
+    "objectID": "theory/electromagnetism/nabla-laplacian.html#勾配nablaphi",
+    "href": "theory/electromagnetism/nabla-laplacian.html#勾配nablaphi",
+    "title": "ナブラ・発散・ラプラシアン",
+    "section": "2 勾配：\\(\\nabla\\phi\\)",
+    "text": "2 勾配：\\(\\nabla\\phi\\)\nスカラー関数 \\(\\phi\\) にナブラを作用させると、\n\\[\n\\nabla\\phi\n=\n\\left(\n\\frac{\\partial\\phi}{\\partial x},\n\\frac{\\partial\\phi}{\\partial y},\n\\frac{\\partial\\phi}{\\partial z}\n\\right)\n\\]\nとなります。\n結果はベクトルです。これは \\(\\phi\\) が最も急に増える方向と、その増加率を表します。\n\n\n\n\n\nflowchart LR\n  A[スカラー φ] --&gt;|勾配 grad| B[ベクトル ∇φ]"
+  },
+  {
+    "objectID": "theory/electromagnetism/nabla-laplacian.html#発散nablacdotboldsymbola",
+    "href": "theory/electromagnetism/nabla-laplacian.html#発散nablacdotboldsymbola",
+    "title": "ナブラ・発散・ラプラシアン",
+    "section": "3 発散：\\(\\nabla\\cdot\\boldsymbol{A}\\)",
+    "text": "3 発散：\\(\\nabla\\cdot\\boldsymbol{A}\\)\nベクトル場\n\\[\n\\boldsymbol{A}=(A_x,A_y,A_z)\n\\]\nに対し、\n\\[\n\\nabla\\cdot\\boldsymbol{A}\n=\n\\frac{\\partial A_x}{\\partial x}\n+\n\\frac{\\partial A_y}{\\partial y}\n+\n\\frac{\\partial A_z}{\\partial z}\n\\]\nです。\n結果はスカラーです。発散は、その点からベクトル場がどれだけ湧き出しているかを表します。\n\n\n\n\n\nflowchart LR\n  A[ベクトル A] --&gt;|発散 div| B[スカラー ∇·A]"
+  },
+  {
+    "objectID": "theory/electromagnetism/nabla-laplacian.html#ラプラシアンnabla2phi",
+    "href": "theory/electromagnetism/nabla-laplacian.html#ラプラシアンnabla2phi",
+    "title": "ナブラ・発散・ラプラシアン",
+    "section": "4 ラプラシアン：\\(\\nabla^2\\phi\\)",
+    "text": "4 ラプラシアン：\\(\\nabla^2\\phi\\)\nスカラー関数に勾配を作用させるとベクトル \\(\\nabla\\phi\\) が得られます。そのベクトルの発散を取ると、\n\\[\n\\nabla\\cdot(\\nabla\\phi)\n\\]\nとなります。\nこれを\n\\[\n\\nabla^2\\phi\n\\]\nと書き、ラプラシアンと呼びます。\n直交座標では、\n\\[\n\\boxed{\n\\nabla^2\\phi\n=\n\\frac{\\partial^2\\phi}{\\partial x^2}\n+\n\\frac{\\partial^2\\phi}{\\partial y^2}\n+\n\\frac{\\partial^2\\phi}{\\partial z^2}\n}\n\\]\nです。\n\n\n\n\n\nflowchart LR\n  A[スカラー φ] --&gt;|勾配| B[ベクトル ∇φ]\n  B --&gt;|発散| C[スカラー ∇²φ]"
+  },
+  {
+    "objectID": "theory/electromagnetism/nabla-laplacian.html#一次元での意味",
+    "href": "theory/electromagnetism/nabla-laplacian.html#一次元での意味",
+    "title": "ナブラ・発散・ラプラシアン",
+    "section": "5 一次元での意味",
+    "text": "5 一次元での意味\n一次元では、\n\\[\n\\nabla^2\\phi\n\\longrightarrow\n\\frac{d^2\\phi}{dx^2}\n\\]\nです。\n二階微分はグラフの曲がり方を表します。\n\n\\(\\phi''&gt;0\\)：下に凸\n\\(\\phi''&lt;0\\)：上に凸\n\\(\\phi''=0\\)：直線\n\nポアソン方程式\n\\[\n\\phi''(x)\n=\n-\\frac{\\rho(x)}{\\varepsilon_0}\n\\]\nは、電荷密度がポテンシャルの曲がり方を決めることを表します。"
+  },
+  {
+    "objectID": "theory/electromagnetism/nabla-laplacian.html#例",
+    "href": "theory/electromagnetism/nabla-laplacian.html#例",
+    "title": "ナブラ・発散・ラプラシアン",
+    "section": "6 例",
+    "text": "6 例\n\\[\n\\phi=x^2+y^2+z^2\n\\]\nなら、\n\\[\n\\frac{\\partial^2\\phi}{\\partial x^2}=2,\n\\qquad\n\\frac{\\partial^2\\phi}{\\partial y^2}=2,\n\\qquad\n\\frac{\\partial^2\\phi}{\\partial z^2}=2\n\\]\nなので、\n\\[\n\\nabla^2\\phi=6\n\\]\nです。\n一方、\n\\[\n\\phi=x^2-y^2\n\\]\nなら、\n\\[\n\\nabla^2\\phi=2-2=0\n\\]\nです。この関数はラプラス方程式を満たします。"
+  },
+  {
+    "objectID": "theory/electromagnetism/nabla-laplacian.html#線形性",
+    "href": "theory/electromagnetism/nabla-laplacian.html#線形性",
+    "title": "ナブラ・発散・ラプラシアン",
+    "section": "7 線形性",
+    "text": "7 線形性\nラプラシアンには、\n\\[\n\\nabla^2(a\\phi+b\\chi)\n=\na\\nabla^2\\phi+b\\nabla^2\\chi\n\\]\nという線形性があります。\n特に、\n\\[\n\\nabla^2(\\phi_2-\\phi_1)\n=\n\\nabla^2\\phi_2-\\nabla^2\\phi_1\n\\]\nです。\nこの性質が、一意性の証明で二つの解の差を考える根拠です。\n問題解説へ戻る"
+  },
+  {
+    "objectID": "theory/electromagnetism/boundary-value-problems.html",
+    "href": "theory/electromagnetism/boundary-value-problems.html",
+    "title": "境界値問題と一意性定理",
+    "section": "",
+    "text": "簡単な例として、\n\\[\n\\frac{d^2y}{dx^2}=0\n\\]\nを考えます。\n積分すると、\n\\[\ny=ax+b\n\\]\nです。\\(a,b\\) は自由なので、微分方程式だけでは解は一つに決まりません。\nそこで、端点での値などの追加条件が必要です。偏微分方程式では、この追加条件を境界条件と呼びます。"
+  },
+  {
+    "objectID": "theory/electromagnetism/boundary-value-problems.html#微分方程式だけでは解は決まらない",
+    "href": "theory/electromagnetism/boundary-value-problems.html#微分方程式だけでは解は決まらない",
+    "title": "境界値問題と一意性定理",
+    "section": "",
+    "text": "簡単な例として、\n\\[\n\\frac{d^2y}{dx^2}=0\n\\]\nを考えます。\n積分すると、\n\\[\ny=ax+b\n\\]\nです。\\(a,b\\) は自由なので、微分方程式だけでは解は一つに決まりません。\nそこで、端点での値などの追加条件が必要です。偏微分方程式では、この追加条件を境界条件と呼びます。"
+  },
+  {
+    "objectID": "theory/electromagnetism/boundary-value-problems.html#dirichlet-neumann",
+    "href": "theory/electromagnetism/boundary-value-problems.html#dirichlet-neumann",
+    "title": "境界値問題と一意性定理",
+    "section": "2 ディリクレ境界条件",
+    "text": "2 ディリクレ境界条件\n境界上で関数そのものを指定する条件です。\n\\[\n\\left.\\phi\\right|_S=g\n\\]\nポアソン方程式\n\\[\n\\nabla^2\\phi\n=\n-\\frac{\\rho}{\\varepsilon_0}\n\\]\nとディリクレ境界条件を組み合わせた問題を、ディリクレ境界値問題と呼びます。\n今回の問題はこの型です。\n\n2.1 一意性\n同じ \\(\\rho\\) と同じ境界値 \\(g\\) を満たす二つの解の差 \\(\\psi\\) は、\n\\[\n\\nabla^2\\psi=0,\n\\qquad\n\\psi|_S=0\n\\]\nを満たします。\nグリーンの第一恒等式から \\(\\nabla\\psi=0\\) となり、境界値より \\(\\psi=0\\) です。したがって解は一意です。"
+  },
+  {
+    "objectID": "theory/electromagnetism/boundary-value-problems.html#ノイマン境界条件",
+    "href": "theory/electromagnetism/boundary-value-problems.html#ノイマン境界条件",
+    "title": "境界値問題と一意性定理",
+    "section": "3 ノイマン境界条件",
+    "text": "3 ノイマン境界条件\n境界の法線方向微分を指定する条件です。\n\\[\n\\left.\n\\frac{\\partial\\phi}{\\partial n}\n\\right|_S\n=h\n\\]\nここで、\n\\[\n\\frac{\\partial\\phi}{\\partial n}\n=\n\\nabla\\phi\\cdot\\boldsymbol{n}\n\\]\nです。\n静電場では、\n\\[\n\\boldsymbol{E}=-\\nabla\\phi\n\\]\nなので、法線方向の電場成分を指定する条件に対応します。\n\n3.1 なぜ定数の自由が残るか\n\\(\\phi\\) が解なら、\n\\[\n\\phi+C\n\\]\nも同じ法線微分を持ちます。\n\\[\n\\frac{\\partial}{\\partial n}(\\phi+C)\n=\n\\frac{\\partial\\phi}{\\partial n}\n\\]\nしたがって、ノイマン問題では一般に、解は加法定数を除いて一意です。"
+  },
+  {
+    "objectID": "theory/electromagnetism/boundary-value-problems.html#ノイマン問題の整合条件",
+    "href": "theory/electromagnetism/boundary-value-problems.html#ノイマン問題の整合条件",
+    "title": "境界値問題と一意性定理",
+    "section": "4 ノイマン問題の整合条件",
+    "text": "4 ノイマン問題の整合条件\nポアソン方程式を領域で積分すると、\n\\[\n\\iiint_V\\nabla^2\\phi\\,dV\n=\n-\\frac{1}{\\varepsilon_0}\n\\iiint_V\\rho\\,dV\n\\]\nです。\n発散定理より、\n\\[\n\\iint_S\\nabla\\phi\\cdot d\\boldsymbol{S}\n=\n-\\frac{Q_{\\mathrm{in}}}{\\varepsilon_0}\n\\]\nです。\nしたがって、境界上で指定する法線微分は、領域内の総電荷と矛盾しない必要があります。"
+  },
+  {
+    "objectID": "theory/electromagnetism/boundary-value-problems.html#存在と一意性の違い",
+    "href": "theory/electromagnetism/boundary-value-problems.html#存在と一意性の違い",
+    "title": "境界値問題と一意性定理",
+    "section": "5 存在と一意性の違い",
+    "text": "5 存在と一意性の違い\n\n5.1 存在\n条件を満たす解が少なくとも一つあることです。\n\n\n5.2 一意性\n条件を満たす解が二つ以上ないことです。\n一意性を証明しても、解の存在までは自動的には保証されません。\nたとえば「条件を満たすものは高々一つ」と分かっても、「実際に一つある」とは限らないからです。"
+  },
+  {
+    "objectID": "theory/electromagnetism/boundary-value-problems.html#線形方程式で差を考える一般原理",
+    "href": "theory/electromagnetism/boundary-value-problems.html#線形方程式で差を考える一般原理",
+    "title": "境界値問題と一意性定理",
+    "section": "6 線形方程式で差を考える一般原理",
+    "text": "6 線形方程式で差を考える一般原理\n線形作用素 \\(L\\) に対し、\n\\[\nL\\phi=s\n\\]\nを考えます。\n二つの解 \\(\\phi_1,\\phi_2\\) が同じ右辺 \\(s\\) を満たすなら、\n\\[\nL(\\phi_2-\\phi_1)\n=\nL\\phi_2-L\\phi_1\n=s-s=0\n\\]\nです。\nしたがって、一意性問題は斉次方程式\n\\[\nL\\psi=0\n\\]\nの解が境界条件のもとで \\(\\psi=0\\) だけか、という問題に帰着します。\nこの考え方は、\n\nポアソン方程式\n熱方程式\n波動方程式\nシュレーディンガー方程式\n\nなど、多くの線形偏微分方程式で使われます。"
+  },
+  {
+    "objectID": "theory/electromagnetism/boundary-value-problems.html#最大値原理による別証明",
+    "href": "theory/electromagnetism/boundary-value-problems.html#最大値原理による別証明",
+    "title": "境界値問題と一意性定理",
+    "section": "7 最大値原理による別証明",
+    "text": "7 最大値原理による別証明\nラプラス方程式を満たす調和関数は、領域内部で境界値を超える最大値や最小値を取れない、という最大値原理があります。\n\\(\\psi\\) が\n\\[\n\\nabla^2\\psi=0\n\\]\nを満たし、境界上で\n\\[\n\\psi=0\n\\]\nなら、最大値も最小値も0です。したがって、\n\\[\n\\psi=0\n\\]\nとなります。\nこれはグリーンの恒等式とは別の一意性証明です。\n\n\n\n\n\n\nNote今回の答案では\n\n\n\n問題文でグリーンの恒等式が与えられているため、試験答案ではエネルギー積分を用いる証明を書くのが自然です。\n\n\n問題解説へ戻る"
   },
   {
     "objectID": "about.html",
@@ -126,396 +336,130 @@
     "text": "1 運用ルール\n\nAI に出力させた .qmd は notes/ に入れる\n1つのテーマにつき1ファイルにする\nファイル名は英数字とハイフンで付ける\n迷ったら「定義」「式変形」「直感」「例」「疑問」を見出しにする"
   },
   {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html",
+    "objectID": "notes/german/index.html",
+    "href": "notes/german/index.html",
+    "title": "ドイツ語ノート",
+    "section": "",
+    "text": "発音、文法、語彙、読解、作文練習のノートをここに増やしていきます。"
+  },
+  {
+    "objectID": "notes/german/index.html#置き場",
+    "href": "notes/german/index.html#置き場",
+    "title": "ドイツ語ノート",
+    "section": "",
+    "text": "発音、文法、語彙、読解、作文練習のノートをここに増やしていきます。"
+  },
+  {
+    "objectID": "notes/linear-algebra/math-foundations-exercise-1.html",
+    "href": "notes/linear-algebra/math-foundations-exercise-1.html",
     "title": "数学基礎理論演習１",
     "section": "",
     "text": "この問題で最も重要なのは、部分空間の三条件です。\n\n\n\n\n\n\nTip部分空間の三条件\n\n\n\n集合 \\(W\\) が部分空間であるか調べるときは、次を確認します。\n\n\\(\\boldsymbol{0}\\in W\\)\n\\(\\boldsymbol{u},\\boldsymbol{v}\\in W\\) なら \\(\\boldsymbol{u}+\\boldsymbol{v}\\in W\\)\n\\(\\boldsymbol{u}\\in W\\), \\(c\\in K\\) なら \\(c\\boldsymbol{u}\\in W\\)\n\n部分空間でないことを示すには、一つでも破れる反例を挙げれば十分です。\n\n\n詳しい理論は次のページにあります。\n\nベクトル空間の定義と判定\n部分空間と生成系\n多項式空間\n部分空間の和と直和"
   },
   {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html#はじめに",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html#はじめに",
+    "objectID": "notes/linear-algebra/math-foundations-exercise-1.html#はじめに",
+    "href": "notes/linear-algebra/math-foundations-exercise-1.html#はじめに",
     "title": "数学基礎理論演習１",
     "section": "",
     "text": "この問題で最も重要なのは、部分空間の三条件です。\n\n\n\n\n\n\nTip部分空間の三条件\n\n\n\n集合 \\(W\\) が部分空間であるか調べるときは、次を確認します。\n\n\\(\\boldsymbol{0}\\in W\\)\n\\(\\boldsymbol{u},\\boldsymbol{v}\\in W\\) なら \\(\\boldsymbol{u}+\\boldsymbol{v}\\in W\\)\n\\(\\boldsymbol{u}\\in W\\), \\(c\\in K\\) なら \\(c\\boldsymbol{u}\\in W\\)\n\n部分空間でないことを示すには、一つでも破れる反例を挙げれば十分です。\n\n\n詳しい理論は次のページにあります。\n\nベクトル空間の定義と判定\n部分空間と生成系\n多項式空間\n部分空間の和と直和"
   },
   {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html#mathbbr-上の-mathbbc",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html#mathbbr-上の-mathbbc",
+    "objectID": "notes/linear-algebra/math-foundations-exercise-1.html#mathbbr-上の-mathbbc",
+    "href": "notes/linear-algebra/math-foundations-exercise-1.html#mathbbr-上の-mathbbc",
     "title": "数学基礎理論演習１",
     "section": "1.1 (1) \\(\\mathbb{R}\\) 上の \\(\\mathbb{C}\\)",
     "text": "1.1 (1) \\(\\mathbb{R}\\) 上の \\(\\mathbb{C}\\)\n\n1.1.1 結論\n\\[\n\\boxed{\\text{ベクトル空間である}}\n\\]\n\n\n1.1.2 解説\nここでのスカラーは実数、ベクトルは複素数です。\n任意の複素数は\n\\[\nz=a+bi\n\\]\nと書けます。\n複素数同士を足しても複素数であり、実数倍しても複素数です。\n\\[\n(a+bi)+(c+di)\n=\n(a+c)+(b+d)i\n\\]\n\\[\nr(a+bi)=ra+rbi\n\\qquad\n(r\\in\\mathbb{R})\n\\]\nまた、\n\\[\na+bi=a\\cdot1+b\\cdot i\n\\]\nなので、\n\\[\n\\mathbb{C}\n=\n\\operatorname{span}_{\\mathbb{R}}\\{1,i\\}\n\\]\nです。\nしたがって、\\(\\mathbb{C}\\) は \\(\\mathbb{R}\\) 上の二次元ベクトル空間です。\nスカラー体と次元の説明"
   },
   {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html#x2-y20-の実数解全体",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html#x2-y20-の実数解全体",
+    "objectID": "notes/linear-algebra/math-foundations-exercise-1.html#x2-y20-の実数解全体",
+    "href": "notes/linear-algebra/math-foundations-exercise-1.html#x2-y20-の実数解全体",
     "title": "数学基礎理論演習１",
     "section": "1.2 (2) \\(x^2-y^2=0\\) の実数解全体",
     "text": "1.2 (2) \\(x^2-y^2=0\\) の実数解全体\n集合を\n\\[\nS=\n\\{(x,y)\\in\\mathbb{R}^2\n\\mid\nx^2-y^2=0\\}\n\\]\nとします。\nまず因数分解すると、\n\\[\nx^2-y^2=(x-y)(x+y)\n\\]\nなので、\n\\[\nx=y\n\\quad\\text{または}\\quad\nx=-y\n\\]\nです。\nつまり、この集合は二本の直線\n\\[\ny=x,\\qquad y=-x\n\\]\nの和集合です。\n加法について調べます。\n\\[\n(1,1)\\in S,\n\\qquad\n(1,-1)\\in S\n\\]\nですが、\n\\[\n(1,1)+(1,-1)=(2,0)\n\\]\nであり、\n\\[\n2^2-0^2=4\\neq0\n\\]\nなので、\n\\[\n(2,0)\\notin S\n\\]\nです。\nしたがって、加法について閉じていません。\n\\[\n\\boxed{\\text{ベクトル空間ではない}}\n\\]"
   },
   {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html#xyzleq1-の実数解全体",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html#xyzleq1-の実数解全体",
+    "objectID": "notes/linear-algebra/math-foundations-exercise-1.html#xyzleq1-の実数解全体",
+    "href": "notes/linear-algebra/math-foundations-exercise-1.html#xyzleq1-の実数解全体",
     "title": "数学基礎理論演習１",
     "section": "1.3 (3) \\(x+y+z\\leq1\\) の実数解全体",
     "text": "1.3 (3) \\(x+y+z\\leq1\\) の実数解全体\n集合を\n\\[\nS=\n\\{(x,y,z)\\in\\mathbb{R}^3\n\\mid\nx+y+z\\leq1\\}\n\\]\nとします。\n例えば、\n\\[\n(1,0,0)\\in S\n\\]\nです。\nしかし2倍すると、\n\\[\n2(1,0,0)=(2,0,0)\n\\]\nであり、\n\\[\n2+0+0=2&gt;1\n\\]\nなので、\n\\[\n(2,0,0)\\notin S\n\\]\nです。\nしたがって、スカラー倍について閉じていません。\n\\[\n\\boxed{\\text{ベクトル空間ではない}}\n\\]"
   },
   {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html#section",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html#section",
+    "objectID": "notes/linear-algebra/math-foundations-exercise-1.html#section",
+    "href": "notes/linear-algebra/math-foundations-exercise-1.html#section",
     "title": "数学基礎理論演習１",
     "section": "2.1 (1)",
     "text": "2.1 (1)\n\\[\nW=\n\\{\\boldsymbol{x}\\in\\mathbb{R}^3\n\\mid\nx_1x_2=0\\}\n\\]\n条件\n\\[\nx_1x_2=0\n\\]\nは、\n\\[\nx_1=0\n\\quad\\text{または}\\quad\nx_2=0\n\\]\nという意味です。\nつまり二つの平面の和集合です。\n\\[\n\\boldsymbol{u}=(1,0,0)\\in W,\n\\qquad\n\\boldsymbol{v}=(0,1,0)\\in W\n\\]\nですが、\n\\[\n\\boldsymbol{u}+\\boldsymbol{v}\n=\n(1,1,0)\n\\]\nについて、\n\\[\nx_1x_2=1\\neq0\n\\]\nです。\nしたがって、\n\\[\n\\boxed{W\\text{は部分空間ではない}}\n\\]\nです。"
   },
   {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html#section-1",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html#section-1",
+    "objectID": "notes/linear-algebra/math-foundations-exercise-1.html#section-1",
+    "href": "notes/linear-algebra/math-foundations-exercise-1.html#section-1",
     "title": "数学基礎理論演習１",
     "section": "2.2 (2)",
     "text": "2.2 (2)\n\\[\nW=\n\\left\\{\n\\begin{bmatrix}\n5x\\\\\n2y\\\\\n-x+3y\n\\end{bmatrix}\n\\;\\middle|\\;\nx,y\\in\\mathbb{R}\n\\right\\}\n\\]\nパラメータごとに分けます。\n\\[\n\\begin{bmatrix}\n5x\\\\\n2y\\\\\n-x+3y\n\\end{bmatrix}\n=\nx\n\\begin{bmatrix}\n5\\\\\n0\\\\\n-1\n\\end{bmatrix}\n+\ny\n\\begin{bmatrix}\n0\\\\\n2\\\\\n3\n\\end{bmatrix}\n\\]\nしたがって、\n\\[\nW\n=\n\\operatorname{span}\n\\left\\{\n\\begin{bmatrix}\n5\\\\0\\\\-1\n\\end{bmatrix},\n\\begin{bmatrix}\n0\\\\2\\\\3\n\\end{bmatrix}\n\\right\\}\n\\]\nです。\n一次結合全体は必ず部分空間なので、\n\\[\n\\boxed{W\\text{は部分空間である}}\n\\]\nです。\n生成するベクトルは、\n\\[\n\\boxed{\n\\begin{bmatrix}\n5\\\\0\\\\-1\n\\end{bmatrix},\n\\quad\n\\begin{bmatrix}\n0\\\\2\\\\3\n\\end{bmatrix}\n}\n\\]\nです。\nさらに、この二本は一次独立なので基底でもあり、\n\\[\n\\dim W=2\n\\]\nです。\nパラメータ表示と生成系"
   },
   {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html#section-2",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html#section-2",
+    "objectID": "notes/linear-algebra/math-foundations-exercise-1.html#section-2",
+    "href": "notes/linear-algebra/math-foundations-exercise-1.html#section-2",
     "title": "数学基礎理論演習１",
     "section": "2.3 (3)",
     "text": "2.3 (3)\n\\[\nW=\n\\{f\\in\\mathbb{R}[x]_3\n\\mid\nf(1)=0\\}\n\\]\n\n2.3.1 部分空間の確認\n零多項式は\n\\[\n0(1)=0\n\\]\nを満たします。\nまた、\\(f,g\\in W\\) とすると、\n\\[\nf(1)=g(1)=0\n\\]\nです。\n任意の \\(a,b\\in\\mathbb{R}\\) に対し、\n\\[\n(af+bg)(1)\n=\naf(1)+bg(1)\n=0\n\\]\nなので、\n\\[\naf+bg\\in W\n\\]\nです。\nしたがって、\n\\[\n\\boxed{W\\text{は部分空間である}}\n\\]\nです。\n\n\n2.3.2 生成系\n\\(f(1)=0\\) なので、因数定理より、\n\\[\nf(x)=(x-1)(a+bx+cx^2)\n\\]\nと書けます。\nしたがって、\n\\[\nf(x)\n=\na(x-1)\n+\nb(x^2-x)\n+\nc(x^3-x^2)\n\\]\nです。\nよって、\n\\[\nW\n=\n\\operatorname{span}\n\\{x-1,\\ x^2-x,\\ x^3-x^2\\}\n\\]\nです。\n生成するベクトルは、\n\\[\n\\boxed{x-1,\\quad x^2-x,\\quad x^3-x^2}\n\\]\nです。\nこれらは一次独立なので基底でもあり、\n\\[\n\\dim W=3\n\\]\nです。\n多項式空間の詳しい説明"
   },
   {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html#section-3",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html#section-3",
+    "objectID": "notes/linear-algebra/math-foundations-exercise-1.html#section-3",
+    "href": "notes/linear-algebra/math-foundations-exercise-1.html#section-3",
     "title": "数学基礎理論演習１",
     "section": "2.4 (4)",
     "text": "2.4 (4)\n\\[\nW=\n\\{f\\in\\mathbb{R}[x]_4\n\\mid\nf(x)-f(0)\\text{は}x^2\\text{で割り切れる}\\}\n\\]\n一般の多項式を\n\\[\nf(x)\n=\na_0+a_1x+a_2x^2+a_3x^3+a_4x^4\n\\]\nとします。\nこのとき、\n\\[\nf(0)=a_0\n\\]\nなので、\n\\[\nf(x)-f(0)\n=\na_1x+a_2x^2+a_3x^3+a_4x^4\n\\]\nです。\nこれが \\(x^2\\) で割り切れるためには、\\(x\\) の一次の項がなくなればよいので、\n\\[\na_1=0\n\\]\nです。\nしたがって、\n\\[\nf(x)\n=\na_0+a_2x^2+a_3x^3+a_4x^4\n\\]\nであり、\n\\[\nW\n=\n\\operatorname{span}\n\\{1,x^2,x^3,x^4\\}\n\\]\nです。\nよって、\n\\[\n\\boxed{W\\text{は部分空間である}}\n\\]\nであり、生成するベクトルは\n\\[\n\\boxed{1,\\quad x^2,\\quad x^3,\\quad x^4}\n\\]\nです。\nこれらは基底でもあり、\n\\[\n\\dim W=4\n\\]\nです。"
   },
   {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html#section-4",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html#section-4",
+    "objectID": "notes/linear-algebra/math-foundations-exercise-1.html#section-4",
+    "href": "notes/linear-algebra/math-foundations-exercise-1.html#section-4",
     "title": "数学基礎理論演習１",
     "section": "3.1 (1)",
     "text": "3.1 (1)\n\n\\(W_1,W_2\\) が \\(V\\) の部分空間なら、\\(W_1\\cup W_2\\) も部分空間である。\n\n\n3.1.1 結論\n\\[\n\\boxed{\\text{誤り}}\n\\]\n\n\n3.1.2 反例\n\\(V=\\mathbb{R}^2\\) とし、\n\\[\nW_1=\\operatorname{span}\\{(1,0)\\},\n\\qquad\nW_2=\\operatorname{span}\\{(0,1)\\}\n\\]\nとします。\nすると、\n\\[\n(1,0)\\in W_1\\cup W_2,\n\\qquad\n(0,1)\\in W_1\\cup W_2\n\\]\nですが、\n\\[\n(1,0)+(0,1)=(1,1)\n\\]\nは \\(W_1\\) にも \\(W_2\\) にも入りません。\nしたがって、\n\\[\nW_1\\cup W_2\n\\]\nは加法について閉じておらず、部分空間ではありません。\n\n\n\n\n\n\nNote例外\n\n\n\n\\(W_1\\subset W_2\\) または \\(W_2\\subset W_1\\) なら、和集合は大きい方の部分空間に等しいので、部分空間になります。\n\n\n和集合と部分空間の和"
   },
   {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html#section-5",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html#section-5",
+    "objectID": "notes/linear-algebra/math-foundations-exercise-1.html#section-5",
+    "href": "notes/linear-algebra/math-foundations-exercise-1.html#section-5",
     "title": "数学基礎理論演習１",
     "section": "3.2 (2)",
     "text": "3.2 (2)\n\n\\(V=W_1+W_2+W_3\\) であり、各二つの共通部分が \\(\\{\\boldsymbol{0}\\}\\) なら、 \\(V=W_1\\oplus W_2\\oplus W_3\\) である。\n\n\n3.2.1 結論\n\\[\n\\boxed{\\text{誤り}}\n\\]\n\n\n3.2.2 反例\n\\(V=\\mathbb{R}^2\\) とし、\n\\[\nW_1=\\operatorname{span}\\{(1,0)\\},\n\\]\n\\[\nW_2=\\operatorname{span}\\{(0,1)\\},\n\\]\n\\[\nW_3=\\operatorname{span}\\{(1,1)\\}\n\\]\nとします。\n異なる二本の直線同士は原点でしか交わらないので、\n\\[\nW_1\\cap W_2\n=\nW_2\\cap W_3\n=\nW_1\\cap W_3\n=\n\\{\\boldsymbol{0}\\}\n\\]\nです。\nまた、\n\\[\nW_1+W_2=\\mathbb{R}^2\n\\]\nなので、\n\\[\nV=W_1+W_2+W_3\n\\]\nも成立します。\nしかし、\n\\[\n(1,0)+(0,1)+(-1,-1)=(0,0)\n\\]\nです。\nここで、\n\\[\n(1,0)\\in W_1,\n\\qquad\n(0,1)\\in W_2,\n\\qquad\n(-1,-1)\\in W_3\n\\]\nであり、三つとも零ベクトルではありません。\nしたがって、零ベクトルの表し方が一意ではなく、直和ではありません。\n\\[\n\\boxed{\nV\\neq W_1\\oplus W_2\\oplus W_3\n}\n\\]\n三つ以上の場合、各二つの共通部分が0であるだけでは不十分です。\n必要なのは、例えば\n\\[\nW_1\\cap(W_2+W_3)=\\{\\boldsymbol{0}\\}\n\\]\nのような、より強い条件です。\n三つの部分空間の直和"
   },
   {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html#section-6",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html#section-6",
+    "objectID": "notes/linear-algebra/math-foundations-exercise-1.html#section-6",
+    "href": "notes/linear-algebra/math-foundations-exercise-1.html#section-6",
     "title": "数学基礎理論演習１",
     "section": "3.3 (3)",
     "text": "3.3 (3)\n\n\\(W\\) は \\(V\\) の零部分空間でも全体でもない部分空間とする。 \\(X=V\\setminus W\\) としたとき、\\(X\\cup\\{\\boldsymbol{0}\\}\\) は部分空間にならない。\n\n\n3.3.1 結論\n\\[\n\\boxed{\\text{正しい}}\n\\]\n\n\n3.3.2 証明\n\\(W\\neq\\{\\boldsymbol{0}\\}\\) なので、零でないベクトル\n\\[\n\\boldsymbol{w}\\in W\n\\]\nを取れます。\nまた、\\(W\\neq V\\) なので、\n\\[\n\\boldsymbol{x}\\in V\\setminus W=X\n\\]\nを取れます。\nまず、\n\\[\n\\boldsymbol{x}+\\boldsymbol{w}\\notin W\n\\]\nです。\nもし \\(\\boldsymbol{x}+\\boldsymbol{w}\\in W\\) なら、\\(W\\) は部分空間なので、\n\\[\n(\\boldsymbol{x}+\\boldsymbol{w})-\\boldsymbol{w}\n=\n\\boldsymbol{x}\n\\]\nも \\(W\\) に入ることになり、\\(\\boldsymbol{x}\\notin W\\) に矛盾します。\nしたがって、\n\\[\n\\boldsymbol{x}+\\boldsymbol{w}\\in X\n\\]\nです。\nまた、\n\\[\n-\\boldsymbol{x}\\in X\n\\]\nです。\nなぜなら、もし \\(-\\boldsymbol{x}\\in W\\) なら、\n\\[\n\\boldsymbol{x}=-1(-\\boldsymbol{x})\\in W\n\\]\nとなり矛盾するからです。\nここで、\n\\[\n\\boldsymbol{u}\n=\n\\boldsymbol{x}+\\boldsymbol{w}\\in X,\n\\qquad\n\\boldsymbol{v}\n=\n-\\boldsymbol{x}\\in X\n\\]\nとすると、\n\\[\n\\boldsymbol{u}+\\boldsymbol{v}\n=\n(\\boldsymbol{x}+\\boldsymbol{w})-\\boldsymbol{x}\n=\n\\boldsymbol{w}\n\\]\nです。\n\\(\\boldsymbol{w}\\) は零ではなく \\(W\\) に属するため、\n\\[\n\\boldsymbol{w}\\notin X\\cup\\{\\boldsymbol{0}\\}\n\\]\nです。\nしたがって、\\(X\\cup\\{\\boldsymbol{0}\\}\\) は加法について閉じていません。\nよって、\n\\[\n\\boxed{\nX\\cup\\{\\boldsymbol{0}\\}\n\\text{は部分空間ではない}\n}\n\\]\nです。\n\n\n3.3.3 具体例\n\\(V=\\mathbb{R}^2\\)、\n\\[\nW=\\operatorname{span}\\{(1,0)\\}\n\\]\nとすると、\\(W\\) は \\(x\\) 軸です。\n\\[\n(0,1)\\in X,\n\\qquad\n(1,-1)\\in X\n\\]\nですが、\n\\[\n(0,1)+(1,-1)=(1,0)\\in W\n\\]\nであり、零ベクトルではありません。\nしたがって、加法について閉じていません。"
   },
   {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html#ベクトル空間部分空間",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html#ベクトル空間部分空間",
+    "objectID": "notes/linear-algebra/math-foundations-exercise-1.html#ベクトル空間部分空間",
+    "href": "notes/linear-algebra/math-foundations-exercise-1.html#ベクトル空間部分空間",
     "title": "数学基礎理論演習１",
     "section": "5.1 ベクトル空間・部分空間",
     "text": "5.1 ベクトル空間・部分空間\n\n零ベクトルが入るか\n加法で閉じているか\nスカラー倍で閉じているか"
   },
   {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html#パラメータ表示",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html#パラメータ表示",
+    "objectID": "notes/linear-algebra/math-foundations-exercise-1.html#パラメータ表示",
+    "href": "notes/linear-algebra/math-foundations-exercise-1.html#パラメータ表示",
     "title": "数学基礎理論演習１",
     "section": "5.2 パラメータ表示",
     "text": "5.2 パラメータ表示\n\\[\nx\\boldsymbol{v}_1+y\\boldsymbol{v}_2+\\cdots\n\\]\nの形に分解します。"
   },
   {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html#多項式",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html#多項式",
+    "objectID": "notes/linear-algebra/math-foundations-exercise-1.html#多項式",
+    "href": "notes/linear-algebra/math-foundations-exercise-1.html#多項式",
     "title": "数学基礎理論演習１",
     "section": "5.3 多項式",
     "text": "5.3 多項式\n一般形\n\\[\nf(x)=a_0+a_1x+\\cdots+a_nx^n\n\\]\nを書き、条件を係数条件へ変換します。"
   },
   {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html#直和",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html#直和",
+    "objectID": "notes/linear-algebra/math-foundations-exercise-1.html#直和",
+    "href": "notes/linear-algebra/math-foundations-exercise-1.html#直和",
     "title": "数学基礎理論演習１",
     "section": "5.4 直和",
     "text": "5.4 直和\n三つ以上の場合は、\n\\[\n\\boldsymbol{w}_1+\\cdots+\\boldsymbol{w}_k=\\boldsymbol{0}\n\\]\nから各 \\(\\boldsymbol{w}_i=\\boldsymbol{0}\\) が言えるか確認します。"
-  },
-  {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/sums-and-direct-sums.html",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/sums-and-direct-sums.html",
-    "title": "部分空間の和と直和",
-    "section": "",
-    "text": "\\(W_1,W_2\\) を \\(V\\) の部分空間とするとき、\n\\[\nW_1+W_2\n=\n\\{\\boldsymbol{w}_1+\\boldsymbol{w}_2\n\\mid\n\\boldsymbol{w}_1\\in W_1,\\\n\\boldsymbol{w}_2\\in W_2\\}\n\\]\nと定義します。\nこれは必ず部分空間です。"
-  },
-  {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/sums-and-direct-sums.html#部分空間の和",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/sums-and-direct-sums.html#部分空間の和",
-    "title": "部分空間の和と直和",
-    "section": "",
-    "text": "\\(W_1,W_2\\) を \\(V\\) の部分空間とするとき、\n\\[\nW_1+W_2\n=\n\\{\\boldsymbol{w}_1+\\boldsymbol{w}_2\n\\mid\n\\boldsymbol{w}_1\\in W_1,\\\n\\boldsymbol{w}_2\\in W_2\\}\n\\]\nと定義します。\nこれは必ず部分空間です。"
-  },
-  {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/sums-and-direct-sums.html#和集合との違い",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/sums-and-direct-sums.html#和集合との違い",
-    "title": "部分空間の和と直和",
-    "section": "2 和集合との違い",
-    "text": "2 和集合との違い\n\\[\nW_1\\cup W_2\n\\]\nは、\\(W_1\\) または \\(W_2\\) のどちらかに入るベクトルの集合です。\n一方、\n\\[\nW_1+W_2\n\\]\nは、\\(W_1\\) のベクトルと \\(W_2\\) のベクトルを足したもの全体です。\n一般に、\n\\[\nW_1\\cup W_2\n\\]\nは部分空間ではありません。\n部分空間になるのは、\n\\[\nW_1\\subset W_2\n\\]\nまたは\n\\[\nW_2\\subset W_1\n\\]\nのときに限ります。"
-  },
-  {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/sums-and-direct-sums.html#二つの部分空間の直和",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/sums-and-direct-sums.html#二つの部分空間の直和",
-    "title": "部分空間の和と直和",
-    "section": "3 二つの部分空間の直和",
-    "text": "3 二つの部分空間の直和\n\\[\nV=W_1+W_2\n\\]\nかつ\n\\[\nW_1\\cap W_2=\\{\\boldsymbol{0}\\}\n\\]\nなら、\n\\[\nV=W_1\\oplus W_2\n\\]\nと書きます。\nこれは、任意の \\(\\boldsymbol{v}\\in V\\) が\n\\[\n\\boldsymbol{v}\n=\n\\boldsymbol{w}_1+\\boldsymbol{w}_2\n\\]\nと一意に表されることと同値です。"
-  },
-  {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/sums-and-direct-sums.html#三つの部分空間の直和",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/sums-and-direct-sums.html#三つの部分空間の直和",
-    "title": "部分空間の和と直和",
-    "section": "4 三つの部分空間の直和",
-    "text": "4 三つの部分空間の直和\n三つの場合、\n\\[\nV=W_1\\oplus W_2\\oplus W_3\n\\]\nであるためには、\n\\[\n\\boldsymbol{w}_1+\\boldsymbol{w}_2+\\boldsymbol{w}_3\n=\n\\boldsymbol{0}\n\\]\nならば、\n\\[\n\\boldsymbol{w}_1\n=\n\\boldsymbol{w}_2\n=\n\\boldsymbol{w}_3\n=\n\\boldsymbol{0}\n\\]\nとなる必要があります。\n同値な条件の一つは、\n\\[\nW_1\\cap(W_2+W_3)=\\{\\boldsymbol{0}\\}\n\\]\nです。"
-  },
-  {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/sums-and-direct-sums.html#ペアごとの共通部分が0でも不十分",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/sums-and-direct-sums.html#ペアごとの共通部分が0でも不十分",
-    "title": "部分空間の和と直和",
-    "section": "5 ペアごとの共通部分が0でも不十分",
-    "text": "5 ペアごとの共通部分が0でも不十分\n\\(\\mathbb{R}^2\\) で、\n\\[\nW_1=\\operatorname{span}\\{(1,0)\\},\n\\]\n\\[\nW_2=\\operatorname{span}\\{(0,1)\\},\n\\]\n\\[\nW_3=\\operatorname{span}\\{(1,1)\\}\n\\]\nとします。\n異なる直線同士は原点でしか交わらないので、ペアごとの共通部分はすべて \\(\\{\\boldsymbol{0}\\}\\) です。\nしかし、\n\\[\n(1,0)+(0,1)-(1,1)=(0,0)\n\\]\nという非自明な関係があるため、直和ではありません。\n演習ページへ戻る"
-  },
-  {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/subspaces-and-spans.html",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/subspaces-and-spans.html",
-    "title": "部分空間と生成系",
-    "section": "",
-    "text": "\\(V\\) をベクトル空間、\\(W\\subset V\\) とします。\n\\(W\\) が \\(V\\) の部分空間であるためには、次の三条件が必要です。\n\n\\(\\boldsymbol{0}\\in W\\)\n\\(\\boldsymbol{u},\\boldsymbol{v}\\in W\\) なら \\(\\boldsymbol{u}+\\boldsymbol{v}\\in W\\)\n\\(\\boldsymbol{u}\\in W\\), \\(c\\in K\\) なら \\(c\\boldsymbol{u}\\in W\\)\n\n二つ目と三つ目をまとめて、\n\\[\n\\boldsymbol{u},\\boldsymbol{v}\\in W,\\quad\na,b\\in K\n\\Longrightarrow\na\\boldsymbol{u}+b\\boldsymbol{v}\\in W\n\\]\nと確認しても構いません。"
-  },
-  {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/subspaces-and-spans.html#部分空間の三条件",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/subspaces-and-spans.html#部分空間の三条件",
-    "title": "部分空間と生成系",
-    "section": "",
-    "text": "\\(V\\) をベクトル空間、\\(W\\subset V\\) とします。\n\\(W\\) が \\(V\\) の部分空間であるためには、次の三条件が必要です。\n\n\\(\\boldsymbol{0}\\in W\\)\n\\(\\boldsymbol{u},\\boldsymbol{v}\\in W\\) なら \\(\\boldsymbol{u}+\\boldsymbol{v}\\in W\\)\n\\(\\boldsymbol{u}\\in W\\), \\(c\\in K\\) なら \\(c\\boldsymbol{u}\\in W\\)\n\n二つ目と三つ目をまとめて、\n\\[\n\\boldsymbol{u},\\boldsymbol{v}\\in W,\\quad\na,b\\in K\n\\Longrightarrow\na\\boldsymbol{u}+b\\boldsymbol{v}\\in W\n\\]\nと確認しても構いません。"
-  },
-  {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/subspaces-and-spans.html#部分空間でないことを示すには",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/subspaces-and-spans.html#部分空間でないことを示すには",
-    "title": "部分空間と生成系",
-    "section": "2 部分空間でないことを示すには",
-    "text": "2 部分空間でないことを示すには\n三条件のうち、一つでも破れる反例を挙げれば十分です。\n例えば、\n\\[\nW=\\{(x,y)\\in\\mathbb{R}^2\\mid xy=0\\}\n\\]\nでは、\n\\[\n(1,0)\\in W,\\qquad (0,1)\\in W\n\\]\nですが、\n\\[\n(1,0)+(0,1)=(1,1)\\notin W\n\\]\nです。\nしたがって、\\(W\\) は部分空間ではありません。"
-  },
-  {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/subspaces-and-spans.html#一次結合",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/subspaces-and-spans.html#一次結合",
-    "title": "部分空間と生成系",
-    "section": "3 一次結合",
-    "text": "3 一次結合\nベクトル \\(\\boldsymbol{v}_1,\\dots,\\boldsymbol{v}_k\\) に対し、\n\\[\na_1\\boldsymbol{v}_1+\\cdots+a_k\\boldsymbol{v}_k\n\\]\nを一次結合と呼びます。"
-  },
-  {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/subspaces-and-spans.html#生成される部分空間",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/subspaces-and-spans.html#生成される部分空間",
-    "title": "部分空間と生成系",
-    "section": "4 生成される部分空間",
-    "text": "4 生成される部分空間\nすべての一次結合の集合を\n\\[\n\\operatorname{span}\n\\{\\boldsymbol{v}_1,\\dots,\\boldsymbol{v}_k\\}\n\\]\nと書きます。\nこの集合は必ず部分空間です。"
-  },
-  {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/subspaces-and-spans.html#パラメータ表示から生成系を求める",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/subspaces-and-spans.html#パラメータ表示から生成系を求める",
-    "title": "部分空間と生成系",
-    "section": "5 パラメータ表示から生成系を求める",
-    "text": "5 パラメータ表示から生成系を求める\n例えば、\n\\[\n\\begin{bmatrix}\n5x\\\\\n2y\\\\\n-x+3y\n\\end{bmatrix}\n\\]\nは、\n\\[\nx\n\\begin{bmatrix}\n5\\\\\n0\\\\\n-1\n\\end{bmatrix}\n+\ny\n\\begin{bmatrix}\n0\\\\\n2\\\\\n3\n\\end{bmatrix}\n\\]\nと書けます。\nしたがって、この集合は\n\\[\n\\operatorname{span}\n\\left\\{\n\\begin{bmatrix}\n5\\\\0\\\\-1\n\\end{bmatrix},\n\\begin{bmatrix}\n0\\\\2\\\\3\n\\end{bmatrix}\n\\right\\}\n\\]\nです。"
-  },
-  {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/subspaces-and-spans.html#生成系と基底",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/subspaces-and-spans.html#生成系と基底",
-    "title": "部分空間と生成系",
-    "section": "6 生成系と基底",
-    "text": "6 生成系と基底\n生成系は空間全体を表せればよく、余分なベクトルが入っていても構いません。\n基底は、\n\n空間を生成する\n一次独立である\n\nという二条件を満たす生成系です。\n演習ページへ戻る"
-  },
-  {
-    "objectID": "notes/electromagnetism/theory/maxwell-gauss-law.html",
-    "href": "notes/electromagnetism/theory/maxwell-gauss-law.html",
-    "title": "ガウスの法則とマクスウェル方程式",
-    "section": "",
-    "text": "ガウスの法則は、電荷が電場の源であることを表す法則です。\n積分形では、\n\\[\n\\iint_S\\boldsymbol{E}\\cdot d\\boldsymbol{S}\n=\n\\frac{Q_{\\mathrm{in}}}{\\varepsilon_0}\n\\]\nと書きます。\n左辺は閉曲面 \\(S\\) を外向きに通り抜ける電場の総量、右辺はその曲面の内部にある全電荷です。"
-  },
-  {
-    "objectID": "notes/electromagnetism/theory/maxwell-gauss-law.html#ガウスの法則とは",
-    "href": "notes/electromagnetism/theory/maxwell-gauss-law.html#ガウスの法則とは",
-    "title": "ガウスの法則とマクスウェル方程式",
-    "section": "",
-    "text": "ガウスの法則は、電荷が電場の源であることを表す法則です。\n積分形では、\n\\[\n\\iint_S\\boldsymbol{E}\\cdot d\\boldsymbol{S}\n=\n\\frac{Q_{\\mathrm{in}}}{\\varepsilon_0}\n\\]\nと書きます。\n左辺は閉曲面 \\(S\\) を外向きに通り抜ける電場の総量、右辺はその曲面の内部にある全電荷です。"
-  },
-  {
-    "objectID": "notes/electromagnetism/theory/maxwell-gauss-law.html#電束の意味",
-    "href": "notes/electromagnetism/theory/maxwell-gauss-law.html#電束の意味",
-    "title": "ガウスの法則とマクスウェル方程式",
-    "section": "2 電束の意味",
-    "text": "2 電束の意味\n面積ベクトル \\(d\\boldsymbol{S}\\) は、面に垂直で外向きの微小ベクトルです。\n\\[\n\\boldsymbol{E}\\cdot d\\boldsymbol{S}\n\\]\nは、電場のうち面を垂直に貫く成分を数えます。\n\n電場が外向きなら正\n電場が内向きなら負\n電場が面に平行なら0"
-  },
-  {
-    "objectID": "notes/electromagnetism/theory/maxwell-gauss-law.html#微分形",
-    "href": "notes/electromagnetism/theory/maxwell-gauss-law.html#微分形",
-    "title": "ガウスの法則とマクスウェル方程式",
-    "section": "3 微分形",
-    "text": "3 微分形\n電荷が連続的に分布しているとき、\n\\[\nQ_{\\mathrm{in}}\n=\n\\iiint_V\\rho\\,dV\n\\]\nです。\nまた、発散定理より、\n\\[\n\\iint_S\\boldsymbol{E}\\cdot d\\boldsymbol{S}\n=\n\\iiint_V\\nabla\\cdot\\boldsymbol{E}\\,dV\n\\]\nです。\nしたがって、\n\\[\n\\iiint_V\\nabla\\cdot\\boldsymbol{E}\\,dV\n=\n\\iiint_V\\frac{\\rho}{\\varepsilon_0}\\,dV\n\\]\nとなります。\n任意の領域 \\(V\\) で成立するため、被積分関数が等しく、\n\\[\n\\boxed{\n\\nabla\\cdot\\boldsymbol{E}\n=\n\\frac{\\rho}{\\varepsilon_0}\n}\n\\]\nを得ます。これがガウスの法則の微分形です。"
-  },
-  {
-    "objectID": "notes/electromagnetism/theory/maxwell-gauss-law.html#直感的な意味",
-    "href": "notes/electromagnetism/theory/maxwell-gauss-law.html#直感的な意味",
-    "title": "ガウスの法則とマクスウェル方程式",
-    "section": "4 直感的な意味",
-    "text": "4 直感的な意味\n発散\n\\[\n\\nabla\\cdot\\boldsymbol{E}\n\\]\nは、一点の近くから電場がどれだけ湧き出しているかを表します。\n\n正電荷の近く：電場が外向きに出るので正\n負電荷の近く：電場が内向きに入るので負\n電荷のない場所：正味の湧き出しがないので0"
-  },
-  {
-    "objectID": "notes/electromagnetism/theory/maxwell-gauss-law.html#マクスウェル方程式の中での位置",
-    "href": "notes/electromagnetism/theory/maxwell-gauss-law.html#マクスウェル方程式の中での位置",
-    "title": "ガウスの法則とマクスウェル方程式",
-    "section": "5 マクスウェル方程式の中での位置",
-    "text": "5 マクスウェル方程式の中での位置\n真空中のマクスウェル方程式は、\n\\[\n\\nabla\\cdot\\boldsymbol{E}\n=\n\\frac{\\rho}{\\varepsilon_0},\n\\]\n\\[\n\\nabla\\cdot\\boldsymbol{B}=0,\n\\]\n\\[\n\\nabla\\times\\boldsymbol{E}\n=\n-\\frac{\\partial\\boldsymbol{B}}{\\partial t},\n\\]\n\\[\n\\nabla\\times\\boldsymbol{B}\n=\n\\mu_0\\boldsymbol{J}\n+\n\\mu_0\\varepsilon_0\n\\frac{\\partial\\boldsymbol{E}}{\\partial t}\n\\]\nです。\n静電場では時間変化がないため、\n\\[\n\\frac{\\partial\\boldsymbol{B}}{\\partial t}=0\n\\]\nとなり、\n\\[\n\\nabla\\times\\boldsymbol{E}=0\n\\]\nです。この性質によって静電ポテンシャルを導入できます。\n静電ポテンシャルの解説へ"
-  },
-  {
-    "objectID": "notes/electromagnetism/theory/maxwell-gauss-law.html#元の問題との関係",
-    "href": "notes/electromagnetism/theory/maxwell-gauss-law.html#元の問題との関係",
-    "title": "ガウスの法則とマクスウェル方程式",
-    "section": "6 元の問題との関係",
-    "text": "6 元の問題との関係\nポアソン方程式の導出では、微分形\n\\[\n\\nabla\\cdot\\boldsymbol{E}\n=\n\\frac{\\rho}{\\varepsilon_0}\n\\]\nに\n\\[\n\\boldsymbol{E}=-\\nabla\\phi\n\\]\nを代入します。\n問題解説へ戻る"
-  },
-  {
-    "objectID": "notes/electromagnetism/theory/greens-first-identity.html",
-    "href": "notes/electromagnetism/theory/greens-first-identity.html",
-    "title": "グリーンの第一恒等式",
-    "section": "",
-    "text": "十分滑らかなスカラー関数 \\(u,v\\) に対し、グリーンの第一恒等式は\n\\[\n\\iiint_V\n\\left(\nu\\nabla^2v+\\nabla u\\cdot\\nabla v\n\\right)dV\n=\n\\iint_S\nu\\nabla v\\cdot d\\boldsymbol{S}\n\\]\nです。\n整理すると、\n\\[\n\\boxed{\n\\iiint_Vu\\nabla^2v\\,dV\n=\n\\iint_Su\\nabla v\\cdot d\\boldsymbol{S}\n-\n\\iiint_V\\nabla u\\cdot\\nabla v\\,dV\n}\n\\]\nとなります。\n\\(u=v=\\psi\\) とすれば、\n\\[\n\\iiint_V\\psi\\nabla^2\\psi\\,dV\n=\n\\iint_S(\\psi\\nabla\\psi)\\cdot d\\boldsymbol{S}\n-\n\\iiint_V|\\nabla\\psi|^2\\,dV\n\\]\nです。"
-  },
-  {
-    "objectID": "notes/electromagnetism/theory/greens-first-identity.html#恒等式",
-    "href": "notes/electromagnetism/theory/greens-first-identity.html#恒等式",
-    "title": "グリーンの第一恒等式",
-    "section": "",
-    "text": "十分滑らかなスカラー関数 \\(u,v\\) に対し、グリーンの第一恒等式は\n\\[\n\\iiint_V\n\\left(\nu\\nabla^2v+\\nabla u\\cdot\\nabla v\n\\right)dV\n=\n\\iint_S\nu\\nabla v\\cdot d\\boldsymbol{S}\n\\]\nです。\n整理すると、\n\\[\n\\boxed{\n\\iiint_Vu\\nabla^2v\\,dV\n=\n\\iint_Su\\nabla v\\cdot d\\boldsymbol{S}\n-\n\\iiint_V\\nabla u\\cdot\\nabla v\\,dV\n}\n\\]\nとなります。\n\\(u=v=\\psi\\) とすれば、\n\\[\n\\iiint_V\\psi\\nabla^2\\psi\\,dV\n=\n\\iint_S(\\psi\\nabla\\psi)\\cdot d\\boldsymbol{S}\n-\n\\iiint_V|\\nabla\\psi|^2\\,dV\n\\]\nです。"
-  },
-  {
-    "objectID": "notes/electromagnetism/theory/greens-first-identity.html#どこから出てくるか",
-    "href": "notes/electromagnetism/theory/greens-first-identity.html#どこから出てくるか",
-    "title": "グリーンの第一恒等式",
-    "section": "2 どこから出てくるか",
-    "text": "2 どこから出てくるか\n積の発散について、\n\\[\n\\nabla\\cdot(u\\nabla v)\n=\n\\nabla u\\cdot\\nabla v\n+\nu\\nabla^2v\n\\]\nが成立します。\nこれは一次元の積の微分\n\\[\n\\frac{d}{dx}\n\\left(\nu\\frac{dv}{dx}\n\\right)\n=\n\\frac{du}{dx}\\frac{dv}{dx}\n+\nu\\frac{d^2v}{dx^2}\n\\]\nの三次元版です。\n両辺を領域 \\(V\\) で積分すると、\n\\[\n\\iiint_V\\nabla\\cdot(u\\nabla v)\\,dV\n=\n\\iiint_V\n\\left(\n\\nabla u\\cdot\\nabla v\n+\nu\\nabla^2v\n\\right)dV\n\\]\nです。\n左辺へ発散定理を使えば、\n\\[\n\\iint_Su\\nabla v\\cdot d\\boldsymbol{S}\n=\n\\iiint_V\n\\left(\n\\nabla u\\cdot\\nabla v\n+\nu\\nabla^2v\n\\right)dV\n\\]\nとなり、グリーンの第一恒等式が得られます。"
-  },
-  {
-    "objectID": "notes/electromagnetism/theory/greens-first-identity.html#一次元の部分積分との対応",
-    "href": "notes/electromagnetism/theory/greens-first-identity.html#一次元の部分積分との対応",
-    "title": "グリーンの第一恒等式",
-    "section": "3 一次元の部分積分との対応",
-    "text": "3 一次元の部分積分との対応\n一次元の部分積分は、\n\\[\n\\int_a^bu\\,v''\\,dx\n=\n\\left[uv'\\right]_a^b\n-\n\\int_a^bu'v'\\,dx\n\\]\nです。\n対応は次のとおりです。\n\n\n\n一次元\n三次元\n\n\n\n\n区間 \\([a,b]\\)\n領域 \\(V\\)\n\n\n端点 \\(a,b\\)\n境界面 \\(S\\)\n\n\n\\(v'\\)\n\\(\\nabla v\\)\n\n\n\\(v''\\)\n\\(\\nabla^2v\\)\n\n\n端点項 \\([uv']_a^b\\)\n表面積分\n\n\n\nしたがって、グリーンの第一恒等式は「多次元の部分積分」と考えられます。"
-  },
-  {
-    "objectID": "notes/electromagnetism/theory/greens-first-identity.html#一意性証明で何をしているか",
-    "href": "notes/electromagnetism/theory/greens-first-identity.html#一意性証明で何をしているか",
-    "title": "グリーンの第一恒等式",
-    "section": "4 一意性証明で何をしているか",
-    "text": "4 一意性証明で何をしているか\n一意性証明では、\n\\[\n\\nabla^2\\psi=0\n\\]\nかつ\n\\[\n\\psi|_S=0\n\\]\nです。\nこのため、\n\n体積積分 \\(\\int\\psi\\nabla^2\\psi\\) は0\n境界積分 \\(\\int_S\\psi\\nabla\\psi\\cdot d\\boldsymbol{S}\\) も0\n\nとなり、残るのは\n\\[\n\\iiint_V|\\nabla\\psi|^2\\,dV=0\n\\]\nです。\nこれは「関数の変化の大きさ」が領域全体で0であることを表します。したがって、\\(\\psi\\) は変化せず、定数になります。"
-  },
-  {
-    "objectID": "notes/electromagnetism/theory/greens-first-identity.html#エネルギーとの関係",
-    "href": "notes/electromagnetism/theory/greens-first-identity.html#エネルギーとの関係",
-    "title": "グリーンの第一恒等式",
-    "section": "5 エネルギーとの関係",
-    "text": "5 エネルギーとの関係\n静電場では、\n\\[\n\\boldsymbol{E}=-\\nabla\\phi\n\\]\nなので、\n\\[\n|\\nabla\\phi|^2=|\\boldsymbol{E}|^2\n\\]\nです。\n電場のエネルギー密度は\n\\[\nu_E=\\frac{\\varepsilon_0}{2}|\\boldsymbol{E}|^2\n\\]\nです。\nしたがって、\n\\[\n\\iiint_V|\\nabla\\psi|^2\\,dV\n\\]\nは、差のポテンシャルが作る仮想的な電場のエネルギーに対応します。これが0なら、その電場は存在せず、二つの解は同じであると理解できます。\n問題解説へ戻る"
-  },
-  {
-    "objectID": "notes/electromagnetism/theory/electrostatic-potential.html",
-    "href": "notes/electromagnetism/theory/electrostatic-potential.html",
-    "title": "静電ポテンシャルと電場",
-    "section": "",
-    "text": "電場 \\(\\boldsymbol{E}\\) は向きと大きさを持つベクトルです。三次元では、各点で三つの成分を扱う必要があります。\n一方、静電ポテンシャル \\(\\phi\\) は各点に一つの数を割り当てるスカラーです。\n静電場では、ベクトル場 \\(\\boldsymbol{E}\\) を一つのスカラー関数 \\(\\phi\\) から復元できます。\n\\[\n\\boxed{\n\\boldsymbol{E}=-\\nabla\\phi\n}\n\\]"
-  },
-  {
-    "objectID": "notes/electromagnetism/theory/electrostatic-potential.html#ポテンシャルを導入する理由",
-    "href": "notes/electromagnetism/theory/electrostatic-potential.html#ポテンシャルを導入する理由",
-    "title": "静電ポテンシャルと電場",
-    "section": "",
-    "text": "電場 \\(\\boldsymbol{E}\\) は向きと大きさを持つベクトルです。三次元では、各点で三つの成分を扱う必要があります。\n一方、静電ポテンシャル \\(\\phi\\) は各点に一つの数を割り当てるスカラーです。\n静電場では、ベクトル場 \\(\\boldsymbol{E}\\) を一つのスカラー関数 \\(\\phi\\) から復元できます。\n\\[\n\\boxed{\n\\boldsymbol{E}=-\\nabla\\phi\n}\n\\]"
-  },
-  {
-    "objectID": "notes/electromagnetism/theory/electrostatic-potential.html#電位差と仕事",
-    "href": "notes/electromagnetism/theory/electrostatic-potential.html#電位差と仕事",
-    "title": "静電ポテンシャルと電場",
-    "section": "2 電位差と仕事",
-    "text": "2 電位差と仕事\n点 \\(A\\) から点 \\(B\\) まで単位正電荷をゆっくり運ぶとき、電位差は\n\\[\n\\phi(B)-\\phi(A)\n=\n-\\int_A^B\\boldsymbol{E}\\cdot d\\boldsymbol{\\ell}\n\\]\nで定義されます。\n静電場では\n\\[\n\\nabla\\times\\boldsymbol{E}=0\n\\]\nなので、この積分は経路に依存せず、始点と終点だけで決まります。"
-  },
-  {
-    "objectID": "notes/electromagnetism/theory/electrostatic-potential.html#勾配の意味",
-    "href": "notes/electromagnetism/theory/electrostatic-potential.html#勾配の意味",
-    "title": "静電ポテンシャルと電場",
-    "section": "3 勾配の意味",
-    "text": "3 勾配の意味\nスカラー関数 \\(\\phi(x,y,z)\\) の勾配は、\n\\[\n\\nabla\\phi\n=\n\\left(\n\\frac{\\partial\\phi}{\\partial x},\n\\frac{\\partial\\phi}{\\partial y},\n\\frac{\\partial\\phi}{\\partial z}\n\\right)\n\\]\nです。\nこれは、\\(\\phi\\) が最も急激に増える方向を向きます。\nしたがって、\n\\[\n\\boldsymbol{E}=-\\nabla\\phi\n\\]\nは、電場がポテンシャルの最も急激に減少する方向を向くことを意味します。"
-  },
-  {
-    "objectID": "notes/electromagnetism/theory/electrostatic-potential.html#一次元の例",
-    "href": "notes/electromagnetism/theory/electrostatic-potential.html#一次元の例",
-    "title": "静電ポテンシャルと電場",
-    "section": "4 一次元の例",
-    "text": "4 一次元の例\n\\(\\phi(x)=ax+b\\) とすると、\n\\[\nE_x\n=\n-\\frac{d\\phi}{dx}\n=-a\n\\]\nです。\nポテンシャルが右へ行くほど増えるなら \\(a&gt;0\\) なので、電場は左向きです。"
-  },
-  {
-    "objectID": "notes/electromagnetism/theory/electrostatic-potential.html#等電位面",
-    "href": "notes/electromagnetism/theory/electrostatic-potential.html#等電位面",
-    "title": "静電ポテンシャルと電場",
-    "section": "5 等電位面",
-    "text": "5 等電位面\n\\(\\phi\\) が一定である面を等電位面と呼びます。\n等電位面に沿って移動すると、\n\\[\nd\\phi=0\n\\]\nです。\n一方、\n\\[\nd\\phi\n=\n\\nabla\\phi\\cdot d\\boldsymbol{\\ell}\n\\]\nなので、等電位面に沿う変位は \\(\\nabla\\phi\\) と垂直です。よって電場も等電位面に垂直です。"
-  },
-  {
-    "objectID": "notes/electromagnetism/theory/electrostatic-potential.html#ポテンシャルには基準の自由がある",
-    "href": "notes/electromagnetism/theory/electrostatic-potential.html#ポテンシャルには基準の自由がある",
-    "title": "静電ポテンシャルと電場",
-    "section": "6 ポテンシャルには基準の自由がある",
-    "text": "6 ポテンシャルには基準の自由がある\n\\(\\phi\\) に定数 \\(C\\) を加えても、\n\\[\n\\nabla(\\phi+C)=\\nabla\\phi\n\\]\nなので、電場は変わりません。\nしたがって、物理的に重要なのは絶対的なポテンシャルそのものではなく、主に電位差です。\nただし、境界上のポテンシャルを具体的に指定するディリクレ境界条件では、その基準も固定されます。"
-  },
-  {
-    "objectID": "notes/electromagnetism/theory/electrostatic-potential.html#元の問題との関係",
-    "href": "notes/electromagnetism/theory/electrostatic-potential.html#元の問題との関係",
-    "title": "静電ポテンシャルと電場",
-    "section": "7 元の問題との関係",
-    "text": "7 元の問題との関係\nガウスの法則へ\n\\[\n\\boldsymbol{E}=-\\nabla\\phi\n\\]\nを代入すると、ポアソン方程式が得られます。\n問題解説へ戻る"
-  },
-  {
-    "objectID": "notes/ordinary-differential-equations/harmonic-oscillator.html",
-    "href": "notes/ordinary-differential-equations/harmonic-oscillator.html",
-    "title": "調和振動子の基本",
-    "section": "",
-    "text": "質量 \\(m\\) の物体がばね定数 \\(k\\) のばねにつながれているとき、変位 \\(x(t)\\) は次の運動方程式に従う。\n\\[\nm \\frac{d^2x}{dt^2} = -kx\n\\]\n両辺を \\(m\\) で割り、\\(\\omega^2 = k/m\\) と置くと、\n\\[\n\\frac{d^2x}{dt^2} + \\omega^2 x = 0\n\\]\nとなる。"
-  },
-  {
-    "objectID": "notes/ordinary-differential-equations/harmonic-oscillator.html#問題設定",
-    "href": "notes/ordinary-differential-equations/harmonic-oscillator.html#問題設定",
-    "title": "調和振動子の基本",
-    "section": "",
-    "text": "質量 \\(m\\) の物体がばね定数 \\(k\\) のばねにつながれているとき、変位 \\(x(t)\\) は次の運動方程式に従う。\n\\[\nm \\frac{d^2x}{dt^2} = -kx\n\\]\n両辺を \\(m\\) で割り、\\(\\omega^2 = k/m\\) と置くと、\n\\[\n\\frac{d^2x}{dt^2} + \\omega^2 x = 0\n\\]\nとなる。"
-  },
-  {
-    "objectID": "notes/ordinary-differential-equations/harmonic-oscillator.html#解",
-    "href": "notes/ordinary-differential-equations/harmonic-oscillator.html#解",
-    "title": "調和振動子の基本",
-    "section": "2 解",
-    "text": "2 解\n一般解は次の形で書ける。\n\\[\nx(t) = A \\cos(\\omega t) + B \\sin(\\omega t)\n\\]\nここで \\(A\\) と \\(B\\) は初期条件で決まる定数である。\n\n\n\n\n\n\nNote直感\n\n\n\n加速度が常に変位と反対向きなので、物体はつり合いの位置へ戻される。戻りすぎると今度は逆向きに引き戻され、周期運動になる。"
-  },
-  {
-    "objectID": "notes/ordinary-differential-equations/harmonic-oscillator.html#次に調べること",
-    "href": "notes/ordinary-differential-equations/harmonic-oscillator.html#次に調べること",
-    "title": "調和振動子の基本",
-    "section": "3 次に調べること",
-    "text": "3 次に調べること\n\n初期条件 \\(x(0)\\) と \\(v(0)\\) から \\(A, B\\) を決める\nエネルギー保存\n減衰振動\n強制振動と共振"
-  },
-  {
-    "objectID": "subjects.html",
-    "href": "subjects.html",
-    "title": "Subjects",
-    "section": "",
-    "text": "線型代数\n    ベクトル空間、行列、線型写像、固有値。\n  \n  \n    \n    微分積分学\n    極限、微分、積分、多変数関数。\n  \n  \n    \n    熱力学\n    熱、仕事、エントロピー、自由エネルギー。\n  \n  \n    \n    電磁気学\n    電場、磁場、Maxwell 方程式。\n  \n  \n    \n    常微分方程式\n    1階方程式、線型方程式、振動。\n  \n  \n    \n    量子力学\n    波動関数、演算子、固有状態、測定。\n  \n  \n    \n    ドイツ語\n    文法、語彙、発音、読解、作文。\n  \n  \n    \n    韓国語\n    ハングル、発音、文法、語彙、会話。"
-  },
-  {
-    "objectID": "subjects.html#科目一覧",
-    "href": "subjects.html#科目一覧",
-    "title": "Subjects",
-    "section": "",
-    "text": "線型代数\n    ベクトル空間、行列、線型写像、固有値。\n  \n  \n    \n    微分積分学\n    極限、微分、積分、多変数関数。\n  \n  \n    \n    熱力学\n    熱、仕事、エントロピー、自由エネルギー。\n  \n  \n    \n    電磁気学\n    電場、磁場、Maxwell 方程式。\n  \n  \n    \n    常微分方程式\n    1階方程式、線型方程式、振動。\n  \n  \n    \n    量子力学\n    波動関数、演算子、固有状態、測定。\n  \n  \n    \n    ドイツ語\n    文法、語彙、発音、読解、作文。\n  \n  \n    \n    韓国語\n    ハングル、発音、文法、語彙、会話。"
   },
   {
     "objectID": "notes/electromagnetism/poisson-equation-uniqueness.html",
@@ -581,116 +525,88 @@
     "text": "8 関連ページ\n\nガウスの法則\n静電ポテンシャル\nナブラ・発散・ラプラシアン\nグリーンの第一恒等式\n境界値問題と一意性定理"
   },
   {
-    "objectID": "notes/electromagnetism/theory/boundary-value-problems.html",
-    "href": "notes/electromagnetism/theory/boundary-value-problems.html",
-    "title": "境界値問題と一意性定理",
+    "objectID": "notes/thermodynamics/index.html",
+    "href": "notes/thermodynamics/index.html",
+    "title": "熱力学ノート",
     "section": "",
-    "text": "簡単な例として、\n\\[\n\\frac{d^2y}{dx^2}=0\n\\]\nを考えます。\n積分すると、\n\\[\ny=ax+b\n\\]\nです。\\(a,b\\) は自由なので、微分方程式だけでは解は一つに決まりません。\nそこで、端点での値などの追加条件が必要です。偏微分方程式では、この追加条件を境界条件と呼びます。"
+    "text": "状態量、熱力学第一法則、エントロピー、自由エネルギーのノートをここに増やしていきます。"
   },
   {
-    "objectID": "notes/electromagnetism/theory/boundary-value-problems.html#微分方程式だけでは解は決まらない",
-    "href": "notes/electromagnetism/theory/boundary-value-problems.html#微分方程式だけでは解は決まらない",
-    "title": "境界値問題と一意性定理",
+    "objectID": "notes/thermodynamics/index.html#置き場",
+    "href": "notes/thermodynamics/index.html#置き場",
+    "title": "熱力学ノート",
     "section": "",
-    "text": "簡単な例として、\n\\[\n\\frac{d^2y}{dx^2}=0\n\\]\nを考えます。\n積分すると、\n\\[\ny=ax+b\n\\]\nです。\\(a,b\\) は自由なので、微分方程式だけでは解は一つに決まりません。\nそこで、端点での値などの追加条件が必要です。偏微分方程式では、この追加条件を境界条件と呼びます。"
+    "text": "状態量、熱力学第一法則、エントロピー、自由エネルギーのノートをここに増やしていきます。"
   },
   {
-    "objectID": "notes/electromagnetism/theory/boundary-value-problems.html#dirichlet-neumann",
-    "href": "notes/electromagnetism/theory/boundary-value-problems.html#dirichlet-neumann",
-    "title": "境界値問題と一意性定理",
-    "section": "2 ディリクレ境界条件",
-    "text": "2 ディリクレ境界条件\n境界上で関数そのものを指定する条件です。\n\\[\n\\left.\\phi\\right|_S=g\n\\]\nポアソン方程式\n\\[\n\\nabla^2\\phi\n=\n-\\frac{\\rho}{\\varepsilon_0}\n\\]\nとディリクレ境界条件を組み合わせた問題を、ディリクレ境界値問題と呼びます。\n今回の問題はこの型です。\n\n2.1 一意性\n同じ \\(\\rho\\) と同じ境界値 \\(g\\) を満たす二つの解の差 \\(\\psi\\) は、\n\\[\n\\nabla^2\\psi=0,\n\\qquad\n\\psi|_S=0\n\\]\nを満たします。\nグリーンの第一恒等式から \\(\\nabla\\psi=0\\) となり、境界値より \\(\\psi=0\\) です。したがって解は一意です。"
-  },
-  {
-    "objectID": "notes/electromagnetism/theory/boundary-value-problems.html#ノイマン境界条件",
-    "href": "notes/electromagnetism/theory/boundary-value-problems.html#ノイマン境界条件",
-    "title": "境界値問題と一意性定理",
-    "section": "3 ノイマン境界条件",
-    "text": "3 ノイマン境界条件\n境界の法線方向微分を指定する条件です。\n\\[\n\\left.\n\\frac{\\partial\\phi}{\\partial n}\n\\right|_S\n=h\n\\]\nここで、\n\\[\n\\frac{\\partial\\phi}{\\partial n}\n=\n\\nabla\\phi\\cdot\\boldsymbol{n}\n\\]\nです。\n静電場では、\n\\[\n\\boldsymbol{E}=-\\nabla\\phi\n\\]\nなので、法線方向の電場成分を指定する条件に対応します。\n\n3.1 なぜ定数の自由が残るか\n\\(\\phi\\) が解なら、\n\\[\n\\phi+C\n\\]\nも同じ法線微分を持ちます。\n\\[\n\\frac{\\partial}{\\partial n}(\\phi+C)\n=\n\\frac{\\partial\\phi}{\\partial n}\n\\]\nしたがって、ノイマン問題では一般に、解は加法定数を除いて一意です。"
-  },
-  {
-    "objectID": "notes/electromagnetism/theory/boundary-value-problems.html#ノイマン問題の整合条件",
-    "href": "notes/electromagnetism/theory/boundary-value-problems.html#ノイマン問題の整合条件",
-    "title": "境界値問題と一意性定理",
-    "section": "4 ノイマン問題の整合条件",
-    "text": "4 ノイマン問題の整合条件\nポアソン方程式を領域で積分すると、\n\\[\n\\iiint_V\\nabla^2\\phi\\,dV\n=\n-\\frac{1}{\\varepsilon_0}\n\\iiint_V\\rho\\,dV\n\\]\nです。\n発散定理より、\n\\[\n\\iint_S\\nabla\\phi\\cdot d\\boldsymbol{S}\n=\n-\\frac{Q_{\\mathrm{in}}}{\\varepsilon_0}\n\\]\nです。\nしたがって、境界上で指定する法線微分は、領域内の総電荷と矛盾しない必要があります。"
-  },
-  {
-    "objectID": "notes/electromagnetism/theory/boundary-value-problems.html#存在と一意性の違い",
-    "href": "notes/electromagnetism/theory/boundary-value-problems.html#存在と一意性の違い",
-    "title": "境界値問題と一意性定理",
-    "section": "5 存在と一意性の違い",
-    "text": "5 存在と一意性の違い\n\n5.1 存在\n条件を満たす解が少なくとも一つあることです。\n\n\n5.2 一意性\n条件を満たす解が二つ以上ないことです。\n一意性を証明しても、解の存在までは自動的には保証されません。\nたとえば「条件を満たすものは高々一つ」と分かっても、「実際に一つある」とは限らないからです。"
-  },
-  {
-    "objectID": "notes/electromagnetism/theory/boundary-value-problems.html#線形方程式で差を考える一般原理",
-    "href": "notes/electromagnetism/theory/boundary-value-problems.html#線形方程式で差を考える一般原理",
-    "title": "境界値問題と一意性定理",
-    "section": "6 線形方程式で差を考える一般原理",
-    "text": "6 線形方程式で差を考える一般原理\n線形作用素 \\(L\\) に対し、\n\\[\nL\\phi=s\n\\]\nを考えます。\n二つの解 \\(\\phi_1,\\phi_2\\) が同じ右辺 \\(s\\) を満たすなら、\n\\[\nL(\\phi_2-\\phi_1)\n=\nL\\phi_2-L\\phi_1\n=s-s=0\n\\]\nです。\nしたがって、一意性問題は斉次方程式\n\\[\nL\\psi=0\n\\]\nの解が境界条件のもとで \\(\\psi=0\\) だけか、という問題に帰着します。\nこの考え方は、\n\nポアソン方程式\n熱方程式\n波動方程式\nシュレーディンガー方程式\n\nなど、多くの線形偏微分方程式で使われます。"
-  },
-  {
-    "objectID": "notes/electromagnetism/theory/boundary-value-problems.html#最大値原理による別証明",
-    "href": "notes/electromagnetism/theory/boundary-value-problems.html#最大値原理による別証明",
-    "title": "境界値問題と一意性定理",
-    "section": "7 最大値原理による別証明",
-    "text": "7 最大値原理による別証明\nラプラス方程式を満たす調和関数は、領域内部で境界値を超える最大値や最小値を取れない、という最大値原理があります。\n\\(\\psi\\) が\n\\[\n\\nabla^2\\psi=0\n\\]\nを満たし、境界上で\n\\[\n\\psi=0\n\\]\nなら、最大値も最小値も0です。したがって、\n\\[\n\\psi=0\n\\]\nとなります。\nこれはグリーンの恒等式とは別の一意性証明です。\n\n\n\n\n\n\nNote今回の答案では\n\n\n\n問題文でグリーンの恒等式が与えられているため、試験答案ではエネルギー積分を用いる証明を書くのが自然です。\n\n\n問題解説へ戻る"
-  },
-  {
-    "objectID": "notes/electromagnetism/theory/nabla-laplacian.html",
-    "href": "notes/electromagnetism/theory/nabla-laplacian.html",
-    "title": "ナブラ・発散・ラプラシアン",
+    "objectID": "notes/calculus/index.html",
+    "href": "notes/calculus/index.html",
+    "title": "微分積分学ノート",
     "section": "",
-    "text": "直交座標では、ナブラを形式的に\n\\[\n\\nabla\n=\n\\left(\n\\frac{\\partial}{\\partial x},\n\\frac{\\partial}{\\partial y},\n\\frac{\\partial}{\\partial z}\n\\right)\n\\]\nと書きます。\nナブラは単独で一つの物理量を表すというより、後ろに置く関数やベクトル場によって役割が変わる微分演算子です。"
+    "text": "極限、微分、積分、多変数解析のノートをここに増やしていきます。"
   },
   {
-    "objectID": "notes/electromagnetism/theory/nabla-laplacian.html#ナブラとは",
-    "href": "notes/electromagnetism/theory/nabla-laplacian.html#ナブラとは",
-    "title": "ナブラ・発散・ラプラシアン",
+    "objectID": "notes/calculus/index.html#置き場",
+    "href": "notes/calculus/index.html#置き場",
+    "title": "微分積分学ノート",
     "section": "",
-    "text": "直交座標では、ナブラを形式的に\n\\[\n\\nabla\n=\n\\left(\n\\frac{\\partial}{\\partial x},\n\\frac{\\partial}{\\partial y},\n\\frac{\\partial}{\\partial z}\n\\right)\n\\]\nと書きます。\nナブラは単独で一つの物理量を表すというより、後ろに置く関数やベクトル場によって役割が変わる微分演算子です。"
+    "text": "極限、微分、積分、多変数解析のノートをここに増やしていきます。"
   },
   {
-    "objectID": "notes/electromagnetism/theory/nabla-laplacian.html#勾配nablaphi",
-    "href": "notes/electromagnetism/theory/nabla-laplacian.html#勾配nablaphi",
-    "title": "ナブラ・発散・ラプラシアン",
-    "section": "2 勾配：\\(\\nabla\\phi\\)",
-    "text": "2 勾配：\\(\\nabla\\phi\\)\nスカラー関数 \\(\\phi\\) にナブラを作用させると、\n\\[\n\\nabla\\phi\n=\n\\left(\n\\frac{\\partial\\phi}{\\partial x},\n\\frac{\\partial\\phi}{\\partial y},\n\\frac{\\partial\\phi}{\\partial z}\n\\right)\n\\]\nとなります。\n結果はベクトルです。これは \\(\\phi\\) が最も急に増える方向と、その増加率を表します。\n\n\n\n\n\nflowchart LR\n  A[スカラー φ] --&gt;|勾配 grad| B[ベクトル ∇φ]"
+    "objectID": "subjects.html",
+    "href": "subjects.html",
+    "title": "Subjects",
+    "section": "",
+    "text": "線型代数\n    ベクトル空間、行列、線型写像、固有値。\n  \n  \n    \n    微分積分学\n    極限、微分、積分、多変数関数。\n  \n  \n    \n    熱力学\n    熱、仕事、エントロピー、自由エネルギー。\n  \n  \n    \n    電磁気学\n    電場、磁場、Maxwell 方程式。\n  \n  \n    \n    常微分方程式\n    1階方程式、線型方程式、振動。\n  \n  \n    \n    量子力学\n    波動関数、演算子、固有状態、測定。\n  \n  \n    \n    ドイツ語\n    文法、語彙、発音、読解、作文。\n  \n  \n    \n    韓国語\n    ハングル、発音、文法、語彙、会話。"
   },
   {
-    "objectID": "notes/electromagnetism/theory/nabla-laplacian.html#発散nablacdotboldsymbola",
-    "href": "notes/electromagnetism/theory/nabla-laplacian.html#発散nablacdotboldsymbola",
-    "title": "ナブラ・発散・ラプラシアン",
-    "section": "3 発散：\\(\\nabla\\cdot\\boldsymbol{A}\\)",
-    "text": "3 発散：\\(\\nabla\\cdot\\boldsymbol{A}\\)\nベクトル場\n\\[\n\\boldsymbol{A}=(A_x,A_y,A_z)\n\\]\nに対し、\n\\[\n\\nabla\\cdot\\boldsymbol{A}\n=\n\\frac{\\partial A_x}{\\partial x}\n+\n\\frac{\\partial A_y}{\\partial y}\n+\n\\frac{\\partial A_z}{\\partial z}\n\\]\nです。\n結果はスカラーです。発散は、その点からベクトル場がどれだけ湧き出しているかを表します。\n\n\n\n\n\nflowchart LR\n  A[ベクトル A] --&gt;|発散 div| B[スカラー ∇·A]"
+    "objectID": "subjects.html#科目一覧",
+    "href": "subjects.html#科目一覧",
+    "title": "Subjects",
+    "section": "",
+    "text": "線型代数\n    ベクトル空間、行列、線型写像、固有値。\n  \n  \n    \n    微分積分学\n    極限、微分、積分、多変数関数。\n  \n  \n    \n    熱力学\n    熱、仕事、エントロピー、自由エネルギー。\n  \n  \n    \n    電磁気学\n    電場、磁場、Maxwell 方程式。\n  \n  \n    \n    常微分方程式\n    1階方程式、線型方程式、振動。\n  \n  \n    \n    量子力学\n    波動関数、演算子、固有状態、測定。\n  \n  \n    \n    ドイツ語\n    文法、語彙、発音、読解、作文。\n  \n  \n    \n    韓国語\n    ハングル、発音、文法、語彙、会話。"
   },
   {
-    "objectID": "notes/electromagnetism/theory/nabla-laplacian.html#ラプラシアンnabla2phi",
-    "href": "notes/electromagnetism/theory/nabla-laplacian.html#ラプラシアンnabla2phi",
-    "title": "ナブラ・発散・ラプラシアン",
-    "section": "4 ラプラシアン：\\(\\nabla^2\\phi\\)",
-    "text": "4 ラプラシアン：\\(\\nabla^2\\phi\\)\nスカラー関数に勾配を作用させるとベクトル \\(\\nabla\\phi\\) が得られます。そのベクトルの発散を取ると、\n\\[\n\\nabla\\cdot(\\nabla\\phi)\n\\]\nとなります。\nこれを\n\\[\n\\nabla^2\\phi\n\\]\nと書き、ラプラシアンと呼びます。\n直交座標では、\n\\[\n\\boxed{\n\\nabla^2\\phi\n=\n\\frac{\\partial^2\\phi}{\\partial x^2}\n+\n\\frac{\\partial^2\\phi}{\\partial y^2}\n+\n\\frac{\\partial^2\\phi}{\\partial z^2}\n}\n\\]\nです。\n\n\n\n\n\nflowchart LR\n  A[スカラー φ] --&gt;|勾配| B[ベクトル ∇φ]\n  B --&gt;|発散| C[スカラー ∇²φ]"
+    "objectID": "notes/korean/index.html",
+    "href": "notes/korean/index.html",
+    "title": "韓国語ノート",
+    "section": "",
+    "text": "ハングル、発音変化、助詞、用言の活用、会話練習のノートをここに増やしていきます。"
   },
   {
-    "objectID": "notes/electromagnetism/theory/nabla-laplacian.html#一次元での意味",
-    "href": "notes/electromagnetism/theory/nabla-laplacian.html#一次元での意味",
-    "title": "ナブラ・発散・ラプラシアン",
-    "section": "5 一次元での意味",
-    "text": "5 一次元での意味\n一次元では、\n\\[\n\\nabla^2\\phi\n\\longrightarrow\n\\frac{d^2\\phi}{dx^2}\n\\]\nです。\n二階微分はグラフの曲がり方を表します。\n\n\\(\\phi''&gt;0\\)：下に凸\n\\(\\phi''&lt;0\\)：上に凸\n\\(\\phi''=0\\)：直線\n\nポアソン方程式\n\\[\n\\phi''(x)\n=\n-\\frac{\\rho(x)}{\\varepsilon_0}\n\\]\nは、電荷密度がポテンシャルの曲がり方を決めることを表します。"
+    "objectID": "notes/korean/index.html#置き場",
+    "href": "notes/korean/index.html#置き場",
+    "title": "韓国語ノート",
+    "section": "",
+    "text": "ハングル、発音変化、助詞、用言の活用、会話練習のノートをここに増やしていきます。"
   },
   {
-    "objectID": "notes/electromagnetism/theory/nabla-laplacian.html#例",
-    "href": "notes/electromagnetism/theory/nabla-laplacian.html#例",
-    "title": "ナブラ・発散・ラプラシアン",
-    "section": "6 例",
-    "text": "6 例\n\\[\n\\phi=x^2+y^2+z^2\n\\]\nなら、\n\\[\n\\frac{\\partial^2\\phi}{\\partial x^2}=2,\n\\qquad\n\\frac{\\partial^2\\phi}{\\partial y^2}=2,\n\\qquad\n\\frac{\\partial^2\\phi}{\\partial z^2}=2\n\\]\nなので、\n\\[\n\\nabla^2\\phi=6\n\\]\nです。\n一方、\n\\[\n\\phi=x^2-y^2\n\\]\nなら、\n\\[\n\\nabla^2\\phi=2-2=0\n\\]\nです。この関数はラプラス方程式を満たします。"
+    "objectID": "notes/ordinary-differential-equations/harmonic-oscillator.html",
+    "href": "notes/ordinary-differential-equations/harmonic-oscillator.html",
+    "title": "調和振動子の基本",
+    "section": "",
+    "text": "質量 \\(m\\) の物体がばね定数 \\(k\\) のばねにつながれているとき、変位 \\(x(t)\\) は次の運動方程式に従う。\n\\[\nm \\frac{d^2x}{dt^2} = -kx\n\\]\n両辺を \\(m\\) で割り、\\(\\omega^2 = k/m\\) と置くと、\n\\[\n\\frac{d^2x}{dt^2} + \\omega^2 x = 0\n\\]\nとなる。"
   },
   {
-    "objectID": "notes/electromagnetism/theory/nabla-laplacian.html#線形性",
-    "href": "notes/electromagnetism/theory/nabla-laplacian.html#線形性",
-    "title": "ナブラ・発散・ラプラシアン",
-    "section": "7 線形性",
-    "text": "7 線形性\nラプラシアンには、\n\\[\n\\nabla^2(a\\phi+b\\chi)\n=\na\\nabla^2\\phi+b\\nabla^2\\chi\n\\]\nという線形性があります。\n特に、\n\\[\n\\nabla^2(\\phi_2-\\phi_1)\n=\n\\nabla^2\\phi_2-\\nabla^2\\phi_1\n\\]\nです。\nこの性質が、一意性の証明で二つの解の差を考える根拠です。\n問題解説へ戻る"
+    "objectID": "notes/ordinary-differential-equations/harmonic-oscillator.html#問題設定",
+    "href": "notes/ordinary-differential-equations/harmonic-oscillator.html#問題設定",
+    "title": "調和振動子の基本",
+    "section": "",
+    "text": "質量 \\(m\\) の物体がばね定数 \\(k\\) のばねにつながれているとき、変位 \\(x(t)\\) は次の運動方程式に従う。\n\\[\nm \\frac{d^2x}{dt^2} = -kx\n\\]\n両辺を \\(m\\) で割り、\\(\\omega^2 = k/m\\) と置くと、\n\\[\n\\frac{d^2x}{dt^2} + \\omega^2 x = 0\n\\]\nとなる。"
+  },
+  {
+    "objectID": "notes/ordinary-differential-equations/harmonic-oscillator.html#解",
+    "href": "notes/ordinary-differential-equations/harmonic-oscillator.html#解",
+    "title": "調和振動子の基本",
+    "section": "2 解",
+    "text": "2 解\n一般解は次の形で書ける。\n\\[\nx(t) = A \\cos(\\omega t) + B \\sin(\\omega t)\n\\]\nここで \\(A\\) と \\(B\\) は初期条件で決まる定数である。\n\n\n\n\n\n\nNote直感\n\n\n\n加速度が常に変位と反対向きなので、物体はつり合いの位置へ戻される。戻りすぎると今度は逆向きに引き戻され、周期運動になる。"
+  },
+  {
+    "objectID": "notes/ordinary-differential-equations/harmonic-oscillator.html#次に調べること",
+    "href": "notes/ordinary-differential-equations/harmonic-oscillator.html#次に調べること",
+    "title": "調和振動子の基本",
+    "section": "3 次に調べること",
+    "text": "3 次に調べること\n\n初期条件 \\(x(0)\\) と \\(v(0)\\) から \\(A, B\\) を決める\nエネルギー保存\n減衰振動\n強制振動と共振"
   },
   {
     "objectID": "notes/electromagnetism/index.html",
@@ -728,213 +644,374 @@
     "text": "中心となる問題\n\n\n\n\n\n\nImportant演習問題\n\n\n\n領域 \\(V\\) 内の電荷密度 \\(\\rho\\) と、境界面 \\(S\\) 上の静電ポテンシャル \\(\\phi|_S\\) が与えられているとする。\n\nマクスウェル方程式と静電ポテンシャルの定義から、ポアソン方程式を導け。\n領域内の静電ポテンシャルが一意に決定されることを、グリーンの恒等式を用いて示せ。\n\n\n\n詳しい解答と解説へ進む"
   },
   {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/polynomial-spaces.html",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/polynomial-spaces.html",
-    "title": "多項式空間",
-    "section": "",
-    "text": "\\(\\mathbb{R}[x]_n\\) は、次数が \\(n\\) 以下の実係数多項式全体です。\n例えば、\n\\[\n\\mathbb{R}[x]_3\n=\n\\{a+bx+cx^2+dx^3\\mid a,b,c,d\\in\\mathbb{R}\\}\n\\]\nです。\n標準基底は\n\\[\n\\{1,x,x^2,x^3\\}\n\\]\nなので、\n\\[\n\\dim\\mathbb{R}[x]_3=4\n\\]\nです。"
-  },
-  {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/polynomial-spaces.html#mathbbrx_nとは",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/polynomial-spaces.html#mathbbrx_nとは",
-    "title": "多項式空間",
-    "section": "",
-    "text": "\\(\\mathbb{R}[x]_n\\) は、次数が \\(n\\) 以下の実係数多項式全体です。\n例えば、\n\\[\n\\mathbb{R}[x]_3\n=\n\\{a+bx+cx^2+dx^3\\mid a,b,c,d\\in\\mathbb{R}\\}\n\\]\nです。\n標準基底は\n\\[\n\\{1,x,x^2,x^3\\}\n\\]\nなので、\n\\[\n\\dim\\mathbb{R}[x]_3=4\n\\]\nです。"
-  },
-  {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/polynomial-spaces.html#条件-f10",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/polynomial-spaces.html#条件-f10",
-    "title": "多項式空間",
-    "section": "2 条件 \\(f(1)=0\\)",
-    "text": "2 条件 \\(f(1)=0\\)\n因数定理より、\n\\[\nf(1)=0\n\\]\nであることと、\\(f(x)\\) が \\(x-1\\) で割り切れることは同値です。\n\\(f\\in\\mathbb{R}[x]_3\\) なら、\n\\[\nf(x)=(x-1)(a+bx+cx^2)\n\\]\nと書けます。\nしたがって、\n\\[\nW\n=\n\\operatorname{span}\n\\{x-1,\\ x(x-1),\\ x^2(x-1)\\}\n\\]\nです。\n展開すると、\n\\[\nW\n=\n\\operatorname{span}\n\\{x-1,\\ x^2-x,\\ x^3-x^2\\}\n\\]\nです。"
-  },
-  {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/polynomial-spaces.html#条件fx-f0がx2で割り切れる",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/polynomial-spaces.html#条件fx-f0がx2で割り切れる",
-    "title": "多項式空間",
-    "section": "3 条件「\\(f(x)-f(0)\\)が\\(x^2\\)で割り切れる」",
-    "text": "3 条件「\\(f(x)-f(0)\\)が\\(x^2\\)で割り切れる」\n一般に、\n\\[\nf(x)\n=\na_0+a_1x+a_2x^2+a_3x^3+a_4x^4\n\\]\nと書けます。\nこのとき、\n\\[\nf(0)=a_0\n\\]\nなので、\n\\[\nf(x)-f(0)\n=\na_1x+a_2x^2+a_3x^3+a_4x^4\n\\]\nです。\nこれが \\(x^2\\) で割り切れるためには、一次の項が消えればよいので、\n\\[\na_1=0\n\\]\nです。\nしたがって、\n\\[\nf(x)\n=\na_0+a_2x^2+a_3x^3+a_4x^4\n\\]\nであり、\n\\[\nW\n=\n\\operatorname{span}\n\\{1,x^2,x^3,x^4\\}\n\\]\nです。"
-  },
-  {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/polynomial-spaces.html#線形写像の核として見る",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/polynomial-spaces.html#線形写像の核として見る",
-    "title": "多項式空間",
-    "section": "4 線形写像の核として見る",
-    "text": "4 線形写像の核として見る\n写像\n\\[\nT:\\mathbb{R}[x]_3\\to\\mathbb{R},\n\\qquad\nT(f)=f(1)\n\\]\nは線形写像です。\n条件 \\(f(1)=0\\) を満たす多項式全体は、\n\\[\n\\ker T\n\\]\nです。\n線形写像の核は必ず部分空間なので、この見方でも部分空間であることが分かります。\n演習ページへ戻る"
-  },
-  {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/vector-spaces.html",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/vector-spaces.html",
-    "title": "ベクトル空間の定義と判定",
-    "section": "",
-    "text": "集合 \\(V\\) に、ベクトルの加法とスカラー倍が定義されているとします。\n\\(V\\) が体 \\(K\\) 上のベクトル空間であるとは、加法とスカラー倍が、交換法則・結合法則・分配法則などの公理を満たすことです。\nただし、実際の演習では、公理を毎回一つずつ確認するよりも、既知のベクトル空間の部分集合として扱い、部分空間の判定法を使うことが多いです。"
-  },
-  {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/vector-spaces.html#ベクトル空間とは",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/vector-spaces.html#ベクトル空間とは",
-    "title": "ベクトル空間の定義と判定",
-    "section": "",
-    "text": "集合 \\(V\\) に、ベクトルの加法とスカラー倍が定義されているとします。\n\\(V\\) が体 \\(K\\) 上のベクトル空間であるとは、加法とスカラー倍が、交換法則・結合法則・分配法則などの公理を満たすことです。\nただし、実際の演習では、公理を毎回一つずつ確認するよりも、既知のベクトル空間の部分集合として扱い、部分空間の判定法を使うことが多いです。"
-  },
-  {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/vector-spaces.html#零ベクトルが必要な理由",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/vector-spaces.html#零ベクトルが必要な理由",
-    "title": "ベクトル空間の定義と判定",
-    "section": "2 零ベクトルが必要な理由",
-    "text": "2 零ベクトルが必要な理由\nベクトル空間には必ず零ベクトル \\(\\boldsymbol{0}\\) が含まれます。\nなぜなら、任意のベクトル \\(\\boldsymbol{v}\\) に対して\n\\[\n0\\boldsymbol{v}=\\boldsymbol{0}\n\\]\nであり、スカラー倍について閉じているなら、零ベクトルも集合に入る必要があるからです。"
-  },
-  {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/vector-spaces.html#閉じているとは",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/vector-spaces.html#閉じているとは",
-    "title": "ベクトル空間の定義と判定",
-    "section": "3 閉じているとは",
-    "text": "3 閉じているとは\n\n3.1 加法について閉じている\n\\[\n\\boldsymbol{u},\\boldsymbol{v}\\in V\n\\Longrightarrow\n\\boldsymbol{u}+\\boldsymbol{v}\\in V\n\\]\nが成立することです。\n\n\n3.2 スカラー倍について閉じている\n\\[\n\\boldsymbol{u}\\in V,\\ c\\in K\n\\Longrightarrow\nc\\boldsymbol{u}\\in V\n\\]\nが成立することです。"
-  },
-  {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/vector-spaces.html#mathbbr-上の-mathbbc",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/vector-spaces.html#mathbbr-上の-mathbbc",
-    "title": "ベクトル空間の定義と判定",
-    "section": "4 \\(\\mathbb{R}\\) 上の \\(\\mathbb{C}\\)",
-    "text": "4 \\(\\mathbb{R}\\) 上の \\(\\mathbb{C}\\)\n「\\(\\mathbb{R}\\) 上の \\(\\mathbb{C}\\)」とは、\n\nベクトル：複素数\nスカラー：実数\n\nとして考えるという意味です。\n任意の複素数は\n\\[\nz=a+bi\n\\]\nと書けます。ここで \\(a,b\\in\\mathbb{R}\\) です。\nさらに、\n\\[\nz=a\\cdot1+b\\cdot i\n\\]\nなので、\n\\[\n\\mathbb{C}\n=\n\\operatorname{span}_{\\mathbb{R}}\\{1,i\\}\n\\]\nです。\nしたがって、\\(\\mathbb{C}\\) は \\(\\mathbb{R}\\) 上の二次元ベクトル空間です。\n\n\n\n\n\n\nNoteスカラー体によって次元が変わる\n\n\n\n\\(\\mathbb{C}\\) を \\(\\mathbb{C}\\) 上のベクトル空間として見ると基底は \\(\\{1\\}\\) で一次元ですが、\\(\\mathbb{R}\\) 上では基底は \\(\\{1,i\\}\\) で二次元です。"
-  },
-  {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/vector-spaces.html#ベクトル空間でないことを示す方法",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/vector-spaces.html#ベクトル空間でないことを示す方法",
-    "title": "ベクトル空間の定義と判定",
-    "section": "5 ベクトル空間でないことを示す方法",
-    "text": "5 ベクトル空間でないことを示す方法\n一つでも条件が破れれば、ベクトル空間ではありません。\nよく使うのは次の三つです。\n\n零ベクトルが入らない\n加法について閉じていない\nスカラー倍について閉じていない"
-  },
-  {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/vector-spaces.html#方程式で定義された集合の見方",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/theory/vector-spaces.html#方程式で定義された集合の見方",
-    "title": "ベクトル空間の定義と判定",
-    "section": "6 方程式で定義された集合の見方",
-    "text": "6 方程式で定義された集合の見方\n\n6.1 同次線形方程式\n\\[\nA\\boldsymbol{x}=\\boldsymbol{0}\n\\]\nの解集合は部分空間です。\n\n\n6.2 非同次線形方程式\n\\[\nA\\boldsymbol{x}=\\boldsymbol{b},\n\\qquad\n\\boldsymbol{b}\\neq\\boldsymbol{0}\n\\]\nの解集合は、普通は部分空間ではありません。\n\n\n6.3 非線形条件\n積、二乗、不等号などが現れる条件は、一般には部分空間ではありません。ただし、必ず具体的に閉性を確認します。\n演習ページへ戻る"
-  },
-  {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/index.html",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/index.html",
+    "objectID": "notes/linear-algebra/index.html",
+    "href": "notes/linear-algebra/index.html",
     "title": "線形代数",
     "section": "",
     "text": "線形代数では、数の組だけでなく、複素数・多項式・行列・関数なども、共通の規則のもとで「ベクトル」として扱います。\nこの単元では、特に次を扱います。\n\nベクトル空間の判定\n部分空間の三条件\n一次結合と生成系\n多項式空間\n部分空間の和と直和\n反例を用いた命題の否定"
   },
   {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/index.html#この単元で学ぶこと",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/index.html#この単元で学ぶこと",
+    "objectID": "notes/linear-algebra/index.html#この単元で学ぶこと",
+    "href": "notes/linear-algebra/index.html#この単元で学ぶこと",
     "title": "線形代数",
     "section": "",
     "text": "線形代数では、数の組だけでなく、複素数・多項式・行列・関数なども、共通の規則のもとで「ベクトル」として扱います。\nこの単元では、特に次を扱います。\n\nベクトル空間の判定\n部分空間の三条件\n一次結合と生成系\n多項式空間\n部分空間の和と直和\n反例を用いた命題の否定"
   },
   {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/index.html#学習順序",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/index.html#学習順序",
+    "objectID": "notes/linear-algebra/index.html#学習順序",
+    "href": "notes/linear-algebra/index.html#学習順序",
     "title": "線形代数",
     "section": "学習順序",
     "text": "学習順序\n\n\n\n\n\nflowchart TD\n  A[ベクトル空間の定義] --&gt; B[部分空間の判定]\n  B --&gt; C[一次結合と生成系]\n  C --&gt; D[多項式空間]\n  B --&gt; E[部分空間の和]\n  E --&gt; F[直和]\n  A --&gt; G[数学基礎理論演習1]\n  B --&gt; G\n  C --&gt; G\n  D --&gt; G\n  F --&gt; G"
   },
   {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/index.html#ページ一覧",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/index.html#ページ一覧",
+    "objectID": "notes/linear-algebra/index.html#ページ一覧",
+    "href": "notes/linear-algebra/index.html#ページ一覧",
     "title": "線形代数",
     "section": "ページ一覧",
     "text": "ページ一覧\n\n数学基礎理論演習１\nベクトル空間の定義と判定\n部分空間と生成系\n多項式空間\n部分空間の和と直和"
   },
   {
-    "objectID": "notes/linear-algebra/quarto_linear_algebra_exercise1/index.html#到達目標",
-    "href": "notes/linear-algebra/quarto_linear_algebra_exercise1/index.html#到達目標",
+    "objectID": "notes/linear-algebra/index.html#到達目標",
+    "href": "notes/linear-algebra/index.html#到達目標",
     "title": "線形代数",
     "section": "到達目標",
     "text": "到達目標\n\n集合がベクトル空間か判定できる\n部分空間の三条件を使える\n反例を挙げて部分空間でないことを示せる\nパラメータ表示から生成系を求められる\n多項式の条件を係数条件に直せる\n三つ以上の部分空間の直和条件を説明できる"
   },
   {
-    "objectID": "notes.html",
-    "href": "notes.html",
-    "title": "Notes",
+    "objectID": "notes/quantum-mechanics/index.html",
+    "href": "notes/quantum-mechanics/index.html",
+    "title": "量子力学ノート",
     "section": "",
-    "text": "数学・物理のノート一覧です。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n電磁気学\n\n\n静電場・ポテンシャル・ポアソン方程式\n\n\n電磁気学のうち、静電場の基礎からポアソン方程式と一意性定理までを学ぶ科目ページです。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nポアソン方程式の導出と一意性定理\n\n\n二つの解の差を考える\n\n\nガウスの法則からポアソン方程式を導き、グリーンの第一恒等式を使ってディリクレ境界値問題の解の一意性を示します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n境界値問題と一意性定理\n\n\n\n\n\nポアソン方程式のディリクレ境界条件・ノイマン境界条件・一意性定理を整理します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n静電ポテンシャルと電場\n\n\n\n\n\n電場と静電ポテンシャルの関係 E=-grad φを、仕事・勾配・等電位面から解説します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nグリーンの第一恒等式\n\n\n\n\n\n発散定理からグリーンの第一恒等式を導き、一意性証明での使い方を説明します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nガウスの法則とマクスウェル方程式\n\n\n\n\n\n電荷密度と電場の発散を結ぶガウスの法則を、積分形と微分形の両方から解説します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nナブラ・発散・ラプラシアン\n\n\n\n\n\nポアソン方程式に現れる grad、div、Laplacian を初学者向けに整理します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n線形代数\n\n\nベクトル空間・部分空間・直和\n\n\nベクトル空間、部分空間、生成系、多項式空間、直和を演習を通して学ぶページです。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n数学基礎理論演習１\n\n\nベクトル空間・部分空間・直和\n\n\nベクトル空間、部分空間、生成系、直和に関する演習を初学者向けに詳しく解説します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n多項式空間\n\n\n\n\n\n多項式をベクトルとして扱う方法と、条件付き部分空間の生成系を説明します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n部分空間と生成系\n\n\n\n\n\n部分空間の三条件、一次結合、生成系の求め方を説明します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n部分空間の和と直和\n\n\n\n\n\n部分空間の和、和集合との違い、直和の判定条件を説明します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nベクトル空間の定義と判定\n\n\n\n\n\nベクトル空間の意味と、演習でよく用いる判定方法を説明します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n調和振動子の基本\n\n\n\n\n\n\nphysics\n\nordinary-differential-equations\n\n\n\n\n\n\n\n\n\nJul 24, 2026\n\n\n\n\n\nNo matching items"
+    "text": "波動関数、演算子、固有値問題、シュレディンガー方程式のノートをここに増やしていきます。"
   },
   {
-    "objectID": "subjects/electromagnetism.html",
-    "href": "subjects/electromagnetism.html",
-    "title": "電磁気学",
+    "objectID": "notes/quantum-mechanics/index.html#置き場",
+    "href": "notes/quantum-mechanics/index.html#置き場",
+    "title": "量子力学ノート",
     "section": "",
-    "text": "電磁気学の .qmd は notes/electromagnetism/ に入れます。"
+    "text": "波動関数、演算子、固有値問題、シュレディンガー方程式のノートをここに増やしていきます。"
   },
   {
-    "objectID": "subjects/electromagnetism.html#ノートの置き場所",
-    "href": "subjects/electromagnetism.html#ノートの置き場所",
-    "title": "電磁気学",
+    "objectID": "theory/electromagnetism/electrostatic-potential.html",
+    "href": "theory/electromagnetism/electrostatic-potential.html",
+    "title": "静電ポテンシャルと電場",
     "section": "",
-    "text": "電磁気学の .qmd は notes/electromagnetism/ に入れます。"
+    "text": "電場 \\(\\boldsymbol{E}\\) は向きと大きさを持つベクトルです。三次元では、各点で三つの成分を扱う必要があります。\n一方、静電ポテンシャル \\(\\phi\\) は各点に一つの数を割り当てるスカラーです。\n静電場では、ベクトル場 \\(\\boldsymbol{E}\\) を一つのスカラー関数 \\(\\phi\\) から復元できます。\n\\[\n\\boxed{\n\\boldsymbol{E}=-\\nabla\\phi\n}\n\\]"
   },
   {
-    "objectID": "subjects/electromagnetism.html#よく使う見出し",
-    "href": "subjects/electromagnetism.html#よく使う見出し",
-    "title": "電磁気学",
+    "objectID": "theory/electromagnetism/electrostatic-potential.html#ポテンシャルを導入する理由",
+    "href": "theory/electromagnetism/electrostatic-potential.html#ポテンシャルを導入する理由",
+    "title": "静電ポテンシャルと電場",
+    "section": "",
+    "text": "電場 \\(\\boldsymbol{E}\\) は向きと大きさを持つベクトルです。三次元では、各点で三つの成分を扱う必要があります。\n一方、静電ポテンシャル \\(\\phi\\) は各点に一つの数を割り当てるスカラーです。\n静電場では、ベクトル場 \\(\\boldsymbol{E}\\) を一つのスカラー関数 \\(\\phi\\) から復元できます。\n\\[\n\\boxed{\n\\boldsymbol{E}=-\\nabla\\phi\n}\n\\]"
+  },
+  {
+    "objectID": "theory/electromagnetism/electrostatic-potential.html#電位差と仕事",
+    "href": "theory/electromagnetism/electrostatic-potential.html#電位差と仕事",
+    "title": "静電ポテンシャルと電場",
+    "section": "2 電位差と仕事",
+    "text": "2 電位差と仕事\n点 \\(A\\) から点 \\(B\\) まで単位正電荷をゆっくり運ぶとき、電位差は\n\\[\n\\phi(B)-\\phi(A)\n=\n-\\int_A^B\\boldsymbol{E}\\cdot d\\boldsymbol{\\ell}\n\\]\nで定義されます。\n静電場では\n\\[\n\\nabla\\times\\boldsymbol{E}=0\n\\]\nなので、この積分は経路に依存せず、始点と終点だけで決まります。"
+  },
+  {
+    "objectID": "theory/electromagnetism/electrostatic-potential.html#勾配の意味",
+    "href": "theory/electromagnetism/electrostatic-potential.html#勾配の意味",
+    "title": "静電ポテンシャルと電場",
+    "section": "3 勾配の意味",
+    "text": "3 勾配の意味\nスカラー関数 \\(\\phi(x,y,z)\\) の勾配は、\n\\[\n\\nabla\\phi\n=\n\\left(\n\\frac{\\partial\\phi}{\\partial x},\n\\frac{\\partial\\phi}{\\partial y},\n\\frac{\\partial\\phi}{\\partial z}\n\\right)\n\\]\nです。\nこれは、\\(\\phi\\) が最も急激に増える方向を向きます。\nしたがって、\n\\[\n\\boldsymbol{E}=-\\nabla\\phi\n\\]\nは、電場がポテンシャルの最も急激に減少する方向を向くことを意味します。"
+  },
+  {
+    "objectID": "theory/electromagnetism/electrostatic-potential.html#一次元の例",
+    "href": "theory/electromagnetism/electrostatic-potential.html#一次元の例",
+    "title": "静電ポテンシャルと電場",
+    "section": "4 一次元の例",
+    "text": "4 一次元の例\n\\(\\phi(x)=ax+b\\) とすると、\n\\[\nE_x\n=\n-\\frac{d\\phi}{dx}\n=-a\n\\]\nです。\nポテンシャルが右へ行くほど増えるなら \\(a&gt;0\\) なので、電場は左向きです。"
+  },
+  {
+    "objectID": "theory/electromagnetism/electrostatic-potential.html#等電位面",
+    "href": "theory/electromagnetism/electrostatic-potential.html#等電位面",
+    "title": "静電ポテンシャルと電場",
+    "section": "5 等電位面",
+    "text": "5 等電位面\n\\(\\phi\\) が一定である面を等電位面と呼びます。\n等電位面に沿って移動すると、\n\\[\nd\\phi=0\n\\]\nです。\n一方、\n\\[\nd\\phi\n=\n\\nabla\\phi\\cdot d\\boldsymbol{\\ell}\n\\]\nなので、等電位面に沿う変位は \\(\\nabla\\phi\\) と垂直です。よって電場も等電位面に垂直です。"
+  },
+  {
+    "objectID": "theory/electromagnetism/electrostatic-potential.html#ポテンシャルには基準の自由がある",
+    "href": "theory/electromagnetism/electrostatic-potential.html#ポテンシャルには基準の自由がある",
+    "title": "静電ポテンシャルと電場",
+    "section": "6 ポテンシャルには基準の自由がある",
+    "text": "6 ポテンシャルには基準の自由がある\n\\(\\phi\\) に定数 \\(C\\) を加えても、\n\\[\n\\nabla(\\phi+C)=\\nabla\\phi\n\\]\nなので、電場は変わりません。\nしたがって、物理的に重要なのは絶対的なポテンシャルそのものではなく、主に電位差です。\nただし、境界上のポテンシャルを具体的に指定するディリクレ境界条件では、その基準も固定されます。"
+  },
+  {
+    "objectID": "theory/electromagnetism/electrostatic-potential.html#元の問題との関係",
+    "href": "theory/electromagnetism/electrostatic-potential.html#元の問題との関係",
+    "title": "静電ポテンシャルと電場",
+    "section": "7 元の問題との関係",
+    "text": "7 元の問題との関係\nガウスの法則へ\n\\[\n\\boldsymbol{E}=-\\nabla\\phi\n\\]\nを代入すると、ポアソン方程式が得られます。\n問題解説へ戻る"
+  },
+  {
+    "objectID": "theory/electromagnetism/greens-first-identity.html",
+    "href": "theory/electromagnetism/greens-first-identity.html",
+    "title": "グリーンの第一恒等式",
+    "section": "",
+    "text": "十分滑らかなスカラー関数 \\(u,v\\) に対し、グリーンの第一恒等式は\n\\[\n\\iiint_V\n\\left(\nu\\nabla^2v+\\nabla u\\cdot\\nabla v\n\\right)dV\n=\n\\iint_S\nu\\nabla v\\cdot d\\boldsymbol{S}\n\\]\nです。\n整理すると、\n\\[\n\\boxed{\n\\iiint_Vu\\nabla^2v\\,dV\n=\n\\iint_Su\\nabla v\\cdot d\\boldsymbol{S}\n-\n\\iiint_V\\nabla u\\cdot\\nabla v\\,dV\n}\n\\]\nとなります。\n\\(u=v=\\psi\\) とすれば、\n\\[\n\\iiint_V\\psi\\nabla^2\\psi\\,dV\n=\n\\iint_S(\\psi\\nabla\\psi)\\cdot d\\boldsymbol{S}\n-\n\\iiint_V|\\nabla\\psi|^2\\,dV\n\\]\nです。"
+  },
+  {
+    "objectID": "theory/electromagnetism/greens-first-identity.html#恒等式",
+    "href": "theory/electromagnetism/greens-first-identity.html#恒等式",
+    "title": "グリーンの第一恒等式",
+    "section": "",
+    "text": "十分滑らかなスカラー関数 \\(u,v\\) に対し、グリーンの第一恒等式は\n\\[\n\\iiint_V\n\\left(\nu\\nabla^2v+\\nabla u\\cdot\\nabla v\n\\right)dV\n=\n\\iint_S\nu\\nabla v\\cdot d\\boldsymbol{S}\n\\]\nです。\n整理すると、\n\\[\n\\boxed{\n\\iiint_Vu\\nabla^2v\\,dV\n=\n\\iint_Su\\nabla v\\cdot d\\boldsymbol{S}\n-\n\\iiint_V\\nabla u\\cdot\\nabla v\\,dV\n}\n\\]\nとなります。\n\\(u=v=\\psi\\) とすれば、\n\\[\n\\iiint_V\\psi\\nabla^2\\psi\\,dV\n=\n\\iint_S(\\psi\\nabla\\psi)\\cdot d\\boldsymbol{S}\n-\n\\iiint_V|\\nabla\\psi|^2\\,dV\n\\]\nです。"
+  },
+  {
+    "objectID": "theory/electromagnetism/greens-first-identity.html#どこから出てくるか",
+    "href": "theory/electromagnetism/greens-first-identity.html#どこから出てくるか",
+    "title": "グリーンの第一恒等式",
+    "section": "2 どこから出てくるか",
+    "text": "2 どこから出てくるか\n積の発散について、\n\\[\n\\nabla\\cdot(u\\nabla v)\n=\n\\nabla u\\cdot\\nabla v\n+\nu\\nabla^2v\n\\]\nが成立します。\nこれは一次元の積の微分\n\\[\n\\frac{d}{dx}\n\\left(\nu\\frac{dv}{dx}\n\\right)\n=\n\\frac{du}{dx}\\frac{dv}{dx}\n+\nu\\frac{d^2v}{dx^2}\n\\]\nの三次元版です。\n両辺を領域 \\(V\\) で積分すると、\n\\[\n\\iiint_V\\nabla\\cdot(u\\nabla v)\\,dV\n=\n\\iiint_V\n\\left(\n\\nabla u\\cdot\\nabla v\n+\nu\\nabla^2v\n\\right)dV\n\\]\nです。\n左辺へ発散定理を使えば、\n\\[\n\\iint_Su\\nabla v\\cdot d\\boldsymbol{S}\n=\n\\iiint_V\n\\left(\n\\nabla u\\cdot\\nabla v\n+\nu\\nabla^2v\n\\right)dV\n\\]\nとなり、グリーンの第一恒等式が得られます。"
+  },
+  {
+    "objectID": "theory/electromagnetism/greens-first-identity.html#一次元の部分積分との対応",
+    "href": "theory/electromagnetism/greens-first-identity.html#一次元の部分積分との対応",
+    "title": "グリーンの第一恒等式",
+    "section": "3 一次元の部分積分との対応",
+    "text": "3 一次元の部分積分との対応\n一次元の部分積分は、\n\\[\n\\int_a^bu\\,v''\\,dx\n=\n\\left[uv'\\right]_a^b\n-\n\\int_a^bu'v'\\,dx\n\\]\nです。\n対応は次のとおりです。\n\n\n\n一次元\n三次元\n\n\n\n\n区間 \\([a,b]\\)\n領域 \\(V\\)\n\n\n端点 \\(a,b\\)\n境界面 \\(S\\)\n\n\n\\(v'\\)\n\\(\\nabla v\\)\n\n\n\\(v''\\)\n\\(\\nabla^2v\\)\n\n\n端点項 \\([uv']_a^b\\)\n表面積分\n\n\n\nしたがって、グリーンの第一恒等式は「多次元の部分積分」と考えられます。"
+  },
+  {
+    "objectID": "theory/electromagnetism/greens-first-identity.html#一意性証明で何をしているか",
+    "href": "theory/electromagnetism/greens-first-identity.html#一意性証明で何をしているか",
+    "title": "グリーンの第一恒等式",
+    "section": "4 一意性証明で何をしているか",
+    "text": "4 一意性証明で何をしているか\n一意性証明では、\n\\[\n\\nabla^2\\psi=0\n\\]\nかつ\n\\[\n\\psi|_S=0\n\\]\nです。\nこのため、\n\n体積積分 \\(\\int\\psi\\nabla^2\\psi\\) は0\n境界積分 \\(\\int_S\\psi\\nabla\\psi\\cdot d\\boldsymbol{S}\\) も0\n\nとなり、残るのは\n\\[\n\\iiint_V|\\nabla\\psi|^2\\,dV=0\n\\]\nです。\nこれは「関数の変化の大きさ」が領域全体で0であることを表します。したがって、\\(\\psi\\) は変化せず、定数になります。"
+  },
+  {
+    "objectID": "theory/electromagnetism/greens-first-identity.html#エネルギーとの関係",
+    "href": "theory/electromagnetism/greens-first-identity.html#エネルギーとの関係",
+    "title": "グリーンの第一恒等式",
+    "section": "5 エネルギーとの関係",
+    "text": "5 エネルギーとの関係\n静電場では、\n\\[\n\\boldsymbol{E}=-\\nabla\\phi\n\\]\nなので、\n\\[\n|\\nabla\\phi|^2=|\\boldsymbol{E}|^2\n\\]\nです。\n電場のエネルギー密度は\n\\[\nu_E=\\frac{\\varepsilon_0}{2}|\\boldsymbol{E}|^2\n\\]\nです。\nしたがって、\n\\[\n\\iiint_V|\\nabla\\psi|^2\\,dV\n\\]\nは、差のポテンシャルが作る仮想的な電場のエネルギーに対応します。これが0なら、その電場は存在せず、二つの解は同じであると理解できます。\n問題解説へ戻る"
+  },
+  {
+    "objectID": "theory/electromagnetism/maxwell-gauss-law.html",
+    "href": "theory/electromagnetism/maxwell-gauss-law.html",
+    "title": "ガウスの法則とマクスウェル方程式",
+    "section": "",
+    "text": "ガウスの法則は、電荷が電場の源であることを表す法則です。\n積分形では、\n\\[\n\\iint_S\\boldsymbol{E}\\cdot d\\boldsymbol{S}\n=\n\\frac{Q_{\\mathrm{in}}}{\\varepsilon_0}\n\\]\nと書きます。\n左辺は閉曲面 \\(S\\) を外向きに通り抜ける電場の総量、右辺はその曲面の内部にある全電荷です。"
+  },
+  {
+    "objectID": "theory/electromagnetism/maxwell-gauss-law.html#ガウスの法則とは",
+    "href": "theory/electromagnetism/maxwell-gauss-law.html#ガウスの法則とは",
+    "title": "ガウスの法則とマクスウェル方程式",
+    "section": "",
+    "text": "ガウスの法則は、電荷が電場の源であることを表す法則です。\n積分形では、\n\\[\n\\iint_S\\boldsymbol{E}\\cdot d\\boldsymbol{S}\n=\n\\frac{Q_{\\mathrm{in}}}{\\varepsilon_0}\n\\]\nと書きます。\n左辺は閉曲面 \\(S\\) を外向きに通り抜ける電場の総量、右辺はその曲面の内部にある全電荷です。"
+  },
+  {
+    "objectID": "theory/electromagnetism/maxwell-gauss-law.html#電束の意味",
+    "href": "theory/electromagnetism/maxwell-gauss-law.html#電束の意味",
+    "title": "ガウスの法則とマクスウェル方程式",
+    "section": "2 電束の意味",
+    "text": "2 電束の意味\n面積ベクトル \\(d\\boldsymbol{S}\\) は、面に垂直で外向きの微小ベクトルです。\n\\[\n\\boldsymbol{E}\\cdot d\\boldsymbol{S}\n\\]\nは、電場のうち面を垂直に貫く成分を数えます。\n\n電場が外向きなら正\n電場が内向きなら負\n電場が面に平行なら0"
+  },
+  {
+    "objectID": "theory/electromagnetism/maxwell-gauss-law.html#微分形",
+    "href": "theory/electromagnetism/maxwell-gauss-law.html#微分形",
+    "title": "ガウスの法則とマクスウェル方程式",
+    "section": "3 微分形",
+    "text": "3 微分形\n電荷が連続的に分布しているとき、\n\\[\nQ_{\\mathrm{in}}\n=\n\\iiint_V\\rho\\,dV\n\\]\nです。\nまた、発散定理より、\n\\[\n\\iint_S\\boldsymbol{E}\\cdot d\\boldsymbol{S}\n=\n\\iiint_V\\nabla\\cdot\\boldsymbol{E}\\,dV\n\\]\nです。\nしたがって、\n\\[\n\\iiint_V\\nabla\\cdot\\boldsymbol{E}\\,dV\n=\n\\iiint_V\\frac{\\rho}{\\varepsilon_0}\\,dV\n\\]\nとなります。\n任意の領域 \\(V\\) で成立するため、被積分関数が等しく、\n\\[\n\\boxed{\n\\nabla\\cdot\\boldsymbol{E}\n=\n\\frac{\\rho}{\\varepsilon_0}\n}\n\\]\nを得ます。これがガウスの法則の微分形です。"
+  },
+  {
+    "objectID": "theory/electromagnetism/maxwell-gauss-law.html#直感的な意味",
+    "href": "theory/electromagnetism/maxwell-gauss-law.html#直感的な意味",
+    "title": "ガウスの法則とマクスウェル方程式",
+    "section": "4 直感的な意味",
+    "text": "4 直感的な意味\n発散\n\\[\n\\nabla\\cdot\\boldsymbol{E}\n\\]\nは、一点の近くから電場がどれだけ湧き出しているかを表します。\n\n正電荷の近く：電場が外向きに出るので正\n負電荷の近く：電場が内向きに入るので負\n電荷のない場所：正味の湧き出しがないので0"
+  },
+  {
+    "objectID": "theory/electromagnetism/maxwell-gauss-law.html#マクスウェル方程式の中での位置",
+    "href": "theory/electromagnetism/maxwell-gauss-law.html#マクスウェル方程式の中での位置",
+    "title": "ガウスの法則とマクスウェル方程式",
+    "section": "5 マクスウェル方程式の中での位置",
+    "text": "5 マクスウェル方程式の中での位置\n真空中のマクスウェル方程式は、\n\\[\n\\nabla\\cdot\\boldsymbol{E}\n=\n\\frac{\\rho}{\\varepsilon_0},\n\\]\n\\[\n\\nabla\\cdot\\boldsymbol{B}=0,\n\\]\n\\[\n\\nabla\\times\\boldsymbol{E}\n=\n-\\frac{\\partial\\boldsymbol{B}}{\\partial t},\n\\]\n\\[\n\\nabla\\times\\boldsymbol{B}\n=\n\\mu_0\\boldsymbol{J}\n+\n\\mu_0\\varepsilon_0\n\\frac{\\partial\\boldsymbol{E}}{\\partial t}\n\\]\nです。\n静電場では時間変化がないため、\n\\[\n\\frac{\\partial\\boldsymbol{B}}{\\partial t}=0\n\\]\nとなり、\n\\[\n\\nabla\\times\\boldsymbol{E}=0\n\\]\nです。この性質によって静電ポテンシャルを導入できます。\n静電ポテンシャルの解説へ"
+  },
+  {
+    "objectID": "theory/electromagnetism/maxwell-gauss-law.html#元の問題との関係",
+    "href": "theory/electromagnetism/maxwell-gauss-law.html#元の問題との関係",
+    "title": "ガウスの法則とマクスウェル方程式",
+    "section": "6 元の問題との関係",
+    "text": "6 元の問題との関係\nポアソン方程式の導出では、微分形\n\\[\n\\nabla\\cdot\\boldsymbol{E}\n=\n\\frac{\\rho}{\\varepsilon_0}\n\\]\nに\n\\[\n\\boldsymbol{E}=-\\nabla\\phi\n\\]\nを代入します。\n問題解説へ戻る"
+  },
+  {
+    "objectID": "theory/linear-algebra/polynomial-spaces.html",
+    "href": "theory/linear-algebra/polynomial-spaces.html",
+    "title": "多項式空間",
+    "section": "",
+    "text": "\\(\\mathbb{R}[x]_n\\) は、次数が \\(n\\) 以下の実係数多項式全体です。\n例えば、\n\\[\n\\mathbb{R}[x]_3\n=\n\\{a+bx+cx^2+dx^3\\mid a,b,c,d\\in\\mathbb{R}\\}\n\\]\nです。\n標準基底は\n\\[\n\\{1,x,x^2,x^3\\}\n\\]\nなので、\n\\[\n\\dim\\mathbb{R}[x]_3=4\n\\]\nです。"
+  },
+  {
+    "objectID": "theory/linear-algebra/polynomial-spaces.html#mathbbrx_nとは",
+    "href": "theory/linear-algebra/polynomial-spaces.html#mathbbrx_nとは",
+    "title": "多項式空間",
+    "section": "",
+    "text": "\\(\\mathbb{R}[x]_n\\) は、次数が \\(n\\) 以下の実係数多項式全体です。\n例えば、\n\\[\n\\mathbb{R}[x]_3\n=\n\\{a+bx+cx^2+dx^3\\mid a,b,c,d\\in\\mathbb{R}\\}\n\\]\nです。\n標準基底は\n\\[\n\\{1,x,x^2,x^3\\}\n\\]\nなので、\n\\[\n\\dim\\mathbb{R}[x]_3=4\n\\]\nです。"
+  },
+  {
+    "objectID": "theory/linear-algebra/polynomial-spaces.html#条件-f10",
+    "href": "theory/linear-algebra/polynomial-spaces.html#条件-f10",
+    "title": "多項式空間",
+    "section": "2 条件 \\(f(1)=0\\)",
+    "text": "2 条件 \\(f(1)=0\\)\n因数定理より、\n\\[\nf(1)=0\n\\]\nであることと、\\(f(x)\\) が \\(x-1\\) で割り切れることは同値です。\n\\(f\\in\\mathbb{R}[x]_3\\) なら、\n\\[\nf(x)=(x-1)(a+bx+cx^2)\n\\]\nと書けます。\nしたがって、\n\\[\nW\n=\n\\operatorname{span}\n\\{x-1,\\ x(x-1),\\ x^2(x-1)\\}\n\\]\nです。\n展開すると、\n\\[\nW\n=\n\\operatorname{span}\n\\{x-1,\\ x^2-x,\\ x^3-x^2\\}\n\\]\nです。"
+  },
+  {
+    "objectID": "theory/linear-algebra/polynomial-spaces.html#条件fx-f0がx2で割り切れる",
+    "href": "theory/linear-algebra/polynomial-spaces.html#条件fx-f0がx2で割り切れる",
+    "title": "多項式空間",
+    "section": "3 条件「\\(f(x)-f(0)\\)が\\(x^2\\)で割り切れる」",
+    "text": "3 条件「\\(f(x)-f(0)\\)が\\(x^2\\)で割り切れる」\n一般に、\n\\[\nf(x)\n=\na_0+a_1x+a_2x^2+a_3x^3+a_4x^4\n\\]\nと書けます。\nこのとき、\n\\[\nf(0)=a_0\n\\]\nなので、\n\\[\nf(x)-f(0)\n=\na_1x+a_2x^2+a_3x^3+a_4x^4\n\\]\nです。\nこれが \\(x^2\\) で割り切れるためには、一次の項が消えればよいので、\n\\[\na_1=0\n\\]\nです。\nしたがって、\n\\[\nf(x)\n=\na_0+a_2x^2+a_3x^3+a_4x^4\n\\]\nであり、\n\\[\nW\n=\n\\operatorname{span}\n\\{1,x^2,x^3,x^4\\}\n\\]\nです。"
+  },
+  {
+    "objectID": "theory/linear-algebra/polynomial-spaces.html#線形写像の核として見る",
+    "href": "theory/linear-algebra/polynomial-spaces.html#線形写像の核として見る",
+    "title": "多項式空間",
+    "section": "4 線形写像の核として見る",
+    "text": "4 線形写像の核として見る\n写像\n\\[\nT:\\mathbb{R}[x]_3\\to\\mathbb{R},\n\\qquad\nT(f)=f(1)\n\\]\nは線形写像です。\n条件 \\(f(1)=0\\) を満たす多項式全体は、\n\\[\n\\ker T\n\\]\nです。\n線形写像の核は必ず部分空間なので、この見方でも部分空間であることが分かります。\n演習ページへ戻る"
+  },
+  {
+    "objectID": "theory/linear-algebra/vector-spaces.html",
+    "href": "theory/linear-algebra/vector-spaces.html",
+    "title": "ベクトル空間の定義と判定",
+    "section": "",
+    "text": "集合 \\(V\\) に、ベクトルの加法とスカラー倍が定義されているとします。\n\\(V\\) が体 \\(K\\) 上のベクトル空間であるとは、加法とスカラー倍が、交換法則・結合法則・分配法則などの公理を満たすことです。\nただし、実際の演習では、公理を毎回一つずつ確認するよりも、既知のベクトル空間の部分集合として扱い、部分空間の判定法を使うことが多いです。"
+  },
+  {
+    "objectID": "theory/linear-algebra/vector-spaces.html#ベクトル空間とは",
+    "href": "theory/linear-algebra/vector-spaces.html#ベクトル空間とは",
+    "title": "ベクトル空間の定義と判定",
+    "section": "",
+    "text": "集合 \\(V\\) に、ベクトルの加法とスカラー倍が定義されているとします。\n\\(V\\) が体 \\(K\\) 上のベクトル空間であるとは、加法とスカラー倍が、交換法則・結合法則・分配法則などの公理を満たすことです。\nただし、実際の演習では、公理を毎回一つずつ確認するよりも、既知のベクトル空間の部分集合として扱い、部分空間の判定法を使うことが多いです。"
+  },
+  {
+    "objectID": "theory/linear-algebra/vector-spaces.html#零ベクトルが必要な理由",
+    "href": "theory/linear-algebra/vector-spaces.html#零ベクトルが必要な理由",
+    "title": "ベクトル空間の定義と判定",
+    "section": "2 零ベクトルが必要な理由",
+    "text": "2 零ベクトルが必要な理由\nベクトル空間には必ず零ベクトル \\(\\boldsymbol{0}\\) が含まれます。\nなぜなら、任意のベクトル \\(\\boldsymbol{v}\\) に対して\n\\[\n0\\boldsymbol{v}=\\boldsymbol{0}\n\\]\nであり、スカラー倍について閉じているなら、零ベクトルも集合に入る必要があるからです。"
+  },
+  {
+    "objectID": "theory/linear-algebra/vector-spaces.html#閉じているとは",
+    "href": "theory/linear-algebra/vector-spaces.html#閉じているとは",
+    "title": "ベクトル空間の定義と判定",
+    "section": "3 閉じているとは",
+    "text": "3 閉じているとは\n\n3.1 加法について閉じている\n\\[\n\\boldsymbol{u},\\boldsymbol{v}\\in V\n\\Longrightarrow\n\\boldsymbol{u}+\\boldsymbol{v}\\in V\n\\]\nが成立することです。\n\n\n3.2 スカラー倍について閉じている\n\\[\n\\boldsymbol{u}\\in V,\\ c\\in K\n\\Longrightarrow\nc\\boldsymbol{u}\\in V\n\\]\nが成立することです。"
+  },
+  {
+    "objectID": "theory/linear-algebra/vector-spaces.html#mathbbr-上の-mathbbc",
+    "href": "theory/linear-algebra/vector-spaces.html#mathbbr-上の-mathbbc",
+    "title": "ベクトル空間の定義と判定",
+    "section": "4 \\(\\mathbb{R}\\) 上の \\(\\mathbb{C}\\)",
+    "text": "4 \\(\\mathbb{R}\\) 上の \\(\\mathbb{C}\\)\n「\\(\\mathbb{R}\\) 上の \\(\\mathbb{C}\\)」とは、\n\nベクトル：複素数\nスカラー：実数\n\nとして考えるという意味です。\n任意の複素数は\n\\[\nz=a+bi\n\\]\nと書けます。ここで \\(a,b\\in\\mathbb{R}\\) です。\nさらに、\n\\[\nz=a\\cdot1+b\\cdot i\n\\]\nなので、\n\\[\n\\mathbb{C}\n=\n\\operatorname{span}_{\\mathbb{R}}\\{1,i\\}\n\\]\nです。\nしたがって、\\(\\mathbb{C}\\) は \\(\\mathbb{R}\\) 上の二次元ベクトル空間です。\n\n\n\n\n\n\nNoteスカラー体によって次元が変わる\n\n\n\n\\(\\mathbb{C}\\) を \\(\\mathbb{C}\\) 上のベクトル空間として見ると基底は \\(\\{1\\}\\) で一次元ですが、\\(\\mathbb{R}\\) 上では基底は \\(\\{1,i\\}\\) で二次元です。"
+  },
+  {
+    "objectID": "theory/linear-algebra/vector-spaces.html#ベクトル空間でないことを示す方法",
+    "href": "theory/linear-algebra/vector-spaces.html#ベクトル空間でないことを示す方法",
+    "title": "ベクトル空間の定義と判定",
+    "section": "5 ベクトル空間でないことを示す方法",
+    "text": "5 ベクトル空間でないことを示す方法\n一つでも条件が破れれば、ベクトル空間ではありません。\nよく使うのは次の三つです。\n\n零ベクトルが入らない\n加法について閉じていない\nスカラー倍について閉じていない"
+  },
+  {
+    "objectID": "theory/linear-algebra/vector-spaces.html#方程式で定義された集合の見方",
+    "href": "theory/linear-algebra/vector-spaces.html#方程式で定義された集合の見方",
+    "title": "ベクトル空間の定義と判定",
+    "section": "6 方程式で定義された集合の見方",
+    "text": "6 方程式で定義された集合の見方\n\n6.1 同次線形方程式\n\\[\nA\\boldsymbol{x}=\\boldsymbol{0}\n\\]\nの解集合は部分空間です。\n\n\n6.2 非同次線形方程式\n\\[\nA\\boldsymbol{x}=\\boldsymbol{b},\n\\qquad\n\\boldsymbol{b}\\neq\\boldsymbol{0}\n\\]\nの解集合は、普通は部分空間ではありません。\n\n\n6.3 非線形条件\n積、二乗、不等号などが現れる条件は、一般には部分空間ではありません。ただし、必ず具体的に閉性を確認します。\n演習ページへ戻る"
+  },
+  {
+    "objectID": "subjects/korean.html",
+    "href": "subjects/korean.html",
+    "title": "韓国語",
+    "section": "",
+    "text": "韓国語の .qmd は notes/korean/ に入れます。"
+  },
+  {
+    "objectID": "subjects/korean.html#ノートの置き場所",
+    "href": "subjects/korean.html#ノートの置き場所",
+    "title": "韓国語",
+    "section": "",
+    "text": "韓国語の .qmd は notes/korean/ に入れます。"
+  },
+  {
+    "objectID": "subjects/korean.html#よく使う見出し",
+    "href": "subjects/korean.html#よく使う見出し",
+    "title": "韓国語",
     "section": "2 よく使う見出し",
-    "text": "2 よく使う見出し\n\n静電場\nGauss の法則\n静磁場\nFaraday の法則\nMaxwell 方程式"
+    "text": "2 よく使う見出し\n\nハングル\n発音変化\n助詞\n用言の活用\n語彙メモ\n会話練習"
   },
   {
-    "objectID": "subjects/linear-algebra.html",
-    "href": "subjects/linear-algebra.html",
-    "title": "線型代数",
+    "objectID": "subjects/thermodynamics.html",
+    "href": "subjects/thermodynamics.html",
+    "title": "熱力学",
     "section": "",
-    "text": "線型代数の .qmd は notes/linear-algebra/ に入れます。"
+    "text": "熱力学の .qmd は notes/thermodynamics/ に入れます。"
   },
   {
-    "objectID": "subjects/linear-algebra.html#ノートの置き場所",
-    "href": "subjects/linear-algebra.html#ノートの置き場所",
-    "title": "線型代数",
+    "objectID": "subjects/thermodynamics.html#ノートの置き場所",
+    "href": "subjects/thermodynamics.html#ノートの置き場所",
+    "title": "熱力学",
     "section": "",
-    "text": "線型代数の .qmd は notes/linear-algebra/ に入れます。"
+    "text": "熱力学の .qmd は notes/thermodynamics/ に入れます。"
   },
   {
-    "objectID": "subjects/linear-algebra.html#よく使う見出し",
-    "href": "subjects/linear-algebra.html#よく使う見出し",
-    "title": "線型代数",
+    "objectID": "subjects/thermodynamics.html#よく使う見出し",
+    "href": "subjects/thermodynamics.html#よく使う見出し",
+    "title": "熱力学",
     "section": "2 よく使う見出し",
-    "text": "2 よく使う見出し\n\nベクトル空間\n基底と次元\n行列と線型写像\n固有値と固有ベクトル\n対角化"
+    "text": "2 よく使う見出し\n\n状態量\n熱と仕事\n熱力学第一法則\nエントロピー\n自由エネルギー"
   },
   {
-    "objectID": "subjects/calculus.html",
-    "href": "subjects/calculus.html",
-    "title": "微分積分学",
+    "objectID": "subjects/ordinary-differential-equations.html",
+    "href": "subjects/ordinary-differential-equations.html",
+    "title": "常微分方程式",
     "section": "",
-    "text": "微分積分学の .qmd は notes/calculus/ に入れます。"
+    "text": "常微分方程式の .qmd は notes/ordinary-differential-equations/ に入れます。"
   },
   {
-    "objectID": "subjects/calculus.html#ノートの置き場所",
-    "href": "subjects/calculus.html#ノートの置き場所",
-    "title": "微分積分学",
+    "objectID": "subjects/ordinary-differential-equations.html#ノートの置き場所",
+    "href": "subjects/ordinary-differential-equations.html#ノートの置き場所",
+    "title": "常微分方程式",
     "section": "",
-    "text": "微分積分学の .qmd は notes/calculus/ に入れます。"
+    "text": "常微分方程式の .qmd は notes/ordinary-differential-equations/ に入れます。"
   },
   {
-    "objectID": "subjects/calculus.html#よく使う見出し",
-    "href": "subjects/calculus.html#よく使う見出し",
-    "title": "微分積分学",
+    "objectID": "subjects/ordinary-differential-equations.html#よく使う見出し",
+    "href": "subjects/ordinary-differential-equations.html#よく使う見出し",
+    "title": "常微分方程式",
     "section": "2 よく使う見出し",
-    "text": "2 よく使う見出し\n\n極限\n微分\n積分\n多変数関数\n級数"
+    "text": "2 よく使う見出し\n\n変数分離形\n1階線型微分方程式\n2階線型微分方程式\n連立微分方程式\n振動方程式"
   },
   {
-    "objectID": "subjects/quantum-mechanics.html",
-    "href": "subjects/quantum-mechanics.html",
-    "title": "量子力学",
+    "objectID": "subjects/german.html",
+    "href": "subjects/german.html",
+    "title": "ドイツ語",
     "section": "",
-    "text": "量子力学の .qmd は notes/quantum-mechanics/ に入れます。"
+    "text": "ドイツ語の .qmd は notes/german/ に入れます。"
   },
   {
-    "objectID": "subjects/quantum-mechanics.html#ノートの置き場所",
-    "href": "subjects/quantum-mechanics.html#ノートの置き場所",
-    "title": "量子力学",
+    "objectID": "subjects/german.html#ノートの置き場所",
+    "href": "subjects/german.html#ノートの置き場所",
+    "title": "ドイツ語",
     "section": "",
-    "text": "量子力学の .qmd は notes/quantum-mechanics/ に入れます。"
+    "text": "ドイツ語の .qmd は notes/german/ に入れます。"
   },
   {
-    "objectID": "subjects/quantum-mechanics.html#よく使う見出し",
-    "href": "subjects/quantum-mechanics.html#よく使う見出し",
-    "title": "量子力学",
+    "objectID": "subjects/german.html#よく使う見出し",
+    "href": "subjects/german.html#よく使う見出し",
+    "title": "ドイツ語",
     "section": "2 よく使う見出し",
-    "text": "2 よく使う見出し\n\n波動関数\nSchrödinger 方程式\n演算子と固有状態\n交換関係\n測定と期待値"
+    "text": "2 よく使う見出し\n\n発音\n名詞の性と格変化\n動詞の現在人称変化\n語順\n読解メモ\n作文練習"
+  },
+  {
+    "objectID": "theory.html",
+    "href": "theory.html",
+    "title": "Theory",
+    "section": "",
+    "text": "記事から参照する理論ページの一覧です。\n理論ページは theory/&lt;科目&gt;/ にまとめ、演習や解説記事は notes/&lt;科目&gt;/ に置きます。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nガウスの法則とマクスウェル方程式\n\n\n電荷密度と電場の発散を結ぶガウスの法則を、積分形と微分形の両方から解説します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nグリーンの第一恒等式\n\n\n発散定理からグリーンの第一恒等式を導き、一意性証明での使い方を説明します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nナブラ・発散・ラプラシアン\n\n\nポアソン方程式に現れる grad、div、Laplacian を初学者向けに整理します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nベクトル空間の定義と判定\n\n\nベクトル空間の意味と、演習でよく用いる判定方法を説明します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n境界値問題と一意性定理\n\n\nポアソン方程式のディリクレ境界条件・ノイマン境界条件・一意性定理を整理します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n多項式空間\n\n\n多項式をベクトルとして扱う方法と、条件付き部分空間の生成系を説明します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n部分空間と生成系\n\n\n部分空間の三条件、一次結合、生成系の求め方を説明します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n部分空間の和と直和\n\n\n部分空間の和、和集合との違い、直和の判定条件を説明します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n静電ポテンシャルと電場\n\n\n電場と静電ポテンシャルの関係 E=-grad φを、仕事・勾配・等電位面から解説します。\n\n\n\n\n\n\n\n\nNo matching items"
   }
 ]

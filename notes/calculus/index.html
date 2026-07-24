@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="発散定理からグリーンの第一恒等式を導き、一意性証明での使い方を説明します。">
+<meta name="dcterms.date" content="2026-07-24">
 
-<title>グリーンの第一恒等式 – Math &amp; Physics Notes</title>
+<title>微分積分学ノート – Math &amp; Physics Notes</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -27,27 +27,27 @@ ul.task-list li input[type="checkbox"] {
 </style>
 
 
-<script src="../../../site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="../../../site_libs/quarto-nav/headroom.min.js"></script>
-<script src="../../../site_libs/clipboard/clipboard.min.js"></script>
-<script src="../../../site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="../../../site_libs/quarto-search/fuse.min.js"></script>
-<script src="../../../site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="../../../">
-<script src="../../../site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="../../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../../../site_libs/quarto-html/popper.min.js"></script>
-<script src="../../../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../../../site_libs/quarto-html/anchor.min.js"></script>
-<link href="../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
-<script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-c77c9138bec0b7f87654b70582999a87.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-dark-ac5bb5289c2b1a5be279e62d808716b0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../../../site_libs/bootstrap/bootstrap-c77c9138bec0b7f87654b70582999a87.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-c77c9138bec0b7f87654b70582999a87.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-ac5bb5289c2b1a5be279e62d808716b0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-c77c9138bec0b7f87654b70582999a87.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -76,37 +76,8 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
 
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
-
-<link rel="stylesheet" href="../../../styles.css">
+<link rel="stylesheet" href="../../styles.css">
 </head>
 
 <body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
@@ -278,7 +249,7 @@ window.Quarto = {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
-    <a class="navbar-brand" href="../../../index.html">
+    <a class="navbar-brand" href="../../index.html">
     <span class="navbar-title">Math &amp; Physics Notes</span>
     </a>
   </div>
@@ -289,19 +260,23 @@ window.Quarto = {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../../../index.html"> 
+    <a class="nav-link" href="../../index.html"> 
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../../subjects.html"> 
+    <a class="nav-link" href="../../subjects.html"> 
 <span class="menu-text">Subjects</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../../notes.html"> 
+    <a class="nav-link" href="../../notes.html"> 
 <span class="menu-text">Notes</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../../about.html"> 
+    <a class="nav-link" href="../../theory.html"> 
+<span class="menu-text">Theory</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
 <span class="menu-text">About</span></a>
   </li>  
 </ul>
@@ -321,11 +296,7 @@ window.Quarto = {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#恒等式" id="toc-恒等式" class="nav-link active" data-scroll-target="#恒等式"><span class="header-section-number">1</span> 恒等式</a></li>
-  <li><a href="#どこから出てくるか" id="toc-どこから出てくるか" class="nav-link" data-scroll-target="#どこから出てくるか"><span class="header-section-number">2</span> どこから出てくるか</a></li>
-  <li><a href="#一次元の部分積分との対応" id="toc-一次元の部分積分との対応" class="nav-link" data-scroll-target="#一次元の部分積分との対応"><span class="header-section-number">3</span> 一次元の部分積分との対応</a></li>
-  <li><a href="#一意性証明で何をしているか" id="toc-一意性証明で何をしているか" class="nav-link" data-scroll-target="#一意性証明で何をしているか"><span class="header-section-number">4</span> 一意性証明で何をしているか</a></li>
-  <li><a href="#エネルギーとの関係" id="toc-エネルギーとの関係" class="nav-link" data-scroll-target="#エネルギーとの関係"><span class="header-section-number">5</span> エネルギーとの関係</a></li>
+  <li><a href="#置き場" id="toc-置き場" class="nav-link active" data-scroll-target="#置き場"><span class="header-section-number">1</span> 置き場</a></li>
   </ul>
 </nav>
     </div>
@@ -335,19 +306,24 @@ window.Quarto = {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">グリーンの第一恒等式</h1>
-</div>
-
-<div>
-  <div class="description">
-    発散定理からグリーンの第一恒等式を導き、一意性証明での使い方を説明します。
+<h1 class="title">微分積分学ノート</h1>
+  <div class="quarto-categories">
+    <div class="quarto-category">微分積分学</div>
+    <div class="quarto-category">index</div>
   </div>
-</div>
+  </div>
+
 
 
 <div class="quarto-title-meta">
 
     
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">July 24, 2026</p>
+    </div>
+  </div>
   
     
   </div>
@@ -357,183 +333,15 @@ window.Quarto = {
 </header>
 
 
-<section id="恒等式" class="level2" data-number="1">
-<h2 data-number="1" class="anchored" data-anchor-id="恒等式"><span class="header-section-number">1</span> 恒等式</h2>
-<p>十分滑らかなスカラー関数 <span class="math inline">\(u,v\)</span> に対し、グリーンの第一恒等式は</p>
-<p><span class="math display">\[
-\iiint_V
-\left(
-u\nabla^2v+\nabla u\cdot\nabla v
-\right)dV
-=
-\iint_S
-u\nabla v\cdot d\boldsymbol{S}
-\]</span></p>
-<p>です。</p>
-<p>整理すると、</p>
-<p><span class="math display">\[
-\boxed{
-\iiint_Vu\nabla^2v\,dV
-=
-\iint_Su\nabla v\cdot d\boldsymbol{S}
--
-\iiint_V\nabla u\cdot\nabla v\,dV
-}
-\]</span></p>
-<p>となります。</p>
-<p><span class="math inline">\(u=v=\psi\)</span> とすれば、</p>
-<p><span class="math display">\[
-\iiint_V\psi\nabla^2\psi\,dV
-=
-\iint_S(\psi\nabla\psi)\cdot d\boldsymbol{S}
--
-\iiint_V|\nabla\psi|^2\,dV
-\]</span></p>
-<p>です。</p>
-</section>
-<section id="どこから出てくるか" class="level2" data-number="2">
-<h2 data-number="2" class="anchored" data-anchor-id="どこから出てくるか"><span class="header-section-number">2</span> どこから出てくるか</h2>
-<p>積の発散について、</p>
-<p><span class="math display">\[
-\nabla\cdot(u\nabla v)
-=
-\nabla u\cdot\nabla v
-+
-u\nabla^2v
-\]</span></p>
-<p>が成立します。</p>
-<p>これは一次元の積の微分</p>
-<p><span class="math display">\[
-\frac{d}{dx}
-\left(
-u\frac{dv}{dx}
-\right)
-=
-\frac{du}{dx}\frac{dv}{dx}
-+
-u\frac{d^2v}{dx^2}
-\]</span></p>
-<p>の三次元版です。</p>
-<p>両辺を領域 <span class="math inline">\(V\)</span> で積分すると、</p>
-<p><span class="math display">\[
-\iiint_V\nabla\cdot(u\nabla v)\,dV
-=
-\iiint_V
-\left(
-\nabla u\cdot\nabla v
-+
-u\nabla^2v
-\right)dV
-\]</span></p>
-<p>です。</p>
-<p>左辺へ発散定理を使えば、</p>
-<p><span class="math display">\[
-\iint_Su\nabla v\cdot d\boldsymbol{S}
-=
-\iiint_V
-\left(
-\nabla u\cdot\nabla v
-+
-u\nabla^2v
-\right)dV
-\]</span></p>
-<p>となり、グリーンの第一恒等式が得られます。</p>
-</section>
-<section id="一次元の部分積分との対応" class="level2" data-number="3">
-<h2 data-number="3" class="anchored" data-anchor-id="一次元の部分積分との対応"><span class="header-section-number">3</span> 一次元の部分積分との対応</h2>
-<p>一次元の部分積分は、</p>
-<p><span class="math display">\[
-\int_a^bu\,v''\,dx
-=
-\left[uv'\right]_a^b
--
-\int_a^bu'v'\,dx
-\]</span></p>
-<p>です。</p>
-<p>対応は次のとおりです。</p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>一次元</th>
-<th>三次元</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>区間 <span class="math inline">\([a,b]\)</span></td>
-<td>領域 <span class="math inline">\(V\)</span></td>
-</tr>
-<tr class="even">
-<td>端点 <span class="math inline">\(a,b\)</span></td>
-<td>境界面 <span class="math inline">\(S\)</span></td>
-</tr>
-<tr class="odd">
-<td><span class="math inline">\(v'\)</span></td>
-<td><span class="math inline">\(\nabla v\)</span></td>
-</tr>
-<tr class="even">
-<td><span class="math inline">\(v''\)</span></td>
-<td><span class="math inline">\(\nabla^2v\)</span></td>
-</tr>
-<tr class="odd">
-<td>端点項 <span class="math inline">\([uv']_a^b\)</span></td>
-<td>表面積分</td>
-</tr>
-</tbody>
-</table>
-<p>したがって、グリーンの第一恒等式は「多次元の部分積分」と考えられます。</p>
-</section>
-<section id="一意性証明で何をしているか" class="level2" data-number="4">
-<h2 data-number="4" class="anchored" data-anchor-id="一意性証明で何をしているか"><span class="header-section-number">4</span> 一意性証明で何をしているか</h2>
-<p>一意性証明では、</p>
-<p><span class="math display">\[
-\nabla^2\psi=0
-\]</span></p>
-<p>かつ</p>
-<p><span class="math display">\[
-\psi|_S=0
-\]</span></p>
-<p>です。</p>
-<p>このため、</p>
-<ul>
-<li>体積積分 <span class="math inline">\(\int\psi\nabla^2\psi\)</span> は0</li>
-<li>境界積分 <span class="math inline">\(\int_S\psi\nabla\psi\cdot d\boldsymbol{S}\)</span> も0</li>
-</ul>
-<p>となり、残るのは</p>
-<p><span class="math display">\[
-\iiint_V|\nabla\psi|^2\,dV=0
-\]</span></p>
-<p>です。</p>
-<p>これは「関数の変化の大きさ」が領域全体で0であることを表します。したがって、<span class="math inline">\(\psi\)</span> は変化せず、定数になります。</p>
-</section>
-<section id="エネルギーとの関係" class="level2" data-number="5">
-<h2 data-number="5" class="anchored" data-anchor-id="エネルギーとの関係"><span class="header-section-number">5</span> エネルギーとの関係</h2>
-<p>静電場では、</p>
-<p><span class="math display">\[
-\boldsymbol{E}=-\nabla\phi
-\]</span></p>
-<p>なので、</p>
-<p><span class="math display">\[
-|\nabla\phi|^2=|\boldsymbol{E}|^2
-\]</span></p>
-<p>です。</p>
-<p>電場のエネルギー密度は</p>
-<p><span class="math display">\[
-u_E=\frac{\varepsilon_0}{2}|\boldsymbol{E}|^2
-\]</span></p>
-<p>です。</p>
-<p>したがって、</p>
-<p><span class="math display">\[
-\iiint_V|\nabla\psi|^2\,dV
-\]</span></p>
-<p>は、差のポテンシャルが作る仮想的な電場のエネルギーに対応します。これが0なら、その電場は存在せず、二つの解は同じであると理解できます。</p>
-<p><a href="../../../notes/electromagnetism/poisson-equation-uniqueness.html#green-step">問題解説へ戻る</a></p>
+<section id="置き場" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="置き場"><span class="header-section-number">1</span> 置き場</h2>
+<p>極限、微分、積分、多変数解析のノートをここに増やしていきます。</p>
 
 
 </section>
 
 </main> <!-- /main -->
-<script src="../../../bubble-nav.js"></script>
+<script src="../../bubble-nav.js"></script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right

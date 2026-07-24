@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="部分空間の和、和集合との違い、直和の判定条件を説明します。">
+<meta name="description" content="部分空間の三条件、一次結合、生成系の求め方を説明します。">
 
-<title>部分空間の和と直和 – Math &amp; Physics Notes</title>
+<title>部分空間と生成系 – Math &amp; Physics Notes</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -27,27 +27,27 @@ ul.task-list li input[type="checkbox"] {
 </style>
 
 
-<script src="../../../../site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="../../../../site_libs/quarto-nav/headroom.min.js"></script>
-<script src="../../../../site_libs/clipboard/clipboard.min.js"></script>
-<script src="../../../../site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="../../../../site_libs/quarto-search/fuse.min.js"></script>
-<script src="../../../../site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="../../../../">
-<script src="../../../../site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="../../../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../../../../site_libs/quarto-html/popper.min.js"></script>
-<script src="../../../../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../../../../site_libs/quarto-html/anchor.min.js"></script>
-<link href="../../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../../../../site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../../../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
-<script src="../../../../site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="../../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../../site_libs/bootstrap/bootstrap-c77c9138bec0b7f87654b70582999a87.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../../site_libs/bootstrap/bootstrap-dark-ac5bb5289c2b1a5be279e62d808716b0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../../../../site_libs/bootstrap/bootstrap-c77c9138bec0b7f87654b70582999a87.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-c77c9138bec0b7f87654b70582999a87.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-ac5bb5289c2b1a5be279e62d808716b0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-c77c9138bec0b7f87654b70582999a87.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -106,7 +106,7 @@ window.Quarto = {
 };
 </script>
 
-<link rel="stylesheet" href="../../../../styles.css">
+<link rel="stylesheet" href="../../styles.css">
 </head>
 
 <body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
@@ -278,7 +278,7 @@ window.Quarto = {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
-    <a class="navbar-brand" href="../../../../index.html">
+    <a class="navbar-brand" href="../../index.html">
     <span class="navbar-title">Math &amp; Physics Notes</span>
     </a>
   </div>
@@ -289,19 +289,23 @@ window.Quarto = {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../../../../index.html"> 
+    <a class="nav-link" href="../../index.html"> 
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../../../subjects.html"> 
+    <a class="nav-link" href="../../subjects.html"> 
 <span class="menu-text">Subjects</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../../../notes.html"> 
+    <a class="nav-link" href="../../notes.html"> 
 <span class="menu-text">Notes</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../../../about.html"> 
+    <a class="nav-link" href="../../theory.html"> 
+<span class="menu-text">Theory</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
 <span class="menu-text">About</span></a>
   </li>  
 </ul>
@@ -321,11 +325,12 @@ window.Quarto = {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#部分空間の和" id="toc-部分空間の和" class="nav-link active" data-scroll-target="#部分空間の和"><span class="header-section-number">1</span> 部分空間の和</a></li>
-  <li><a href="#和集合との違い" id="toc-和集合との違い" class="nav-link" data-scroll-target="#和集合との違い"><span class="header-section-number">2</span> 和集合との違い</a></li>
-  <li><a href="#二つの部分空間の直和" id="toc-二つの部分空間の直和" class="nav-link" data-scroll-target="#二つの部分空間の直和"><span class="header-section-number">3</span> 二つの部分空間の直和</a></li>
-  <li><a href="#三つの部分空間の直和" id="toc-三つの部分空間の直和" class="nav-link" data-scroll-target="#三つの部分空間の直和"><span class="header-section-number">4</span> 三つの部分空間の直和</a></li>
-  <li><a href="#ペアごとの共通部分が0でも不十分" id="toc-ペアごとの共通部分が0でも不十分" class="nav-link" data-scroll-target="#ペアごとの共通部分が0でも不十分"><span class="header-section-number">5</span> ペアごとの共通部分が0でも不十分</a></li>
+  <li><a href="#部分空間の三条件" id="toc-部分空間の三条件" class="nav-link active" data-scroll-target="#部分空間の三条件"><span class="header-section-number">1</span> 部分空間の三条件</a></li>
+  <li><a href="#部分空間でないことを示すには" id="toc-部分空間でないことを示すには" class="nav-link" data-scroll-target="#部分空間でないことを示すには"><span class="header-section-number">2</span> 部分空間でないことを示すには</a></li>
+  <li><a href="#一次結合" id="toc-一次結合" class="nav-link" data-scroll-target="#一次結合"><span class="header-section-number">3</span> 一次結合</a></li>
+  <li><a href="#生成される部分空間" id="toc-生成される部分空間" class="nav-link" data-scroll-target="#生成される部分空間"><span class="header-section-number">4</span> 生成される部分空間</a></li>
+  <li><a href="#パラメータ表示から生成系を求める" id="toc-パラメータ表示から生成系を求める" class="nav-link" data-scroll-target="#パラメータ表示から生成系を求める"><span class="header-section-number">5</span> パラメータ表示から生成系を求める</a></li>
+  <li><a href="#生成系と基底" id="toc-生成系と基底" class="nav-link" data-scroll-target="#生成系と基底"><span class="header-section-number">6</span> 生成系と基底</a></li>
   </ul>
 </nav>
     </div>
@@ -335,12 +340,12 @@ window.Quarto = {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">部分空間の和と直和</h1>
+<h1 class="title">部分空間と生成系</h1>
 </div>
 
 <div>
   <div class="description">
-    部分空間の和、和集合との違い、直和の判定条件を説明します。
+    部分空間の三条件、一次結合、生成系の求め方を説明します。
   </div>
 </div>
 
@@ -357,123 +362,117 @@ window.Quarto = {
 </header>
 
 
-<section id="部分空間の和" class="level2" data-number="1">
-<h2 data-number="1" class="anchored" data-anchor-id="部分空間の和"><span class="header-section-number">1</span> 部分空間の和</h2>
-<p><span class="math inline">\(W_1,W_2\)</span> を <span class="math inline">\(V\)</span> の部分空間とするとき、</p>
+<section id="部分空間の三条件" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="部分空間の三条件"><span class="header-section-number">1</span> 部分空間の三条件</h2>
+<p><span class="math inline">\(V\)</span> をベクトル空間、<span class="math inline">\(W\subset V\)</span> とします。</p>
+<p><span class="math inline">\(W\)</span> が <span class="math inline">\(V\)</span> の部分空間であるためには、次の三条件が必要です。</p>
+<ol type="1">
+<li><span class="math inline">\(\boldsymbol{0}\in W\)</span></li>
+<li><span class="math inline">\(\boldsymbol{u},\boldsymbol{v}\in W\)</span> なら <span class="math inline">\(\boldsymbol{u}+\boldsymbol{v}\in W\)</span></li>
+<li><span class="math inline">\(\boldsymbol{u}\in W\)</span>, <span class="math inline">\(c\in K\)</span> なら <span class="math inline">\(c\boldsymbol{u}\in W\)</span></li>
+</ol>
+<p>二つ目と三つ目をまとめて、</p>
 <p><span class="math display">\[
-W_1+W_2
-=
-\{\boldsymbol{w}_1+\boldsymbol{w}_2
-\mid
-\boldsymbol{w}_1\in W_1,\
-\boldsymbol{w}_2\in W_2\}
+\boldsymbol{u},\boldsymbol{v}\in W,\quad
+a,b\in K
+\Longrightarrow
+a\boldsymbol{u}+b\boldsymbol{v}\in W
 \]</span></p>
-<p>と定義します。</p>
-<p>これは必ず部分空間です。</p>
+<p>と確認しても構いません。</p>
 </section>
-<section id="和集合との違い" class="level2" data-number="2">
-<h2 data-number="2" class="anchored" data-anchor-id="和集合との違い"><span class="header-section-number">2</span> 和集合との違い</h2>
+<section id="部分空間でないことを示すには" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="部分空間でないことを示すには"><span class="header-section-number">2</span> 部分空間でないことを示すには</h2>
+<p>三条件のうち、一つでも破れる反例を挙げれば十分です。</p>
+<p>例えば、</p>
 <p><span class="math display">\[
-W_1\cup W_2
+W=\{(x,y)\in\mathbb{R}^2\mid xy=0\}
 \]</span></p>
-<p>は、<span class="math inline">\(W_1\)</span> または <span class="math inline">\(W_2\)</span> のどちらかに入るベクトルの集合です。</p>
-<p>一方、</p>
+<p>では、</p>
 <p><span class="math display">\[
-W_1+W_2
+(1,0)\in W,\qquad (0,1)\in W
 \]</span></p>
-<p>は、<span class="math inline">\(W_1\)</span> のベクトルと <span class="math inline">\(W_2\)</span> のベクトルを足したもの全体です。</p>
-<p>一般に、</p>
+<p>ですが、</p>
 <p><span class="math display">\[
-W_1\cup W_2
+(1,0)+(0,1)=(1,1)\notin W
 \]</span></p>
-<p>は部分空間ではありません。</p>
-<p>部分空間になるのは、</p>
-<p><span class="math display">\[
-W_1\subset W_2
-\]</span></p>
-<p>または</p>
-<p><span class="math display">\[
-W_2\subset W_1
-\]</span></p>
-<p>のときに限ります。</p>
+<p>です。</p>
+<p>したがって、<span class="math inline">\(W\)</span> は部分空間ではありません。</p>
 </section>
-<section id="二つの部分空間の直和" class="level2" data-number="3">
-<h2 data-number="3" class="anchored" data-anchor-id="二つの部分空間の直和"><span class="header-section-number">3</span> 二つの部分空間の直和</h2>
+<section id="一次結合" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="一次結合"><span class="header-section-number">3</span> 一次結合</h2>
+<p>ベクトル <span class="math inline">\(\boldsymbol{v}_1,\dots,\boldsymbol{v}_k\)</span> に対し、</p>
 <p><span class="math display">\[
-V=W_1+W_2
+a_1\boldsymbol{v}_1+\cdots+a_k\boldsymbol{v}_k
 \]</span></p>
-<p>かつ</p>
+<p>を一次結合と呼びます。</p>
+</section>
+<section id="生成される部分空間" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="生成される部分空間"><span class="header-section-number">4</span> 生成される部分空間</h2>
+<p>すべての一次結合の集合を</p>
 <p><span class="math display">\[
-W_1\cap W_2=\{\boldsymbol{0}\}
-\]</span></p>
-<p>なら、</p>
-<p><span class="math display">\[
-V=W_1\oplus W_2
+\operatorname{span}
+\{\boldsymbol{v}_1,\dots,\boldsymbol{v}_k\}
 \]</span></p>
 <p>と書きます。</p>
-<p>これは、任意の <span class="math inline">\(\boldsymbol{v}\in V\)</span> が</p>
-<p><span class="math display">\[
-\boldsymbol{v}
-=
-\boldsymbol{w}_1+\boldsymbol{w}_2
-\]</span></p>
-<p>と一意に表されることと同値です。</p>
+<p>この集合は必ず部分空間です。</p>
 </section>
-<section id="三つの部分空間の直和" class="level2" data-number="4">
-<h2 data-number="4" class="anchored" data-anchor-id="三つの部分空間の直和"><span class="header-section-number">4</span> 三つの部分空間の直和</h2>
-<p>三つの場合、</p>
+<section id="パラメータ表示から生成系を求める" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="パラメータ表示から生成系を求める"><span class="header-section-number">5</span> パラメータ表示から生成系を求める</h2>
+<p>例えば、</p>
 <p><span class="math display">\[
-V=W_1\oplus W_2\oplus W_3
+\begin{bmatrix}
+5x\\
+2y\\
+-x+3y
+\end{bmatrix}
 \]</span></p>
-<p>であるためには、</p>
+<p>は、</p>
 <p><span class="math display">\[
-\boldsymbol{w}_1+\boldsymbol{w}_2+\boldsymbol{w}_3
-=
-\boldsymbol{0}
+x
+\begin{bmatrix}
+5\\
+0\\
+-1
+\end{bmatrix}
++
+y
+\begin{bmatrix}
+0\\
+2\\
+3
+\end{bmatrix}
 \]</span></p>
-<p>ならば、</p>
+<p>と書けます。</p>
+<p>したがって、この集合は</p>
 <p><span class="math display">\[
-\boldsymbol{w}_1
-=
-\boldsymbol{w}_2
-=
-\boldsymbol{w}_3
-=
-\boldsymbol{0}
-\]</span></p>
-<p>となる必要があります。</p>
-<p>同値な条件の一つは、</p>
-<p><span class="math display">\[
-W_1\cap(W_2+W_3)=\{\boldsymbol{0}\}
+\operatorname{span}
+\left\{
+\begin{bmatrix}
+5\\0\\-1
+\end{bmatrix},
+\begin{bmatrix}
+0\\2\\3
+\end{bmatrix}
+\right\}
 \]</span></p>
 <p>です。</p>
 </section>
-<section id="ペアごとの共通部分が0でも不十分" class="level2" data-number="5">
-<h2 data-number="5" class="anchored" data-anchor-id="ペアごとの共通部分が0でも不十分"><span class="header-section-number">5</span> ペアごとの共通部分が0でも不十分</h2>
-<p><span class="math inline">\(\mathbb{R}^2\)</span> で、</p>
-<p><span class="math display">\[
-W_1=\operatorname{span}\{(1,0)\},
-\]</span></p>
-<p><span class="math display">\[
-W_2=\operatorname{span}\{(0,1)\},
-\]</span></p>
-<p><span class="math display">\[
-W_3=\operatorname{span}\{(1,1)\}
-\]</span></p>
-<p>とします。</p>
-<p>異なる直線同士は原点でしか交わらないので、ペアごとの共通部分はすべて <span class="math inline">\(\{\boldsymbol{0}\}\)</span> です。</p>
-<p>しかし、</p>
-<p><span class="math display">\[
-(1,0)+(0,1)-(1,1)=(0,0)
-\]</span></p>
-<p>という非自明な関係があるため、直和ではありません。</p>
-<p><a href="../../../../notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html">演習ページへ戻る</a></p>
+<section id="生成系と基底" class="level2" data-number="6">
+<h2 data-number="6" class="anchored" data-anchor-id="生成系と基底"><span class="header-section-number">6</span> 生成系と基底</h2>
+<p>生成系は空間全体を表せればよく、余分なベクトルが入っていても構いません。</p>
+<p>基底は、</p>
+<ul>
+<li>空間を生成する</li>
+<li>一次独立である</li>
+</ul>
+<p>という二条件を満たす生成系です。</p>
+<p><a href="../../notes/linear-algebra/math-foundations-exercise-1.html">演習ページへ戻る</a></p>
 
 
 </section>
 
 </main> <!-- /main -->
-<script src="../../../../bubble-nav.js"></script>
+<script src="../../bubble-nav.js"></script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right

@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="ベクトル空間、部分空間、生成系、多項式空間、直和を演習を通して学ぶページです。">
+<meta name="dcterms.date" content="2026-07-24">
 
-<title>線形代数 – Math &amp; Physics Notes</title>
+<title>韓国語ノート – Math &amp; Physics Notes</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -27,27 +27,27 @@ ul.task-list li input[type="checkbox"] {
 </style>
 
 
-<script src="../../../site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="../../../site_libs/quarto-nav/headroom.min.js"></script>
-<script src="../../../site_libs/clipboard/clipboard.min.js"></script>
-<script src="../../../site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="../../../site_libs/quarto-search/fuse.min.js"></script>
-<script src="../../../site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="../../../">
-<script src="../../../site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="../../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../../../site_libs/quarto-html/popper.min.js"></script>
-<script src="../../../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../../../site_libs/quarto-html/anchor.min.js"></script>
-<link href="../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
-<script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-c77c9138bec0b7f87654b70582999a87.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-dark-ac5bb5289c2b1a5be279e62d808716b0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../../../site_libs/bootstrap/bootstrap-c77c9138bec0b7f87654b70582999a87.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-c77c9138bec0b7f87654b70582999a87.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-ac5bb5289c2b1a5be279e62d808716b0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-c77c9138bec0b7f87654b70582999a87.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -75,12 +75,9 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
-<script src="../../../site_libs/quarto-diagram/mermaid.min.js"></script>
-<script src="../../../site_libs/quarto-diagram/mermaid-init.js"></script>
-<link href="../../../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 
 
-<link rel="stylesheet" href="../../../styles.css">
+<link rel="stylesheet" href="../../styles.css">
 </head>
 
 <body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
@@ -252,7 +249,7 @@ ul.task-list li input[type="checkbox"] {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
-    <a class="navbar-brand" href="../../../index.html">
+    <a class="navbar-brand" href="../../index.html">
     <span class="navbar-title">Math &amp; Physics Notes</span>
     </a>
   </div>
@@ -263,19 +260,23 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../../../index.html"> 
+    <a class="nav-link" href="../../index.html"> 
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../../subjects.html"> 
+    <a class="nav-link" href="../../subjects.html"> 
 <span class="menu-text">Subjects</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../../notes.html"> 
+    <a class="nav-link" href="../../notes.html"> 
 <span class="menu-text">Notes</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../../about.html"> 
+    <a class="nav-link" href="../../theory.html"> 
+<span class="menu-text">Theory</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
 <span class="menu-text">About</span></a>
   </li>  
 </ul>
@@ -295,10 +296,7 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#この単元で学ぶこと" id="toc-この単元で学ぶこと" class="nav-link active" data-scroll-target="#この単元で学ぶこと">この単元で学ぶこと</a></li>
-  <li><a href="#学習順序" id="toc-学習順序" class="nav-link" data-scroll-target="#学習順序">学習順序</a></li>
-  <li><a href="#ページ一覧" id="toc-ページ一覧" class="nav-link" data-scroll-target="#ページ一覧">ページ一覧</a></li>
-  <li><a href="#到達目標" id="toc-到達目標" class="nav-link" data-scroll-target="#到達目標">到達目標</a></li>
+  <li><a href="#置き場" id="toc-置き場" class="nav-link active" data-scroll-target="#置き場"><span class="header-section-number">1</span> 置き場</a></li>
   </ul>
 </nav>
     </div>
@@ -308,20 +306,24 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">線形代数</h1>
-<p class="subtitle lead">ベクトル空間・部分空間・直和</p>
-</div>
-
-<div>
-  <div class="description">
-    ベクトル空間、部分空間、生成系、多項式空間、直和を演習を通して学ぶページです。
+<h1 class="title">韓国語ノート</h1>
+  <div class="quarto-categories">
+    <div class="quarto-category">韓国語</div>
+    <div class="quarto-category">index</div>
   </div>
-</div>
+  </div>
+
 
 
 <div class="quarto-title-meta">
 
     
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">July 24, 2026</p>
+    </div>
+  </div>
   
     
   </div>
@@ -331,70 +333,15 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="この単元で学ぶこと" class="level2">
-<h2 class="anchored" data-anchor-id="この単元で学ぶこと">この単元で学ぶこと</h2>
-<p>線形代数では、数の組だけでなく、複素数・多項式・行列・関数なども、共通の規則のもとで「ベクトル」として扱います。</p>
-<p>この単元では、特に次を扱います。</p>
-<ul>
-<li>ベクトル空間の判定</li>
-<li>部分空間の三条件</li>
-<li>一次結合と生成系</li>
-<li>多項式空間</li>
-<li>部分空間の和と直和</li>
-<li>反例を用いた命題の否定</li>
-</ul>
-</section>
-<section id="学習順序" class="level2">
-<h2 class="anchored" data-anchor-id="学習順序">学習順序</h2>
-<div class="cell" data-layout-align="default">
-<div class="cell-output-display">
-<div>
-<p></p><figure class="figure"><p></p>
-<div>
-<pre class="mermaid mermaid-js">flowchart TD
-  A[ベクトル空間の定義] --&gt; B[部分空間の判定]
-  B --&gt; C[一次結合と生成系]
-  C --&gt; D[多項式空間]
-  B --&gt; E[部分空間の和]
-  E --&gt; F[直和]
-  A --&gt; G[数学基礎理論演習1]
-  B --&gt; G
-  C --&gt; G
-  D --&gt; G
-  F --&gt; G
-</pre>
-</div>
-<p></p></figure><p></p>
-</div>
-</div>
-</div>
-</section>
-<section id="ページ一覧" class="level2">
-<h2 class="anchored" data-anchor-id="ページ一覧">ページ一覧</h2>
-<ol type="1">
-<li><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html">数学基礎理論演習１</a></li>
-<li><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/theory/vector-spaces.html">ベクトル空間の定義と判定</a></li>
-<li><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/theory/subspaces-and-spans.html">部分空間と生成系</a></li>
-<li><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/theory/polynomial-spaces.html">多項式空間</a></li>
-<li><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/theory/sums-and-direct-sums.html">部分空間の和と直和</a></li>
-</ol>
-</section>
-<section id="到達目標" class="level2">
-<h2 class="anchored" data-anchor-id="到達目標">到達目標</h2>
-<ul>
-<li>集合がベクトル空間か判定できる</li>
-<li>部分空間の三条件を使える</li>
-<li>反例を挙げて部分空間でないことを示せる</li>
-<li>パラメータ表示から生成系を求められる</li>
-<li>多項式の条件を係数条件に直せる</li>
-<li>三つ以上の部分空間の直和条件を説明できる</li>
-</ul>
+<section id="置き場" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="置き場"><span class="header-section-number">1</span> 置き場</h2>
+<p>ハングル、発音変化、助詞、用言の活用、会話練習のノートをここに増やしていきます。</p>
 
 
 </section>
 
 </main> <!-- /main -->
-<script src="../../../bubble-nav.js"></script>
+<script src="../../bubble-nav.js"></script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right

@@ -12,6 +12,72 @@
 <generator>quarto-1.9.38</generator>
 <lastBuildDate>Fri, 24 Jul 2026 00:00:00 GMT</lastBuildDate>
 <item>
+  <title>微分積分学ノート</title>
+  <link>https://RinMC6226.github.io/zR1N-note/notes/calculus/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="置き場" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="置き場"><span class="header-section-number">1</span> 置き場</h2>
+<p>極限、微分、積分、多変数解析のノートをここに増やしていきます。</p>
+
+
+</section>
+
+ ]]></description>
+  <category>微分積分学</category>
+  <category>index</category>
+  <guid>https://RinMC6226.github.io/zR1N-note/notes/calculus/</guid>
+  <pubDate>Fri, 24 Jul 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>ドイツ語ノート</title>
+  <link>https://RinMC6226.github.io/zR1N-note/notes/german/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="置き場" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="置き場"><span class="header-section-number">1</span> 置き場</h2>
+<p>発音、文法、語彙、読解、作文練習のノートをここに増やしていきます。</p>
+
+
+</section>
+
+ ]]></description>
+  <category>ドイツ語</category>
+  <category>index</category>
+  <guid>https://RinMC6226.github.io/zR1N-note/notes/german/</guid>
+  <pubDate>Fri, 24 Jul 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>韓国語ノート</title>
+  <link>https://RinMC6226.github.io/zR1N-note/notes/korean/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="置き場" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="置き場"><span class="header-section-number">1</span> 置き場</h2>
+<p>ハングル、発音変化、助詞、用言の活用、会話練習のノートをここに増やしていきます。</p>
+
+
+</section>
+
+ ]]></description>
+  <category>韓国語</category>
+  <category>index</category>
+  <guid>https://RinMC6226.github.io/zR1N-note/notes/korean/</guid>
+  <pubDate>Fri, 24 Jul 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
   <title>調和振動子の基本</title>
   <link>https://RinMC6226.github.io/zR1N-note/notes/ordinary-differential-equations/harmonic-oscillator.html</link>
   <description><![CDATA[ 
@@ -66,6 +132,50 @@
   <pubDate>Fri, 24 Jul 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
+  <title>量子力学ノート</title>
+  <link>https://RinMC6226.github.io/zR1N-note/notes/quantum-mechanics/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="置き場" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="置き場"><span class="header-section-number">1</span> 置き場</h2>
+<p>波動関数、演算子、固有値問題、シュレディンガー方程式のノートをここに増やしていきます。</p>
+
+
+</section>
+
+ ]]></description>
+  <category>量子力学</category>
+  <category>index</category>
+  <guid>https://RinMC6226.github.io/zR1N-note/notes/quantum-mechanics/</guid>
+  <pubDate>Fri, 24 Jul 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>熱力学ノート</title>
+  <link>https://RinMC6226.github.io/zR1N-note/notes/thermodynamics/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="置き場" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="置き場"><span class="header-section-number">1</span> 置き場</h2>
+<p>状態量、熱力学第一法則、エントロピー、自由エネルギーのノートをここに増やしていきます。</p>
+
+
+</section>
+
+ ]]></description>
+  <category>熱力学</category>
+  <category>index</category>
+  <guid>https://RinMC6226.github.io/zR1N-note/notes/thermodynamics/</guid>
+  <pubDate>Fri, 24 Jul 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
   <title>電磁気学</title>
   <link>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/</link>
   <description><![CDATA[ 
@@ -115,12 +225,12 @@
 </div>
 </div>
 <ol type="1">
-<li><a href="../../notes/electromagnetism/theory/maxwell-gauss-law.html">ガウスの法則とマクスウェル方程式</a></li>
-<li><a href="../../notes/electromagnetism/theory/electrostatic-potential.html">静電ポテンシャルと <img src="https://latex.codecogs.com/png.latex?%5Cboldsymbol%7BE%7D=-%5Cnabla%5Cphi"></a></li>
-<li><a href="../../notes/electromagnetism/theory/nabla-laplacian.html">ナブラ・発散・ラプラシアン</a></li>
+<li><a href="../../theory/electromagnetism/maxwell-gauss-law.html">ガウスの法則とマクスウェル方程式</a></li>
+<li><a href="../../theory/electromagnetism/electrostatic-potential.html">静電ポテンシャルと <img src="https://latex.codecogs.com/png.latex?%5Cboldsymbol%7BE%7D=-%5Cnabla%5Cphi"></a></li>
+<li><a href="../../theory/electromagnetism/nabla-laplacian.html">ナブラ・発散・ラプラシアン</a></li>
 <li><a href="../../notes/electromagnetism/poisson-equation-uniqueness.html">ポアソン方程式と一意性定理の問題解説</a></li>
-<li><a href="../../notes/electromagnetism/theory/greens-first-identity.html">グリーンの第一恒等式</a></li>
-<li><a href="../../notes/electromagnetism/theory/boundary-value-problems.html">境界値問題と一意性定理</a></li>
+<li><a href="../../theory/electromagnetism/greens-first-identity.html">グリーンの第一恒等式</a></li>
+<li><a href="../../theory/electromagnetism/boundary-value-problems.html">境界値問題と一意性定理</a></li>
 </ol>
 </section>
 <section id="到達目標" class="level2">
@@ -160,7 +270,7 @@
 
  ]]></description>
   <guid>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/</guid>
-  <pubDate>Fri, 24 Jul 2026 08:34:43 GMT</pubDate>
+  <pubDate>Fri, 24 Jul 2026 08:58:44 GMT</pubDate>
 </item>
 <item>
   <title>ポアソン方程式の導出と一意性定理</title>
@@ -205,7 +315,7 @@
 <p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Ccdot%5Cboldsymbol%7BE%7D%0A=%0A%5Cfrac%7B%5Crho%7D%7B%5Cvarepsilon_0%7D%0A"></p>
 <p>です。</p>
 <p>左辺は電場の「湧き出し」、右辺はその場所にある電荷密度を表します。</p>
-<p>詳しくは、<a href="../../notes/electromagnetism/theory/maxwell-gauss-law.html">ガウスの法則の解説</a>を参照してください。</p>
+<p>詳しくは、<a href="../../theory/electromagnetism/maxwell-gauss-law.html">ガウスの法則の解説</a>を参照してください。</p>
 </section>
 <section id="静電ポテンシャルの定義" class="level3" data-number="2.2">
 <h3 data-number="2.2" class="anchored" data-anchor-id="静電ポテンシャルの定義"><span class="header-section-number">2.2</span> 静電ポテンシャルの定義</h3>
@@ -213,7 +323,7 @@
 <p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7BE%7D=-%5Cnabla%5Cphi%0A"></p>
 <p>と表せます。</p>
 <p>負号は、電場がポテンシャルの低くなる向きを向くことを表します。</p>
-<p>詳しくは、<a href="../../notes/electromagnetism/theory/electrostatic-potential.html">静電ポテンシャルの解説</a>を参照してください。</p>
+<p>詳しくは、<a href="../../theory/electromagnetism/electrostatic-potential.html">静電ポテンシャルの解説</a>を参照してください。</p>
 </section>
 <section id="ラプラシアン" class="level3" data-number="2.3">
 <h3 data-number="2.3" class="anchored" data-anchor-id="ラプラシアン"><span class="header-section-number">2.3</span> ラプラシアン</h3>
@@ -222,7 +332,7 @@
 <p>をラプラシアンと呼びます。直交座標では</p>
 <p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2%5Cphi%0A=%0A%5Cfrac%7B%5Cpartial%5E2%5Cphi%7D%7B%5Cpartial%20x%5E2%7D%0A+%0A%5Cfrac%7B%5Cpartial%5E2%5Cphi%7D%7B%5Cpartial%20y%5E2%7D%0A+%0A%5Cfrac%7B%5Cpartial%5E2%5Cphi%7D%7B%5Cpartial%20z%5E2%7D%0A"></p>
 <p>です。</p>
-<p>詳しくは、<a href="../../notes/electromagnetism/theory/nabla-laplacian.html">ナブラ・発散・ラプラシアンの解説</a>を参照してください。</p>
+<p>詳しくは、<a href="../../theory/electromagnetism/nabla-laplacian.html">ナブラ・発散・ラプラシアンの解説</a>を参照してください。</p>
 </section>
 </section>
 <section id="derive-poisson" class="level2" data-number="3">
@@ -449,7 +559,7 @@
 <li><strong>一意性</strong>：条件を満たす解が二つ以上はない</li>
 </ul>
 <p>今回示したのは一意性です。解の存在には、別の議論が必要です。</p>
-<p><a href="../../notes/electromagnetism/theory/boundary-value-problems.html">境界値問題と一意性定理の詳しい解説</a></p>
+<p><a href="../../theory/electromagnetism/boundary-value-problems.html">境界値問題と一意性定理の詳しい解説</a></p>
 </section>
 <section id="なぜ-phi_2phi_1f-と書けるのか" class="level3" data-number="7.2">
 <h3 data-number="7.2" class="anchored" data-anchor-id="なぜ-phi_2phi_1f-と書けるのか"><span class="header-section-number">7.2</span> なぜ <img src="https://latex.codecogs.com/png.latex?%5Cphi_2=%5Cphi_1+f"> と書けるのか</h3>
@@ -466,17 +576,17 @@
 <section id="境界値がポテンシャルではなく法線微分ならどうなるか" class="level3" data-number="7.4">
 <h3 data-number="7.4" class="anchored" data-anchor-id="境界値がポテンシャルではなく法線微分ならどうなるか"><span class="header-section-number">7.4</span> 境界値がポテンシャルではなく法線微分ならどうなるか</h3>
 <p>それはノイマン境界条件です。この場合、ポテンシャルは一般に<strong>加法定数を除いて</strong>一意になります。</p>
-<p><a href="../../notes/electromagnetism/theory/boundary-value-problems.html#dirichlet-neumann">ディリクレ条件とノイマン条件</a></p>
+<p><a href="../../theory/electromagnetism/boundary-value-problems.html#dirichlet-neumann">ディリクレ条件とノイマン条件</a></p>
 </section>
 </section>
 <section id="関連ページ" class="level2" data-number="8">
 <h2 data-number="8" class="anchored" data-anchor-id="関連ページ"><span class="header-section-number">8</span> 関連ページ</h2>
 <ul>
-<li><a href="../../notes/electromagnetism/theory/maxwell-gauss-law.html">ガウスの法則</a></li>
-<li><a href="../../notes/electromagnetism/theory/electrostatic-potential.html">静電ポテンシャル</a></li>
-<li><a href="../../notes/electromagnetism/theory/nabla-laplacian.html">ナブラ・発散・ラプラシアン</a></li>
-<li><a href="../../notes/electromagnetism/theory/greens-first-identity.html">グリーンの第一恒等式</a></li>
-<li><a href="../../notes/electromagnetism/theory/boundary-value-problems.html">境界値問題と一意性定理</a></li>
+<li><a href="../../theory/electromagnetism/maxwell-gauss-law.html">ガウスの法則</a></li>
+<li><a href="../../theory/electromagnetism/electrostatic-potential.html">静電ポテンシャル</a></li>
+<li><a href="../../theory/electromagnetism/nabla-laplacian.html">ナブラ・発散・ラプラシアン</a></li>
+<li><a href="../../theory/electromagnetism/greens-first-identity.html">グリーンの第一恒等式</a></li>
+<li><a href="../../theory/electromagnetism/boundary-value-problems.html">境界値問題と一意性定理</a></li>
 </ul>
 
 
@@ -484,544 +594,11 @@
 
  ]]></description>
   <guid>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/poisson-equation-uniqueness.html</guid>
-  <pubDate>Fri, 24 Jul 2026 08:34:43 GMT</pubDate>
-</item>
-<item>
-  <title>境界値問題と一意性定理</title>
-  <link>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/theory/boundary-value-problems.html</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<section id="微分方程式だけでは解は決まらない" class="level2" data-number="1">
-<h2 data-number="1" class="anchored" data-anchor-id="微分方程式だけでは解は決まらない"><span class="header-section-number">1</span> 微分方程式だけでは解は決まらない</h2>
-<p>簡単な例として、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cfrac%7Bd%5E2y%7D%7Bdx%5E2%7D=0%0A"></p>
-<p>を考えます。</p>
-<p>積分すると、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0Ay=ax+b%0A"></p>
-<p>です。<img src="https://latex.codecogs.com/png.latex?a,b"> は自由なので、微分方程式だけでは解は一つに決まりません。</p>
-<p>そこで、端点での値などの追加条件が必要です。偏微分方程式では、この追加条件を境界条件と呼びます。</p>
-</section>
-<section id="dirichlet-neumann" class="level2" data-number="2">
-<h2 data-number="2" class="anchored" data-anchor-id="dirichlet-neumann"><span class="header-section-number">2</span> ディリクレ境界条件</h2>
-<p>境界上で関数そのものを指定する条件です。</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cleft.%5Cphi%5Cright%7C_S=g%0A"></p>
-<p>ポアソン方程式</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2%5Cphi%0A=%0A-%5Cfrac%7B%5Crho%7D%7B%5Cvarepsilon_0%7D%0A"></p>
-<p>とディリクレ境界条件を組み合わせた問題を、ディリクレ境界値問題と呼びます。</p>
-<p>今回の問題はこの型です。</p>
-<section id="一意性" class="level3" data-number="2.1">
-<h3 data-number="2.1" class="anchored" data-anchor-id="一意性"><span class="header-section-number">2.1</span> 一意性</h3>
-<p>同じ <img src="https://latex.codecogs.com/png.latex?%5Crho"> と同じ境界値 <img src="https://latex.codecogs.com/png.latex?g"> を満たす二つの解の差 <img src="https://latex.codecogs.com/png.latex?%5Cpsi"> は、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2%5Cpsi=0,%0A%5Cqquad%0A%5Cpsi%7C_S=0%0A"></p>
-<p>を満たします。</p>
-<p>グリーンの第一恒等式から <img src="https://latex.codecogs.com/png.latex?%5Cnabla%5Cpsi=0"> となり、境界値より <img src="https://latex.codecogs.com/png.latex?%5Cpsi=0"> です。したがって解は一意です。</p>
-</section>
-</section>
-<section id="ノイマン境界条件" class="level2" data-number="3">
-<h2 data-number="3" class="anchored" data-anchor-id="ノイマン境界条件"><span class="header-section-number">3</span> ノイマン境界条件</h2>
-<p>境界の法線方向微分を指定する条件です。</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cleft.%0A%5Cfrac%7B%5Cpartial%5Cphi%7D%7B%5Cpartial%20n%7D%0A%5Cright%7C_S%0A=h%0A"></p>
-<p>ここで、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cfrac%7B%5Cpartial%5Cphi%7D%7B%5Cpartial%20n%7D%0A=%0A%5Cnabla%5Cphi%5Ccdot%5Cboldsymbol%7Bn%7D%0A"></p>
-<p>です。</p>
-<p>静電場では、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7BE%7D=-%5Cnabla%5Cphi%0A"></p>
-<p>なので、法線方向の電場成分を指定する条件に対応します。</p>
-<section id="なぜ定数の自由が残るか" class="level3" data-number="3.1">
-<h3 data-number="3.1" class="anchored" data-anchor-id="なぜ定数の自由が残るか"><span class="header-section-number">3.1</span> なぜ定数の自由が残るか</h3>
-<p><img src="https://latex.codecogs.com/png.latex?%5Cphi"> が解なら、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cphi+C%0A"></p>
-<p>も同じ法線微分を持ちます。</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cfrac%7B%5Cpartial%7D%7B%5Cpartial%20n%7D(%5Cphi+C)%0A=%0A%5Cfrac%7B%5Cpartial%5Cphi%7D%7B%5Cpartial%20n%7D%0A"></p>
-<p>したがって、ノイマン問題では一般に、解は加法定数を除いて一意です。</p>
-</section>
-</section>
-<section id="ノイマン問題の整合条件" class="level2" data-number="4">
-<h2 data-number="4" class="anchored" data-anchor-id="ノイマン問題の整合条件"><span class="header-section-number">4</span> ノイマン問題の整合条件</h2>
-<p>ポアソン方程式を領域で積分すると、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ciiint_V%5Cnabla%5E2%5Cphi%5C,dV%0A=%0A-%5Cfrac%7B1%7D%7B%5Cvarepsilon_0%7D%0A%5Ciiint_V%5Crho%5C,dV%0A"></p>
-<p>です。</p>
-<p>発散定理より、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ciint_S%5Cnabla%5Cphi%5Ccdot%20d%5Cboldsymbol%7BS%7D%0A=%0A-%5Cfrac%7BQ_%7B%5Cmathrm%7Bin%7D%7D%7D%7B%5Cvarepsilon_0%7D%0A"></p>
-<p>です。</p>
-<p>したがって、境界上で指定する法線微分は、領域内の総電荷と矛盾しない必要があります。</p>
-</section>
-<section id="存在と一意性の違い" class="level2" data-number="5">
-<h2 data-number="5" class="anchored" data-anchor-id="存在と一意性の違い"><span class="header-section-number">5</span> 存在と一意性の違い</h2>
-<section id="存在" class="level3" data-number="5.1">
-<h3 data-number="5.1" class="anchored" data-anchor-id="存在"><span class="header-section-number">5.1</span> 存在</h3>
-<p>条件を満たす解が少なくとも一つあることです。</p>
-</section>
-<section id="一意性-1" class="level3" data-number="5.2">
-<h3 data-number="5.2" class="anchored" data-anchor-id="一意性-1"><span class="header-section-number">5.2</span> 一意性</h3>
-<p>条件を満たす解が二つ以上ないことです。</p>
-<p>一意性を証明しても、解の存在までは自動的には保証されません。</p>
-<p>たとえば「条件を満たすものは高々一つ」と分かっても、「実際に一つある」とは限らないからです。</p>
-</section>
-</section>
-<section id="線形方程式で差を考える一般原理" class="level2" data-number="6">
-<h2 data-number="6" class="anchored" data-anchor-id="線形方程式で差を考える一般原理"><span class="header-section-number">6</span> 線形方程式で差を考える一般原理</h2>
-<p>線形作用素 <img src="https://latex.codecogs.com/png.latex?L"> に対し、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0AL%5Cphi=s%0A"></p>
-<p>を考えます。</p>
-<p>二つの解 <img src="https://latex.codecogs.com/png.latex?%5Cphi_1,%5Cphi_2"> が同じ右辺 <img src="https://latex.codecogs.com/png.latex?s"> を満たすなら、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0AL(%5Cphi_2-%5Cphi_1)%0A=%0AL%5Cphi_2-L%5Cphi_1%0A=s-s=0%0A"></p>
-<p>です。</p>
-<p>したがって、一意性問題は斉次方程式</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0AL%5Cpsi=0%0A"></p>
-<p>の解が境界条件のもとで <img src="https://latex.codecogs.com/png.latex?%5Cpsi=0"> だけか、という問題に帰着します。</p>
-<p>この考え方は、</p>
-<ul>
-<li>ポアソン方程式</li>
-<li>熱方程式</li>
-<li>波動方程式</li>
-<li>シュレーディンガー方程式</li>
-</ul>
-<p>など、多くの線形偏微分方程式で使われます。</p>
-</section>
-<section id="最大値原理による別証明" class="level2" data-number="7">
-<h2 data-number="7" class="anchored" data-anchor-id="最大値原理による別証明"><span class="header-section-number">7</span> 最大値原理による別証明</h2>
-<p>ラプラス方程式を満たす調和関数は、領域内部で境界値を超える最大値や最小値を取れない、という最大値原理があります。</p>
-<p><img src="https://latex.codecogs.com/png.latex?%5Cpsi"> が</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2%5Cpsi=0%0A"></p>
-<p>を満たし、境界上で</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cpsi=0%0A"></p>
-<p>なら、最大値も最小値も0です。したがって、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cpsi=0%0A"></p>
-<p>となります。</p>
-<p>これはグリーンの恒等式とは別の一意性証明です。</p>
-<div class="callout callout-style-default callout-note callout-titled" title="今回の答案では">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>今回の答案では
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>問題文でグリーンの恒等式が与えられているため、試験答案ではエネルギー積分を用いる証明を書くのが自然です。</p>
-</div>
-</div>
-<p><a href="../../../notes/electromagnetism/poisson-equation-uniqueness.html">問題解説へ戻る</a></p>
-
-
-</section>
-
- ]]></description>
-  <guid>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/theory/boundary-value-problems.html</guid>
-  <pubDate>Fri, 24 Jul 2026 08:34:43 GMT</pubDate>
-</item>
-<item>
-  <title>静電ポテンシャルと電場</title>
-  <link>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/theory/electrostatic-potential.html</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<section id="ポテンシャルを導入する理由" class="level2" data-number="1">
-<h2 data-number="1" class="anchored" data-anchor-id="ポテンシャルを導入する理由"><span class="header-section-number">1</span> ポテンシャルを導入する理由</h2>
-<p>電場 <img src="https://latex.codecogs.com/png.latex?%5Cboldsymbol%7BE%7D"> は向きと大きさを持つベクトルです。三次元では、各点で三つの成分を扱う必要があります。</p>
-<p>一方、静電ポテンシャル <img src="https://latex.codecogs.com/png.latex?%5Cphi"> は各点に一つの数を割り当てるスカラーです。</p>
-<p>静電場では、ベクトル場 <img src="https://latex.codecogs.com/png.latex?%5Cboldsymbol%7BE%7D"> を一つのスカラー関数 <img src="https://latex.codecogs.com/png.latex?%5Cphi"> から復元できます。</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboxed%7B%0A%5Cboldsymbol%7BE%7D=-%5Cnabla%5Cphi%0A%7D%0A"></p>
-</section>
-<section id="電位差と仕事" class="level2" data-number="2">
-<h2 data-number="2" class="anchored" data-anchor-id="電位差と仕事"><span class="header-section-number">2</span> 電位差と仕事</h2>
-<p>点 <img src="https://latex.codecogs.com/png.latex?A"> から点 <img src="https://latex.codecogs.com/png.latex?B"> まで単位正電荷をゆっくり運ぶとき、電位差は</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cphi(B)-%5Cphi(A)%0A=%0A-%5Cint_A%5EB%5Cboldsymbol%7BE%7D%5Ccdot%20d%5Cboldsymbol%7B%5Cell%7D%0A"></p>
-<p>で定義されます。</p>
-<p>静電場では</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Ctimes%5Cboldsymbol%7BE%7D=0%0A"></p>
-<p>なので、この積分は経路に依存せず、始点と終点だけで決まります。</p>
-</section>
-<section id="勾配の意味" class="level2" data-number="3">
-<h2 data-number="3" class="anchored" data-anchor-id="勾配の意味"><span class="header-section-number">3</span> 勾配の意味</h2>
-<p>スカラー関数 <img src="https://latex.codecogs.com/png.latex?%5Cphi(x,y,z)"> の勾配は、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Cphi%0A=%0A%5Cleft(%0A%5Cfrac%7B%5Cpartial%5Cphi%7D%7B%5Cpartial%20x%7D,%0A%5Cfrac%7B%5Cpartial%5Cphi%7D%7B%5Cpartial%20y%7D,%0A%5Cfrac%7B%5Cpartial%5Cphi%7D%7B%5Cpartial%20z%7D%0A%5Cright)%0A"></p>
-<p>です。</p>
-<p>これは、<img src="https://latex.codecogs.com/png.latex?%5Cphi"> が最も急激に増える方向を向きます。</p>
-<p>したがって、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7BE%7D=-%5Cnabla%5Cphi%0A"></p>
-<p>は、電場がポテンシャルの最も急激に減少する方向を向くことを意味します。</p>
-</section>
-<section id="一次元の例" class="level2" data-number="4">
-<h2 data-number="4" class="anchored" data-anchor-id="一次元の例"><span class="header-section-number">4</span> 一次元の例</h2>
-<p><img src="https://latex.codecogs.com/png.latex?%5Cphi(x)=ax+b"> とすると、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0AE_x%0A=%0A-%5Cfrac%7Bd%5Cphi%7D%7Bdx%7D%0A=-a%0A"></p>
-<p>です。</p>
-<p>ポテンシャルが右へ行くほど増えるなら <img src="https://latex.codecogs.com/png.latex?a%3E0"> なので、電場は左向きです。</p>
-</section>
-<section id="等電位面" class="level2" data-number="5">
-<h2 data-number="5" class="anchored" data-anchor-id="等電位面"><span class="header-section-number">5</span> 等電位面</h2>
-<p><img src="https://latex.codecogs.com/png.latex?%5Cphi"> が一定である面を等電位面と呼びます。</p>
-<p>等電位面に沿って移動すると、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0Ad%5Cphi=0%0A"></p>
-<p>です。</p>
-<p>一方、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0Ad%5Cphi%0A=%0A%5Cnabla%5Cphi%5Ccdot%20d%5Cboldsymbol%7B%5Cell%7D%0A"></p>
-<p>なので、等電位面に沿う変位は <img src="https://latex.codecogs.com/png.latex?%5Cnabla%5Cphi"> と垂直です。よって電場も等電位面に垂直です。</p>
-</section>
-<section id="ポテンシャルには基準の自由がある" class="level2" data-number="6">
-<h2 data-number="6" class="anchored" data-anchor-id="ポテンシャルには基準の自由がある"><span class="header-section-number">6</span> ポテンシャルには基準の自由がある</h2>
-<p><img src="https://latex.codecogs.com/png.latex?%5Cphi"> に定数 <img src="https://latex.codecogs.com/png.latex?C"> を加えても、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla(%5Cphi+C)=%5Cnabla%5Cphi%0A"></p>
-<p>なので、電場は変わりません。</p>
-<p>したがって、物理的に重要なのは絶対的なポテンシャルそのものではなく、主に電位差です。</p>
-<p>ただし、境界上のポテンシャルを具体的に指定するディリクレ境界条件では、その基準も固定されます。</p>
-</section>
-<section id="元の問題との関係" class="level2" data-number="7">
-<h2 data-number="7" class="anchored" data-anchor-id="元の問題との関係"><span class="header-section-number">7</span> 元の問題との関係</h2>
-<p>ガウスの法則へ</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7BE%7D=-%5Cnabla%5Cphi%0A"></p>
-<p>を代入すると、ポアソン方程式が得られます。</p>
-<p><a href="../../../notes/electromagnetism/poisson-equation-uniqueness.html#derive-poisson">問題解説へ戻る</a></p>
-
-
-</section>
-
- ]]></description>
-  <guid>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/theory/electrostatic-potential.html</guid>
-  <pubDate>Fri, 24 Jul 2026 08:34:43 GMT</pubDate>
-</item>
-<item>
-  <title>グリーンの第一恒等式</title>
-  <link>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/theory/greens-first-identity.html</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<section id="恒等式" class="level2" data-number="1">
-<h2 data-number="1" class="anchored" data-anchor-id="恒等式"><span class="header-section-number">1</span> 恒等式</h2>
-<p>十分滑らかなスカラー関数 <img src="https://latex.codecogs.com/png.latex?u,v"> に対し、グリーンの第一恒等式は</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ciiint_V%0A%5Cleft(%0Au%5Cnabla%5E2v+%5Cnabla%20u%5Ccdot%5Cnabla%20v%0A%5Cright)dV%0A=%0A%5Ciint_S%0Au%5Cnabla%20v%5Ccdot%20d%5Cboldsymbol%7BS%7D%0A"></p>
-<p>です。</p>
-<p>整理すると、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboxed%7B%0A%5Ciiint_Vu%5Cnabla%5E2v%5C,dV%0A=%0A%5Ciint_Su%5Cnabla%20v%5Ccdot%20d%5Cboldsymbol%7BS%7D%0A-%0A%5Ciiint_V%5Cnabla%20u%5Ccdot%5Cnabla%20v%5C,dV%0A%7D%0A"></p>
-<p>となります。</p>
-<p><img src="https://latex.codecogs.com/png.latex?u=v=%5Cpsi"> とすれば、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ciiint_V%5Cpsi%5Cnabla%5E2%5Cpsi%5C,dV%0A=%0A%5Ciint_S(%5Cpsi%5Cnabla%5Cpsi)%5Ccdot%20d%5Cboldsymbol%7BS%7D%0A-%0A%5Ciiint_V%7C%5Cnabla%5Cpsi%7C%5E2%5C,dV%0A"></p>
-<p>です。</p>
-</section>
-<section id="どこから出てくるか" class="level2" data-number="2">
-<h2 data-number="2" class="anchored" data-anchor-id="どこから出てくるか"><span class="header-section-number">2</span> どこから出てくるか</h2>
-<p>積の発散について、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Ccdot(u%5Cnabla%20v)%0A=%0A%5Cnabla%20u%5Ccdot%5Cnabla%20v%0A+%0Au%5Cnabla%5E2v%0A"></p>
-<p>が成立します。</p>
-<p>これは一次元の積の微分</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cfrac%7Bd%7D%7Bdx%7D%0A%5Cleft(%0Au%5Cfrac%7Bdv%7D%7Bdx%7D%0A%5Cright)%0A=%0A%5Cfrac%7Bdu%7D%7Bdx%7D%5Cfrac%7Bdv%7D%7Bdx%7D%0A+%0Au%5Cfrac%7Bd%5E2v%7D%7Bdx%5E2%7D%0A"></p>
-<p>の三次元版です。</p>
-<p>両辺を領域 <img src="https://latex.codecogs.com/png.latex?V"> で積分すると、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ciiint_V%5Cnabla%5Ccdot(u%5Cnabla%20v)%5C,dV%0A=%0A%5Ciiint_V%0A%5Cleft(%0A%5Cnabla%20u%5Ccdot%5Cnabla%20v%0A+%0Au%5Cnabla%5E2v%0A%5Cright)dV%0A"></p>
-<p>です。</p>
-<p>左辺へ発散定理を使えば、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ciint_Su%5Cnabla%20v%5Ccdot%20d%5Cboldsymbol%7BS%7D%0A=%0A%5Ciiint_V%0A%5Cleft(%0A%5Cnabla%20u%5Ccdot%5Cnabla%20v%0A+%0Au%5Cnabla%5E2v%0A%5Cright)dV%0A"></p>
-<p>となり、グリーンの第一恒等式が得られます。</p>
-</section>
-<section id="一次元の部分積分との対応" class="level2" data-number="3">
-<h2 data-number="3" class="anchored" data-anchor-id="一次元の部分積分との対応"><span class="header-section-number">3</span> 一次元の部分積分との対応</h2>
-<p>一次元の部分積分は、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cint_a%5Ebu%5C,v''%5C,dx%0A=%0A%5Cleft%5Buv'%5Cright%5D_a%5Eb%0A-%0A%5Cint_a%5Ebu'v'%5C,dx%0A"></p>
-<p>です。</p>
-<p>対応は次のとおりです。</p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>一次元</th>
-<th>三次元</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>区間 <img src="https://latex.codecogs.com/png.latex?%5Ba,b%5D"></td>
-<td>領域 <img src="https://latex.codecogs.com/png.latex?V"></td>
-</tr>
-<tr class="even">
-<td>端点 <img src="https://latex.codecogs.com/png.latex?a,b"></td>
-<td>境界面 <img src="https://latex.codecogs.com/png.latex?S"></td>
-</tr>
-<tr class="odd">
-<td><img src="https://latex.codecogs.com/png.latex?v'"></td>
-<td><img src="https://latex.codecogs.com/png.latex?%5Cnabla%20v"></td>
-</tr>
-<tr class="even">
-<td><img src="https://latex.codecogs.com/png.latex?v''"></td>
-<td><img src="https://latex.codecogs.com/png.latex?%5Cnabla%5E2v"></td>
-</tr>
-<tr class="odd">
-<td>端点項 <img src="https://latex.codecogs.com/png.latex?%5Buv'%5D_a%5Eb"></td>
-<td>表面積分</td>
-</tr>
-</tbody>
-</table>
-<p>したがって、グリーンの第一恒等式は「多次元の部分積分」と考えられます。</p>
-</section>
-<section id="一意性証明で何をしているか" class="level2" data-number="4">
-<h2 data-number="4" class="anchored" data-anchor-id="一意性証明で何をしているか"><span class="header-section-number">4</span> 一意性証明で何をしているか</h2>
-<p>一意性証明では、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2%5Cpsi=0%0A"></p>
-<p>かつ</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cpsi%7C_S=0%0A"></p>
-<p>です。</p>
-<p>このため、</p>
-<ul>
-<li>体積積分 <img src="https://latex.codecogs.com/png.latex?%5Cint%5Cpsi%5Cnabla%5E2%5Cpsi"> は0</li>
-<li>境界積分 <img src="https://latex.codecogs.com/png.latex?%5Cint_S%5Cpsi%5Cnabla%5Cpsi%5Ccdot%20d%5Cboldsymbol%7BS%7D"> も0</li>
-</ul>
-<p>となり、残るのは</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ciiint_V%7C%5Cnabla%5Cpsi%7C%5E2%5C,dV=0%0A"></p>
-<p>です。</p>
-<p>これは「関数の変化の大きさ」が領域全体で0であることを表します。したがって、<img src="https://latex.codecogs.com/png.latex?%5Cpsi"> は変化せず、定数になります。</p>
-</section>
-<section id="エネルギーとの関係" class="level2" data-number="5">
-<h2 data-number="5" class="anchored" data-anchor-id="エネルギーとの関係"><span class="header-section-number">5</span> エネルギーとの関係</h2>
-<p>静電場では、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7BE%7D=-%5Cnabla%5Cphi%0A"></p>
-<p>なので、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%7C%5Cnabla%5Cphi%7C%5E2=%7C%5Cboldsymbol%7BE%7D%7C%5E2%0A"></p>
-<p>です。</p>
-<p>電場のエネルギー密度は</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0Au_E=%5Cfrac%7B%5Cvarepsilon_0%7D%7B2%7D%7C%5Cboldsymbol%7BE%7D%7C%5E2%0A"></p>
-<p>です。</p>
-<p>したがって、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ciiint_V%7C%5Cnabla%5Cpsi%7C%5E2%5C,dV%0A"></p>
-<p>は、差のポテンシャルが作る仮想的な電場のエネルギーに対応します。これが0なら、その電場は存在せず、二つの解は同じであると理解できます。</p>
-<p><a href="../../../notes/electromagnetism/poisson-equation-uniqueness.html#green-step">問題解説へ戻る</a></p>
-
-
-</section>
-
- ]]></description>
-  <guid>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/theory/greens-first-identity.html</guid>
-  <pubDate>Fri, 24 Jul 2026 08:34:43 GMT</pubDate>
-</item>
-<item>
-  <title>ガウスの法則とマクスウェル方程式</title>
-  <link>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/theory/maxwell-gauss-law.html</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<section id="ガウスの法則とは" class="level2" data-number="1">
-<h2 data-number="1" class="anchored" data-anchor-id="ガウスの法則とは"><span class="header-section-number">1</span> ガウスの法則とは</h2>
-<p>ガウスの法則は、電荷が電場の源であることを表す法則です。</p>
-<p>積分形では、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ciint_S%5Cboldsymbol%7BE%7D%5Ccdot%20d%5Cboldsymbol%7BS%7D%0A=%0A%5Cfrac%7BQ_%7B%5Cmathrm%7Bin%7D%7D%7D%7B%5Cvarepsilon_0%7D%0A"></p>
-<p>と書きます。</p>
-<p>左辺は閉曲面 <img src="https://latex.codecogs.com/png.latex?S"> を外向きに通り抜ける電場の総量、右辺はその曲面の内部にある全電荷です。</p>
-</section>
-<section id="電束の意味" class="level2" data-number="2">
-<h2 data-number="2" class="anchored" data-anchor-id="電束の意味"><span class="header-section-number">2</span> 電束の意味</h2>
-<p>面積ベクトル <img src="https://latex.codecogs.com/png.latex?d%5Cboldsymbol%7BS%7D"> は、面に垂直で外向きの微小ベクトルです。</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7BE%7D%5Ccdot%20d%5Cboldsymbol%7BS%7D%0A"></p>
-<p>は、電場のうち面を垂直に貫く成分を数えます。</p>
-<ul>
-<li>電場が外向きなら正</li>
-<li>電場が内向きなら負</li>
-<li>電場が面に平行なら0</li>
-</ul>
-</section>
-<section id="微分形" class="level2" data-number="3">
-<h2 data-number="3" class="anchored" data-anchor-id="微分形"><span class="header-section-number">3</span> 微分形</h2>
-<p>電荷が連続的に分布しているとき、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0AQ_%7B%5Cmathrm%7Bin%7D%7D%0A=%0A%5Ciiint_V%5Crho%5C,dV%0A"></p>
-<p>です。</p>
-<p>また、発散定理より、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ciint_S%5Cboldsymbol%7BE%7D%5Ccdot%20d%5Cboldsymbol%7BS%7D%0A=%0A%5Ciiint_V%5Cnabla%5Ccdot%5Cboldsymbol%7BE%7D%5C,dV%0A"></p>
-<p>です。</p>
-<p>したがって、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ciiint_V%5Cnabla%5Ccdot%5Cboldsymbol%7BE%7D%5C,dV%0A=%0A%5Ciiint_V%5Cfrac%7B%5Crho%7D%7B%5Cvarepsilon_0%7D%5C,dV%0A"></p>
-<p>となります。</p>
-<p>任意の領域 <img src="https://latex.codecogs.com/png.latex?V"> で成立するため、被積分関数が等しく、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboxed%7B%0A%5Cnabla%5Ccdot%5Cboldsymbol%7BE%7D%0A=%0A%5Cfrac%7B%5Crho%7D%7B%5Cvarepsilon_0%7D%0A%7D%0A"></p>
-<p>を得ます。これがガウスの法則の微分形です。</p>
-</section>
-<section id="直感的な意味" class="level2" data-number="4">
-<h2 data-number="4" class="anchored" data-anchor-id="直感的な意味"><span class="header-section-number">4</span> 直感的な意味</h2>
-<p>発散</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Ccdot%5Cboldsymbol%7BE%7D%0A"></p>
-<p>は、一点の近くから電場がどれだけ湧き出しているかを表します。</p>
-<ul>
-<li>正電荷の近く：電場が外向きに出るので正</li>
-<li>負電荷の近く：電場が内向きに入るので負</li>
-<li>電荷のない場所：正味の湧き出しがないので0</li>
-</ul>
-</section>
-<section id="マクスウェル方程式の中での位置" class="level2" data-number="5">
-<h2 data-number="5" class="anchored" data-anchor-id="マクスウェル方程式の中での位置"><span class="header-section-number">5</span> マクスウェル方程式の中での位置</h2>
-<p>真空中のマクスウェル方程式は、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Ccdot%5Cboldsymbol%7BE%7D%0A=%0A%5Cfrac%7B%5Crho%7D%7B%5Cvarepsilon_0%7D,%0A"></p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Ccdot%5Cboldsymbol%7BB%7D=0,%0A"></p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Ctimes%5Cboldsymbol%7BE%7D%0A=%0A-%5Cfrac%7B%5Cpartial%5Cboldsymbol%7BB%7D%7D%7B%5Cpartial%20t%7D,%0A"></p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Ctimes%5Cboldsymbol%7BB%7D%0A=%0A%5Cmu_0%5Cboldsymbol%7BJ%7D%0A+%0A%5Cmu_0%5Cvarepsilon_0%0A%5Cfrac%7B%5Cpartial%5Cboldsymbol%7BE%7D%7D%7B%5Cpartial%20t%7D%0A"></p>
-<p>です。</p>
-<p>静電場では時間変化がないため、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cfrac%7B%5Cpartial%5Cboldsymbol%7BB%7D%7D%7B%5Cpartial%20t%7D=0%0A"></p>
-<p>となり、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Ctimes%5Cboldsymbol%7BE%7D=0%0A"></p>
-<p>です。この性質によって静電ポテンシャルを導入できます。</p>
-<p><a href="../../../notes/electromagnetism/theory/electrostatic-potential.html">静電ポテンシャルの解説へ</a></p>
-</section>
-<section id="元の問題との関係" class="level2" data-number="6">
-<h2 data-number="6" class="anchored" data-anchor-id="元の問題との関係"><span class="header-section-number">6</span> 元の問題との関係</h2>
-<p>ポアソン方程式の導出では、微分形</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Ccdot%5Cboldsymbol%7BE%7D%0A=%0A%5Cfrac%7B%5Crho%7D%7B%5Cvarepsilon_0%7D%0A"></p>
-<p>に</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7BE%7D=-%5Cnabla%5Cphi%0A"></p>
-<p>を代入します。</p>
-<p><a href="../../../notes/electromagnetism/poisson-equation-uniqueness.html#derive-poisson">問題解説へ戻る</a></p>
-
-
-</section>
-
- ]]></description>
-  <guid>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/theory/maxwell-gauss-law.html</guid>
-  <pubDate>Fri, 24 Jul 2026 08:34:43 GMT</pubDate>
-</item>
-<item>
-  <title>ナブラ・発散・ラプラシアン</title>
-  <link>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/theory/nabla-laplacian.html</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<section id="ナブラとは" class="level2" data-number="1">
-<h2 data-number="1" class="anchored" data-anchor-id="ナブラとは"><span class="header-section-number">1</span> ナブラとは</h2>
-<p>直交座標では、ナブラを形式的に</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%0A=%0A%5Cleft(%0A%5Cfrac%7B%5Cpartial%7D%7B%5Cpartial%20x%7D,%0A%5Cfrac%7B%5Cpartial%7D%7B%5Cpartial%20y%7D,%0A%5Cfrac%7B%5Cpartial%7D%7B%5Cpartial%20z%7D%0A%5Cright)%0A"></p>
-<p>と書きます。</p>
-<p>ナブラは単独で一つの物理量を表すというより、後ろに置く関数やベクトル場によって役割が変わる微分演算子です。</p>
-</section>
-<section id="勾配nablaphi" class="level2" data-number="2">
-<h2 data-number="2" class="anchored" data-anchor-id="勾配nablaphi"><span class="header-section-number">2</span> 勾配：<img src="https://latex.codecogs.com/png.latex?%5Cnabla%5Cphi"></h2>
-<p>スカラー関数 <img src="https://latex.codecogs.com/png.latex?%5Cphi"> にナブラを作用させると、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Cphi%0A=%0A%5Cleft(%0A%5Cfrac%7B%5Cpartial%5Cphi%7D%7B%5Cpartial%20x%7D,%0A%5Cfrac%7B%5Cpartial%5Cphi%7D%7B%5Cpartial%20y%7D,%0A%5Cfrac%7B%5Cpartial%5Cphi%7D%7B%5Cpartial%20z%7D%0A%5Cright)%0A"></p>
-<p>となります。</p>
-<p>結果はベクトルです。これは <img src="https://latex.codecogs.com/png.latex?%5Cphi"> が最も急に増える方向と、その増加率を表します。</p>
-<div class="cell" data-layout-align="default">
-<div class="cell-output-display">
-<div>
-<p></p><figure class="figure"><p></p>
-<div>
-<pre class="mermaid mermaid-js">flowchart LR
-  A[スカラー φ] --&gt;|勾配 grad| B[ベクトル ∇φ]
-</pre>
-</div>
-<p></p></figure><p></p>
-</div>
-</div>
-</div>
-</section>
-<section id="発散nablacdotboldsymbola" class="level2" data-number="3">
-<h2 data-number="3" class="anchored" data-anchor-id="発散nablacdotboldsymbola"><span class="header-section-number">3</span> 発散：<img src="https://latex.codecogs.com/png.latex?%5Cnabla%5Ccdot%5Cboldsymbol%7BA%7D"></h2>
-<p>ベクトル場</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7BA%7D=(A_x,A_y,A_z)%0A"></p>
-<p>に対し、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Ccdot%5Cboldsymbol%7BA%7D%0A=%0A%5Cfrac%7B%5Cpartial%20A_x%7D%7B%5Cpartial%20x%7D%0A+%0A%5Cfrac%7B%5Cpartial%20A_y%7D%7B%5Cpartial%20y%7D%0A+%0A%5Cfrac%7B%5Cpartial%20A_z%7D%7B%5Cpartial%20z%7D%0A"></p>
-<p>です。</p>
-<p>結果はスカラーです。発散は、その点からベクトル場がどれだけ湧き出しているかを表します。</p>
-<div class="cell" data-layout-align="default">
-<div class="cell-output-display">
-<div>
-<p></p><figure class="figure"><p></p>
-<div>
-<pre class="mermaid mermaid-js">flowchart LR
-  A[ベクトル A] --&gt;|発散 div| B[スカラー ∇·A]
-</pre>
-</div>
-<p></p></figure><p></p>
-</div>
-</div>
-</div>
-</section>
-<section id="ラプラシアンnabla2phi" class="level2" data-number="4">
-<h2 data-number="4" class="anchored" data-anchor-id="ラプラシアンnabla2phi"><span class="header-section-number">4</span> ラプラシアン：<img src="https://latex.codecogs.com/png.latex?%5Cnabla%5E2%5Cphi"></h2>
-<p>スカラー関数に勾配を作用させるとベクトル <img src="https://latex.codecogs.com/png.latex?%5Cnabla%5Cphi"> が得られます。そのベクトルの発散を取ると、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Ccdot(%5Cnabla%5Cphi)%0A"></p>
-<p>となります。</p>
-<p>これを</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2%5Cphi%0A"></p>
-<p>と書き、ラプラシアンと呼びます。</p>
-<p>直交座標では、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboxed%7B%0A%5Cnabla%5E2%5Cphi%0A=%0A%5Cfrac%7B%5Cpartial%5E2%5Cphi%7D%7B%5Cpartial%20x%5E2%7D%0A+%0A%5Cfrac%7B%5Cpartial%5E2%5Cphi%7D%7B%5Cpartial%20y%5E2%7D%0A+%0A%5Cfrac%7B%5Cpartial%5E2%5Cphi%7D%7B%5Cpartial%20z%5E2%7D%0A%7D%0A"></p>
-<p>です。</p>
-<div class="cell" data-layout-align="default">
-<div class="cell-output-display">
-<div>
-<p></p><figure class="figure"><p></p>
-<div>
-<pre class="mermaid mermaid-js">flowchart LR
-  A[スカラー φ] --&gt;|勾配| B[ベクトル ∇φ]
-  B --&gt;|発散| C[スカラー ∇²φ]
-</pre>
-</div>
-<p></p></figure><p></p>
-</div>
-</div>
-</div>
-</section>
-<section id="一次元での意味" class="level2" data-number="5">
-<h2 data-number="5" class="anchored" data-anchor-id="一次元での意味"><span class="header-section-number">5</span> 一次元での意味</h2>
-<p>一次元では、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2%5Cphi%0A%5Clongrightarrow%0A%5Cfrac%7Bd%5E2%5Cphi%7D%7Bdx%5E2%7D%0A"></p>
-<p>です。</p>
-<p>二階微分はグラフの曲がり方を表します。</p>
-<ul>
-<li><img src="https://latex.codecogs.com/png.latex?%5Cphi''%3E0">：下に凸</li>
-<li><img src="https://latex.codecogs.com/png.latex?%5Cphi''%3C0">：上に凸</li>
-<li><img src="https://latex.codecogs.com/png.latex?%5Cphi''=0">：直線</li>
-</ul>
-<p>ポアソン方程式</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cphi''(x)%0A=%0A-%5Cfrac%7B%5Crho(x)%7D%7B%5Cvarepsilon_0%7D%0A"></p>
-<p>は、電荷密度がポテンシャルの曲がり方を決めることを表します。</p>
-</section>
-<section id="例" class="level2" data-number="6">
-<h2 data-number="6" class="anchored" data-anchor-id="例"><span class="header-section-number">6</span> 例</h2>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cphi=x%5E2+y%5E2+z%5E2%0A"></p>
-<p>なら、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cfrac%7B%5Cpartial%5E2%5Cphi%7D%7B%5Cpartial%20x%5E2%7D=2,%0A%5Cqquad%0A%5Cfrac%7B%5Cpartial%5E2%5Cphi%7D%7B%5Cpartial%20y%5E2%7D=2,%0A%5Cqquad%0A%5Cfrac%7B%5Cpartial%5E2%5Cphi%7D%7B%5Cpartial%20z%5E2%7D=2%0A"></p>
-<p>なので、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2%5Cphi=6%0A"></p>
-<p>です。</p>
-<p>一方、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cphi=x%5E2-y%5E2%0A"></p>
-<p>なら、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2%5Cphi=2-2=0%0A"></p>
-<p>です。この関数はラプラス方程式を満たします。</p>
-</section>
-<section id="線形性" class="level2" data-number="7">
-<h2 data-number="7" class="anchored" data-anchor-id="線形性"><span class="header-section-number">7</span> 線形性</h2>
-<p>ラプラシアンには、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2(a%5Cphi+b%5Cchi)%0A=%0Aa%5Cnabla%5E2%5Cphi+b%5Cnabla%5E2%5Cchi%0A"></p>
-<p>という線形性があります。</p>
-<p>特に、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2(%5Cphi_2-%5Cphi_1)%0A=%0A%5Cnabla%5E2%5Cphi_2-%5Cnabla%5E2%5Cphi_1%0A"></p>
-<p>です。</p>
-<p>この性質が、一意性の証明で二つの解の差を考える根拠です。</p>
-<p><a href="../../../notes/electromagnetism/poisson-equation-uniqueness.html#difference-step">問題解説へ戻る</a></p>
-
-
-</section>
-
- ]]></description>
-  <guid>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/theory/nabla-laplacian.html</guid>
-  <pubDate>Fri, 24 Jul 2026 08:34:44 GMT</pubDate>
+  <pubDate>Fri, 24 Jul 2026 08:58:44 GMT</pubDate>
 </item>
 <item>
   <title>線形代数</title>
-  <link>https://RinMC6226.github.io/zR1N-note/notes/linear-algebra/quarto_linear_algebra_exercise1/</link>
+  <link>https://RinMC6226.github.io/zR1N-note/notes/linear-algebra/</link>
   <description><![CDATA[ 
 
 
@@ -1069,11 +646,11 @@
 <section id="ページ一覧" class="level2">
 <h2 class="anchored" data-anchor-id="ページ一覧">ページ一覧</h2>
 <ol type="1">
-<li><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html">数学基礎理論演習１</a></li>
-<li><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/theory/vector-spaces.html">ベクトル空間の定義と判定</a></li>
-<li><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/theory/subspaces-and-spans.html">部分空間と生成系</a></li>
-<li><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/theory/polynomial-spaces.html">多項式空間</a></li>
-<li><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/theory/sums-and-direct-sums.html">部分空間の和と直和</a></li>
+<li><a href="../../notes/linear-algebra/math-foundations-exercise-1.html">数学基礎理論演習１</a></li>
+<li><a href="../../theory/linear-algebra/vector-spaces.html">ベクトル空間の定義と判定</a></li>
+<li><a href="../../theory/linear-algebra/subspaces-and-spans.html">部分空間と生成系</a></li>
+<li><a href="../../theory/linear-algebra/polynomial-spaces.html">多項式空間</a></li>
+<li><a href="../../theory/linear-algebra/sums-and-direct-sums.html">部分空間の和と直和</a></li>
 </ol>
 </section>
 <section id="到達目標" class="level2">
@@ -1091,12 +668,12 @@
 </section>
 
  ]]></description>
-  <guid>https://RinMC6226.github.io/zR1N-note/notes/linear-algebra/quarto_linear_algebra_exercise1/</guid>
-  <pubDate>Fri, 24 Jul 2026 08:34:44 GMT</pubDate>
+  <guid>https://RinMC6226.github.io/zR1N-note/notes/linear-algebra/</guid>
+  <pubDate>Fri, 24 Jul 2026 08:58:44 GMT</pubDate>
 </item>
 <item>
   <title>数学基礎理論演習１</title>
-  <link>https://RinMC6226.github.io/zR1N-note/notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html</link>
+  <link>https://RinMC6226.github.io/zR1N-note/notes/linear-algebra/math-foundations-exercise-1.html</link>
   <description><![CDATA[ 
 
 
@@ -1127,10 +704,10 @@
 </div>
 <p>詳しい理論は次のページにあります。</p>
 <ul>
-<li><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/theory/vector-spaces.html">ベクトル空間の定義と判定</a></li>
-<li><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/theory/subspaces-and-spans.html">部分空間と生成系</a></li>
-<li><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/theory/polynomial-spaces.html">多項式空間</a></li>
-<li><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/theory/sums-and-direct-sums.html">部分空間の和と直和</a></li>
+<li><a href="../../theory/linear-algebra/vector-spaces.html">ベクトル空間の定義と判定</a></li>
+<li><a href="../../theory/linear-algebra/subspaces-and-spans.html">部分空間と生成系</a></li>
+<li><a href="../../theory/linear-algebra/polynomial-spaces.html">多項式空間</a></li>
+<li><a href="../../theory/linear-algebra/sums-and-direct-sums.html">部分空間の和と直和</a></li>
 </ul>
 </section>
 <section id="ベクトル空間か" class="level1" data-number="1">
@@ -1156,7 +733,7 @@
 <p><img src="https://latex.codecogs.com/png.latex?%0A%5Cmathbb%7BC%7D%0A=%0A%5Coperatorname%7Bspan%7D_%7B%5Cmathbb%7BR%7D%7D%5C%7B1,i%5C%7D%0A"></p>
 <p>です。</p>
 <p>したがって、<img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BC%7D"> は <img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BR%7D"> 上の二次元ベクトル空間です。</p>
-<p><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/theory/vector-spaces.html#mathbbr-上の-mathbbc">スカラー体と次元の説明</a></p>
+<p><a href="../../theory/linear-algebra/vector-spaces.html#mathbbr-上の-mathbbc">スカラー体と次元の説明</a></p>
 <hr>
 </section>
 </section>
@@ -1244,7 +821,7 @@
 <p>さらに、この二本は一次独立なので基底でもあり、</p>
 <p><img src="https://latex.codecogs.com/png.latex?%0A%5Cdim%20W=2%0A"></p>
 <p>です。</p>
-<p><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/theory/subspaces-and-spans.html#パラメータ表示から生成系を求める">パラメータ表示と生成系</a></p>
+<p><a href="../../theory/linear-algebra/subspaces-and-spans.html#パラメータ表示から生成系を求める">パラメータ表示と生成系</a></p>
 <hr>
 </section>
 <section id="section-2" class="level2" data-number="2.3">
@@ -1284,7 +861,7 @@
 <p>これらは一次独立なので基底でもあり、</p>
 <p><img src="https://latex.codecogs.com/png.latex?%0A%5Cdim%20W=3%0A"></p>
 <p>です。</p>
-<p><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/theory/polynomial-spaces.html#条件-f10">多項式空間の詳しい説明</a></p>
+<p><a href="../../theory/linear-algebra/polynomial-spaces.html#条件-f10">多項式空間の詳しい説明</a></p>
 <hr>
 </section>
 </section>
@@ -1354,7 +931,7 @@
 <p><img src="https://latex.codecogs.com/png.latex?W_1%5Csubset%20W_2"> または <img src="https://latex.codecogs.com/png.latex?W_2%5Csubset%20W_1"> なら、和集合は大きい方の部分空間に等しいので、部分空間になります。</p>
 </div>
 </div>
-<p><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/theory/sums-and-direct-sums.html#和集合との違い">和集合と部分空間の和</a></p>
+<p><a href="../../theory/linear-algebra/sums-and-direct-sums.html#和集合との違い">和集合と部分空間の和</a></p>
 <hr>
 </section>
 </section>
@@ -1394,7 +971,7 @@
 <p>必要なのは、例えば</p>
 <p><img src="https://latex.codecogs.com/png.latex?%0AW_1%5Ccap(W_2+W_3)=%5C%7B%5Cboldsymbol%7B0%7D%5C%7D%0A"></p>
 <p>のような、より強い条件です。</p>
-<p><a href="../../../notes/linear-algebra/quarto_linear_algebra_exercise1/theory/sums-and-direct-sums.html#三つの部分空間の直和">三つの部分空間の直和</a></p>
+<p><a href="../../theory/linear-algebra/sums-and-direct-sums.html#三つの部分空間の直和">三つの部分空間の直和</a></p>
 <hr>
 </section>
 </section>
@@ -1552,335 +1129,8 @@
 </section>
 
  ]]></description>
-  <guid>https://RinMC6226.github.io/zR1N-note/notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html</guid>
-  <pubDate>Fri, 24 Jul 2026 08:34:44 GMT</pubDate>
-</item>
-<item>
-  <title>多項式空間</title>
-  <link>https://RinMC6226.github.io/zR1N-note/notes/linear-algebra/quarto_linear_algebra_exercise1/theory/polynomial-spaces.html</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<section id="mathbbrx_nとは" class="level2" data-number="1">
-<h2 data-number="1" class="anchored" data-anchor-id="mathbbrx_nとは"><span class="header-section-number">1</span> <img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BR%7D%5Bx%5D_n">とは</h2>
-<p><img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BR%7D%5Bx%5D_n"> は、次数が <img src="https://latex.codecogs.com/png.latex?n"> 以下の実係数多項式全体です。</p>
-<p>例えば、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cmathbb%7BR%7D%5Bx%5D_3%0A=%0A%5C%7Ba+bx+cx%5E2+dx%5E3%5Cmid%20a,b,c,d%5Cin%5Cmathbb%7BR%7D%5C%7D%0A"></p>
-<p>です。</p>
-<p>標準基底は</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5C%7B1,x,x%5E2,x%5E3%5C%7D%0A"></p>
-<p>なので、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cdim%5Cmathbb%7BR%7D%5Bx%5D_3=4%0A"></p>
-<p>です。</p>
-</section>
-<section id="条件-f10" class="level2" data-number="2">
-<h2 data-number="2" class="anchored" data-anchor-id="条件-f10"><span class="header-section-number">2</span> 条件 <img src="https://latex.codecogs.com/png.latex?f(1)=0"></h2>
-<p>因数定理より、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0Af(1)=0%0A"></p>
-<p>であることと、<img src="https://latex.codecogs.com/png.latex?f(x)"> が <img src="https://latex.codecogs.com/png.latex?x-1"> で割り切れることは同値です。</p>
-<p><img src="https://latex.codecogs.com/png.latex?f%5Cin%5Cmathbb%7BR%7D%5Bx%5D_3"> なら、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0Af(x)=(x-1)(a+bx+cx%5E2)%0A"></p>
-<p>と書けます。</p>
-<p>したがって、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0AW%0A=%0A%5Coperatorname%7Bspan%7D%0A%5C%7Bx-1,%5C%20x(x-1),%5C%20x%5E2(x-1)%5C%7D%0A"></p>
-<p>です。</p>
-<p>展開すると、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0AW%0A=%0A%5Coperatorname%7Bspan%7D%0A%5C%7Bx-1,%5C%20x%5E2-x,%5C%20x%5E3-x%5E2%5C%7D%0A"></p>
-<p>です。</p>
-</section>
-<section id="条件fx-f0がx2で割り切れる" class="level2" data-number="3">
-<h2 data-number="3" class="anchored" data-anchor-id="条件fx-f0がx2で割り切れる"><span class="header-section-number">3</span> 条件「<img src="https://latex.codecogs.com/png.latex?f(x)-f(0)">が<img src="https://latex.codecogs.com/png.latex?x%5E2">で割り切れる」</h2>
-<p>一般に、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0Af(x)%0A=%0Aa_0+a_1x+a_2x%5E2+a_3x%5E3+a_4x%5E4%0A"></p>
-<p>と書けます。</p>
-<p>このとき、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0Af(0)=a_0%0A"></p>
-<p>なので、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0Af(x)-f(0)%0A=%0Aa_1x+a_2x%5E2+a_3x%5E3+a_4x%5E4%0A"></p>
-<p>です。</p>
-<p>これが <img src="https://latex.codecogs.com/png.latex?x%5E2"> で割り切れるためには、一次の項が消えればよいので、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0Aa_1=0%0A"></p>
-<p>です。</p>
-<p>したがって、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0Af(x)%0A=%0Aa_0+a_2x%5E2+a_3x%5E3+a_4x%5E4%0A"></p>
-<p>であり、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0AW%0A=%0A%5Coperatorname%7Bspan%7D%0A%5C%7B1,x%5E2,x%5E3,x%5E4%5C%7D%0A"></p>
-<p>です。</p>
-</section>
-<section id="線形写像の核として見る" class="level2" data-number="4">
-<h2 data-number="4" class="anchored" data-anchor-id="線形写像の核として見る"><span class="header-section-number">4</span> 線形写像の核として見る</h2>
-<p>写像</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0AT:%5Cmathbb%7BR%7D%5Bx%5D_3%5Cto%5Cmathbb%7BR%7D,%0A%5Cqquad%0AT(f)=f(1)%0A"></p>
-<p>は線形写像です。</p>
-<p>条件 <img src="https://latex.codecogs.com/png.latex?f(1)=0"> を満たす多項式全体は、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cker%20T%0A"></p>
-<p>です。</p>
-<p>線形写像の核は必ず部分空間なので、この見方でも部分空間であることが分かります。</p>
-<p><a href="../../../../notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html">演習ページへ戻る</a></p>
-
-
-</section>
-
- ]]></description>
-  <guid>https://RinMC6226.github.io/zR1N-note/notes/linear-algebra/quarto_linear_algebra_exercise1/theory/polynomial-spaces.html</guid>
-  <pubDate>Fri, 24 Jul 2026 08:34:44 GMT</pubDate>
-</item>
-<item>
-  <title>部分空間と生成系</title>
-  <link>https://RinMC6226.github.io/zR1N-note/notes/linear-algebra/quarto_linear_algebra_exercise1/theory/subspaces-and-spans.html</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<section id="部分空間の三条件" class="level2" data-number="1">
-<h2 data-number="1" class="anchored" data-anchor-id="部分空間の三条件"><span class="header-section-number">1</span> 部分空間の三条件</h2>
-<p><img src="https://latex.codecogs.com/png.latex?V"> をベクトル空間、<img src="https://latex.codecogs.com/png.latex?W%5Csubset%20V"> とします。</p>
-<p><img src="https://latex.codecogs.com/png.latex?W"> が <img src="https://latex.codecogs.com/png.latex?V"> の部分空間であるためには、次の三条件が必要です。</p>
-<ol type="1">
-<li><img src="https://latex.codecogs.com/png.latex?%5Cboldsymbol%7B0%7D%5Cin%20W"></li>
-<li><img src="https://latex.codecogs.com/png.latex?%5Cboldsymbol%7Bu%7D,%5Cboldsymbol%7Bv%7D%5Cin%20W"> なら <img src="https://latex.codecogs.com/png.latex?%5Cboldsymbol%7Bu%7D+%5Cboldsymbol%7Bv%7D%5Cin%20W"></li>
-<li><img src="https://latex.codecogs.com/png.latex?%5Cboldsymbol%7Bu%7D%5Cin%20W">, <img src="https://latex.codecogs.com/png.latex?c%5Cin%20K"> なら <img src="https://latex.codecogs.com/png.latex?c%5Cboldsymbol%7Bu%7D%5Cin%20W"></li>
-</ol>
-<p>二つ目と三つ目をまとめて、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7Bu%7D,%5Cboldsymbol%7Bv%7D%5Cin%20W,%5Cquad%0Aa,b%5Cin%20K%0A%5CLongrightarrow%0Aa%5Cboldsymbol%7Bu%7D+b%5Cboldsymbol%7Bv%7D%5Cin%20W%0A"></p>
-<p>と確認しても構いません。</p>
-</section>
-<section id="部分空間でないことを示すには" class="level2" data-number="2">
-<h2 data-number="2" class="anchored" data-anchor-id="部分空間でないことを示すには"><span class="header-section-number">2</span> 部分空間でないことを示すには</h2>
-<p>三条件のうち、一つでも破れる反例を挙げれば十分です。</p>
-<p>例えば、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0AW=%5C%7B(x,y)%5Cin%5Cmathbb%7BR%7D%5E2%5Cmid%20xy=0%5C%7D%0A"></p>
-<p>では、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A(1,0)%5Cin%20W,%5Cqquad%20(0,1)%5Cin%20W%0A"></p>
-<p>ですが、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A(1,0)+(0,1)=(1,1)%5Cnotin%20W%0A"></p>
-<p>です。</p>
-<p>したがって、<img src="https://latex.codecogs.com/png.latex?W"> は部分空間ではありません。</p>
-</section>
-<section id="一次結合" class="level2" data-number="3">
-<h2 data-number="3" class="anchored" data-anchor-id="一次結合"><span class="header-section-number">3</span> 一次結合</h2>
-<p>ベクトル <img src="https://latex.codecogs.com/png.latex?%5Cboldsymbol%7Bv%7D_1,%5Cdots,%5Cboldsymbol%7Bv%7D_k"> に対し、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0Aa_1%5Cboldsymbol%7Bv%7D_1+%5Ccdots+a_k%5Cboldsymbol%7Bv%7D_k%0A"></p>
-<p>を一次結合と呼びます。</p>
-</section>
-<section id="生成される部分空間" class="level2" data-number="4">
-<h2 data-number="4" class="anchored" data-anchor-id="生成される部分空間"><span class="header-section-number">4</span> 生成される部分空間</h2>
-<p>すべての一次結合の集合を</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Coperatorname%7Bspan%7D%0A%5C%7B%5Cboldsymbol%7Bv%7D_1,%5Cdots,%5Cboldsymbol%7Bv%7D_k%5C%7D%0A"></p>
-<p>と書きます。</p>
-<p>この集合は必ず部分空間です。</p>
-</section>
-<section id="パラメータ表示から生成系を求める" class="level2" data-number="5">
-<h2 data-number="5" class="anchored" data-anchor-id="パラメータ表示から生成系を求める"><span class="header-section-number">5</span> パラメータ表示から生成系を求める</h2>
-<p>例えば、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cbegin%7Bbmatrix%7D%0A5x%5C%5C%0A2y%5C%5C%0A-x+3y%0A%5Cend%7Bbmatrix%7D%0A"></p>
-<p>は、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0Ax%0A%5Cbegin%7Bbmatrix%7D%0A5%5C%5C%0A0%5C%5C%0A-1%0A%5Cend%7Bbmatrix%7D%0A+%0Ay%0A%5Cbegin%7Bbmatrix%7D%0A0%5C%5C%0A2%5C%5C%0A3%0A%5Cend%7Bbmatrix%7D%0A"></p>
-<p>と書けます。</p>
-<p>したがって、この集合は</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Coperatorname%7Bspan%7D%0A%5Cleft%5C%7B%0A%5Cbegin%7Bbmatrix%7D%0A5%5C%5C0%5C%5C-1%0A%5Cend%7Bbmatrix%7D,%0A%5Cbegin%7Bbmatrix%7D%0A0%5C%5C2%5C%5C3%0A%5Cend%7Bbmatrix%7D%0A%5Cright%5C%7D%0A"></p>
-<p>です。</p>
-</section>
-<section id="生成系と基底" class="level2" data-number="6">
-<h2 data-number="6" class="anchored" data-anchor-id="生成系と基底"><span class="header-section-number">6</span> 生成系と基底</h2>
-<p>生成系は空間全体を表せればよく、余分なベクトルが入っていても構いません。</p>
-<p>基底は、</p>
-<ul>
-<li>空間を生成する</li>
-<li>一次独立である</li>
-</ul>
-<p>という二条件を満たす生成系です。</p>
-<p><a href="../../../../notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html">演習ページへ戻る</a></p>
-
-
-</section>
-
- ]]></description>
-  <guid>https://RinMC6226.github.io/zR1N-note/notes/linear-algebra/quarto_linear_algebra_exercise1/theory/subspaces-and-spans.html</guid>
-  <pubDate>Fri, 24 Jul 2026 08:34:44 GMT</pubDate>
-</item>
-<item>
-  <title>部分空間の和と直和</title>
-  <link>https://RinMC6226.github.io/zR1N-note/notes/linear-algebra/quarto_linear_algebra_exercise1/theory/sums-and-direct-sums.html</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<section id="部分空間の和" class="level2" data-number="1">
-<h2 data-number="1" class="anchored" data-anchor-id="部分空間の和"><span class="header-section-number">1</span> 部分空間の和</h2>
-<p><img src="https://latex.codecogs.com/png.latex?W_1,W_2"> を <img src="https://latex.codecogs.com/png.latex?V"> の部分空間とするとき、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0AW_1+W_2%0A=%0A%5C%7B%5Cboldsymbol%7Bw%7D_1+%5Cboldsymbol%7Bw%7D_2%0A%5Cmid%0A%5Cboldsymbol%7Bw%7D_1%5Cin%20W_1,%5C%0A%5Cboldsymbol%7Bw%7D_2%5Cin%20W_2%5C%7D%0A"></p>
-<p>と定義します。</p>
-<p>これは必ず部分空間です。</p>
-</section>
-<section id="和集合との違い" class="level2" data-number="2">
-<h2 data-number="2" class="anchored" data-anchor-id="和集合との違い"><span class="header-section-number">2</span> 和集合との違い</h2>
-<p><img src="https://latex.codecogs.com/png.latex?%0AW_1%5Ccup%20W_2%0A"></p>
-<p>は、<img src="https://latex.codecogs.com/png.latex?W_1"> または <img src="https://latex.codecogs.com/png.latex?W_2"> のどちらかに入るベクトルの集合です。</p>
-<p>一方、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0AW_1+W_2%0A"></p>
-<p>は、<img src="https://latex.codecogs.com/png.latex?W_1"> のベクトルと <img src="https://latex.codecogs.com/png.latex?W_2"> のベクトルを足したもの全体です。</p>
-<p>一般に、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0AW_1%5Ccup%20W_2%0A"></p>
-<p>は部分空間ではありません。</p>
-<p>部分空間になるのは、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0AW_1%5Csubset%20W_2%0A"></p>
-<p>または</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0AW_2%5Csubset%20W_1%0A"></p>
-<p>のときに限ります。</p>
-</section>
-<section id="二つの部分空間の直和" class="level2" data-number="3">
-<h2 data-number="3" class="anchored" data-anchor-id="二つの部分空間の直和"><span class="header-section-number">3</span> 二つの部分空間の直和</h2>
-<p><img src="https://latex.codecogs.com/png.latex?%0AV=W_1+W_2%0A"></p>
-<p>かつ</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0AW_1%5Ccap%20W_2=%5C%7B%5Cboldsymbol%7B0%7D%5C%7D%0A"></p>
-<p>なら、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0AV=W_1%5Coplus%20W_2%0A"></p>
-<p>と書きます。</p>
-<p>これは、任意の <img src="https://latex.codecogs.com/png.latex?%5Cboldsymbol%7Bv%7D%5Cin%20V"> が</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7Bv%7D%0A=%0A%5Cboldsymbol%7Bw%7D_1+%5Cboldsymbol%7Bw%7D_2%0A"></p>
-<p>と一意に表されることと同値です。</p>
-</section>
-<section id="三つの部分空間の直和" class="level2" data-number="4">
-<h2 data-number="4" class="anchored" data-anchor-id="三つの部分空間の直和"><span class="header-section-number">4</span> 三つの部分空間の直和</h2>
-<p>三つの場合、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0AV=W_1%5Coplus%20W_2%5Coplus%20W_3%0A"></p>
-<p>であるためには、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7Bw%7D_1+%5Cboldsymbol%7Bw%7D_2+%5Cboldsymbol%7Bw%7D_3%0A=%0A%5Cboldsymbol%7B0%7D%0A"></p>
-<p>ならば、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7Bw%7D_1%0A=%0A%5Cboldsymbol%7Bw%7D_2%0A=%0A%5Cboldsymbol%7Bw%7D_3%0A=%0A%5Cboldsymbol%7B0%7D%0A"></p>
-<p>となる必要があります。</p>
-<p>同値な条件の一つは、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0AW_1%5Ccap(W_2+W_3)=%5C%7B%5Cboldsymbol%7B0%7D%5C%7D%0A"></p>
-<p>です。</p>
-</section>
-<section id="ペアごとの共通部分が0でも不十分" class="level2" data-number="5">
-<h2 data-number="5" class="anchored" data-anchor-id="ペアごとの共通部分が0でも不十分"><span class="header-section-number">5</span> ペアごとの共通部分が0でも不十分</h2>
-<p><img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BR%7D%5E2"> で、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0AW_1=%5Coperatorname%7Bspan%7D%5C%7B(1,0)%5C%7D,%0A"></p>
-<p><img src="https://latex.codecogs.com/png.latex?%0AW_2=%5Coperatorname%7Bspan%7D%5C%7B(0,1)%5C%7D,%0A"></p>
-<p><img src="https://latex.codecogs.com/png.latex?%0AW_3=%5Coperatorname%7Bspan%7D%5C%7B(1,1)%5C%7D%0A"></p>
-<p>とします。</p>
-<p>異なる直線同士は原点でしか交わらないので、ペアごとの共通部分はすべて <img src="https://latex.codecogs.com/png.latex?%5C%7B%5Cboldsymbol%7B0%7D%5C%7D"> です。</p>
-<p>しかし、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A(1,0)+(0,1)-(1,1)=(0,0)%0A"></p>
-<p>という非自明な関係があるため、直和ではありません。</p>
-<p><a href="../../../../notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html">演習ページへ戻る</a></p>
-
-
-</section>
-
- ]]></description>
-  <guid>https://RinMC6226.github.io/zR1N-note/notes/linear-algebra/quarto_linear_algebra_exercise1/theory/sums-and-direct-sums.html</guid>
-  <pubDate>Fri, 24 Jul 2026 08:34:44 GMT</pubDate>
-</item>
-<item>
-  <title>ベクトル空間の定義と判定</title>
-  <link>https://RinMC6226.github.io/zR1N-note/notes/linear-algebra/quarto_linear_algebra_exercise1/theory/vector-spaces.html</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<section id="ベクトル空間とは" class="level2" data-number="1">
-<h2 data-number="1" class="anchored" data-anchor-id="ベクトル空間とは"><span class="header-section-number">1</span> ベクトル空間とは</h2>
-<p>集合 <img src="https://latex.codecogs.com/png.latex?V"> に、ベクトルの加法とスカラー倍が定義されているとします。</p>
-<p><img src="https://latex.codecogs.com/png.latex?V"> が体 <img src="https://latex.codecogs.com/png.latex?K"> 上のベクトル空間であるとは、加法とスカラー倍が、交換法則・結合法則・分配法則などの公理を満たすことです。</p>
-<p>ただし、実際の演習では、公理を毎回一つずつ確認するよりも、既知のベクトル空間の部分集合として扱い、<a href="../../../../notes/linear-algebra/quarto_linear_algebra_exercise1/theory/subspaces-and-spans.html">部分空間の判定法</a>を使うことが多いです。</p>
-</section>
-<section id="零ベクトルが必要な理由" class="level2" data-number="2">
-<h2 data-number="2" class="anchored" data-anchor-id="零ベクトルが必要な理由"><span class="header-section-number">2</span> 零ベクトルが必要な理由</h2>
-<p>ベクトル空間には必ず零ベクトル <img src="https://latex.codecogs.com/png.latex?%5Cboldsymbol%7B0%7D"> が含まれます。</p>
-<p>なぜなら、任意のベクトル <img src="https://latex.codecogs.com/png.latex?%5Cboldsymbol%7Bv%7D"> に対して</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A0%5Cboldsymbol%7Bv%7D=%5Cboldsymbol%7B0%7D%0A"></p>
-<p>であり、スカラー倍について閉じているなら、零ベクトルも集合に入る必要があるからです。</p>
-</section>
-<section id="閉じているとは" class="level2" data-number="3">
-<h2 data-number="3" class="anchored" data-anchor-id="閉じているとは"><span class="header-section-number">3</span> 閉じているとは</h2>
-<section id="加法について閉じている" class="level3" data-number="3.1">
-<h3 data-number="3.1" class="anchored" data-anchor-id="加法について閉じている"><span class="header-section-number">3.1</span> 加法について閉じている</h3>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7Bu%7D,%5Cboldsymbol%7Bv%7D%5Cin%20V%0A%5CLongrightarrow%0A%5Cboldsymbol%7Bu%7D+%5Cboldsymbol%7Bv%7D%5Cin%20V%0A"></p>
-<p>が成立することです。</p>
-</section>
-<section id="スカラー倍について閉じている" class="level3" data-number="3.2">
-<h3 data-number="3.2" class="anchored" data-anchor-id="スカラー倍について閉じている"><span class="header-section-number">3.2</span> スカラー倍について閉じている</h3>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboldsymbol%7Bu%7D%5Cin%20V,%5C%20c%5Cin%20K%0A%5CLongrightarrow%0Ac%5Cboldsymbol%7Bu%7D%5Cin%20V%0A"></p>
-<p>が成立することです。</p>
-</section>
-</section>
-<section id="mathbbr-上の-mathbbc" class="level2" data-number="4">
-<h2 data-number="4" class="anchored" data-anchor-id="mathbbr-上の-mathbbc"><span class="header-section-number">4</span> <img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BR%7D"> 上の <img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BC%7D"></h2>
-<p>「<img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BR%7D"> 上の <img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BC%7D">」とは、</p>
-<ul>
-<li>ベクトル：複素数</li>
-<li>スカラー：実数</li>
-</ul>
-<p>として考えるという意味です。</p>
-<p>任意の複素数は</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0Az=a+bi%0A"></p>
-<p>と書けます。ここで <img src="https://latex.codecogs.com/png.latex?a,b%5Cin%5Cmathbb%7BR%7D"> です。</p>
-<p>さらに、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0Az=a%5Ccdot1+b%5Ccdot%20i%0A"></p>
-<p>なので、</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cmathbb%7BC%7D%0A=%0A%5Coperatorname%7Bspan%7D_%7B%5Cmathbb%7BR%7D%7D%5C%7B1,i%5C%7D%0A"></p>
-<p>です。</p>
-<p>したがって、<img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BC%7D"> は <img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BR%7D"> 上の二次元ベクトル空間です。</p>
-<div class="callout callout-style-default callout-note callout-titled" title="スカラー体によって次元が変わる">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>スカラー体によって次元が変わる
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p><img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BC%7D"> を <img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BC%7D"> 上のベクトル空間として見ると基底は <img src="https://latex.codecogs.com/png.latex?%5C%7B1%5C%7D"> で一次元ですが、<img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BR%7D"> 上では基底は <img src="https://latex.codecogs.com/png.latex?%5C%7B1,i%5C%7D"> で二次元です。</p>
-</div>
-</div>
-</section>
-<section id="ベクトル空間でないことを示す方法" class="level2" data-number="5">
-<h2 data-number="5" class="anchored" data-anchor-id="ベクトル空間でないことを示す方法"><span class="header-section-number">5</span> ベクトル空間でないことを示す方法</h2>
-<p>一つでも条件が破れれば、ベクトル空間ではありません。</p>
-<p>よく使うのは次の三つです。</p>
-<ul>
-<li>零ベクトルが入らない</li>
-<li>加法について閉じていない</li>
-<li>スカラー倍について閉じていない</li>
-</ul>
-</section>
-<section id="方程式で定義された集合の見方" class="level2" data-number="6">
-<h2 data-number="6" class="anchored" data-anchor-id="方程式で定義された集合の見方"><span class="header-section-number">6</span> 方程式で定義された集合の見方</h2>
-<section id="同次線形方程式" class="level3" data-number="6.1">
-<h3 data-number="6.1" class="anchored" data-anchor-id="同次線形方程式"><span class="header-section-number">6.1</span> 同次線形方程式</h3>
-<p><img src="https://latex.codecogs.com/png.latex?%0AA%5Cboldsymbol%7Bx%7D=%5Cboldsymbol%7B0%7D%0A"></p>
-<p>の解集合は部分空間です。</p>
-</section>
-<section id="非同次線形方程式" class="level3" data-number="6.2">
-<h3 data-number="6.2" class="anchored" data-anchor-id="非同次線形方程式"><span class="header-section-number">6.2</span> 非同次線形方程式</h3>
-<p><img src="https://latex.codecogs.com/png.latex?%0AA%5Cboldsymbol%7Bx%7D=%5Cboldsymbol%7Bb%7D,%0A%5Cqquad%0A%5Cboldsymbol%7Bb%7D%5Cneq%5Cboldsymbol%7B0%7D%0A"></p>
-<p>の解集合は、普通は部分空間ではありません。</p>
-</section>
-<section id="非線形条件" class="level3" data-number="6.3">
-<h3 data-number="6.3" class="anchored" data-anchor-id="非線形条件"><span class="header-section-number">6.3</span> 非線形条件</h3>
-<p>積、二乗、不等号などが現れる条件は、一般には部分空間ではありません。ただし、必ず具体的に閉性を確認します。</p>
-<p><a href="../../../../notes/linear-algebra/quarto_linear_algebra_exercise1/math-foundations-exercise-1.html">演習ページへ戻る</a></p>
-
-
-</section>
-</section>
-
- ]]></description>
-  <guid>https://RinMC6226.github.io/zR1N-note/notes/linear-algebra/quarto_linear_algebra_exercise1/theory/vector-spaces.html</guid>
-  <pubDate>Fri, 24 Jul 2026 08:34:44 GMT</pubDate>
+  <guid>https://RinMC6226.github.io/zR1N-note/notes/linear-algebra/math-foundations-exercise-1.html</guid>
+  <pubDate>Fri, 24 Jul 2026 08:58:44 GMT</pubDate>
 </item>
 </channel>
 </rss>
