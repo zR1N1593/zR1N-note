@@ -33,12 +33,12 @@ flowchart TD
   E --> F[一意性定理]
 ```
 
-1. [ガウスの法則とマクスウェル方程式](theory/maxwell-gauss-law.qmd)
-2. [静電ポテンシャルと $\boldsymbol{E}=-\nabla\phi$](theory/electrostatic-potential.qmd)
-3. [ナブラ・発散・ラプラシアン](theory/nabla-laplacian.qmd)
+1. [ガウスの法則とマクスウェル方程式](../../theory/electromagnetism/maxwell-gauss-law.qmd)
+2. [静電ポテンシャルと $\boldsymbol{E}=-\nabla\phi$](../../theory/electromagnetism/electrostatic-potential.qmd)
+3. [ナブラ・発散・ラプラシアン](../../theory/electromagnetism/nabla-laplacian.qmd)
 4. [ポアソン方程式と一意性定理の問題解説](poisson-equation-uniqueness.qmd)
-5. [グリーンの第一恒等式](theory/greens-first-identity.qmd)
-6. [境界値問題と一意性定理](theory/boundary-value-problems.qmd)
+5. [グリーンの第一恒等式](../../theory/electromagnetism/greens-first-identity.qmd)
+6. [境界値問題と一意性定理](../../theory/electromagnetism/boundary-value-problems.qmd)
 
 ## 到達目標
 

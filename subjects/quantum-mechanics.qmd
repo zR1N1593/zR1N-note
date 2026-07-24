@@ -1,7 +1,7 @@
 ---
 title: "量子力学"
 listing:
-  contents: "notes/quantum-mechanics"
+  contents: "../notes/quantum-mechanics/**/*.qmd"
   sort: "date desc"
   type: default
   categories: true

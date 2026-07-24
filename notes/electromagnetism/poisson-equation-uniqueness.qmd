@@ -51,7 +51,7 @@ $$
 
 左辺は電場の「湧き出し」、右辺はその場所にある電荷密度を表します。
 
-詳しくは、[ガウスの法則の解説](theory/maxwell-gauss-law.qmd)を参照してください。
+詳しくは、[ガウスの法則の解説](../../theory/electromagnetism/maxwell-gauss-law.qmd)を参照してください。
 
 ### 静電ポテンシャルの定義
 
@@ -65,7 +65,7 @@ $$
 
 負号は、電場がポテンシャルの低くなる向きを向くことを表します。
 
-詳しくは、[静電ポテンシャルの解説](theory/electrostatic-potential.qmd)を参照してください。
+詳しくは、[静電ポテンシャルの解説](../../theory/electromagnetism/electrostatic-potential.qmd)を参照してください。
 
 ### ラプラシアン
 
@@ -91,7 +91,7 @@ $$
 
 です。
 
-詳しくは、[ナブラ・発散・ラプラシアンの解説](theory/nabla-laplacian.qmd)を参照してください。
+詳しくは、[ナブラ・発散・ラプラシアンの解説](../../theory/electromagnetism/nabla-laplacian.qmd)を参照してください。
 
 ## （ア）ポアソン方程式の導出 {#derive-poisson}
 
@@ -525,7 +525,7 @@ $$
 
 今回示したのは一意性です。解の存在には、別の議論が必要です。
 
-[境界値問題と一意性定理の詳しい解説](theory/boundary-value-problems.qmd)
+[境界値問題と一意性定理の詳しい解説](../../theory/electromagnetism/boundary-value-problems.qmd)
 
 ### なぜ $\phi_2=\phi_1+f$ と書けるのか
 
@@ -551,12 +551,12 @@ $$
 
 それはノイマン境界条件です。この場合、ポテンシャルは一般に**加法定数を除いて**一意になります。
 
-[ディリクレ条件とノイマン条件](theory/boundary-value-problems.qmd#dirichlet-neumann)
+[ディリクレ条件とノイマン条件](../../theory/electromagnetism/boundary-value-problems.qmd#dirichlet-neumann)
 
 ## 関連ページ
 
-- [ガウスの法則](theory/maxwell-gauss-law.qmd)
-- [静電ポテンシャル](theory/electrostatic-potential.qmd)
-- [ナブラ・発散・ラプラシアン](theory/nabla-laplacian.qmd)
-- [グリーンの第一恒等式](theory/greens-first-identity.qmd)
-- [境界値問題と一意性定理](theory/boundary-value-problems.qmd)
+- [ガウスの法則](../../theory/electromagnetism/maxwell-gauss-law.qmd)
+- [静電ポテンシャル](../../theory/electromagnetism/electrostatic-potential.qmd)
+- [ナブラ・発散・ラプラシアン](../../theory/electromagnetism/nabla-laplacian.qmd)
+- [グリーンの第一恒等式](../../theory/electromagnetism/greens-first-identity.qmd)
+- [境界値問題と一意性定理](../../theory/electromagnetism/boundary-value-problems.qmd)

@@ -12,6 +12,8 @@ website:
         text: Subjects
       - href: notes.qmd
         text: Notes
+      - href: theory.qmd
+        text: Theory
       - href: about.qmd
         text: About
   page-footer:

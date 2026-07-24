@@ -1,0 +1,12 @@
+---
+title: "Theory"
+listing:
+  contents: "theory/**/*.qmd"
+  sort: "title"
+  type: default
+  categories: true
+---
+
+記事から参照する理論ページの一覧です。
+
+理論ページは `theory/<科目>/` にまとめ、演習や解説記事は `notes/<科目>/` に置きます。
