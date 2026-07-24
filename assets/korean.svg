@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title">
+  <title id="title">韓国語のハングルと会話</title>
+  <defs>
+    <linearGradient id="bg" x1="24" x2="218" y1="20" y2="218" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#eaf7ff"/>
+      <stop offset="1" stop-color="#ffeaf2"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="40" fill="url(#bg)"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="7">
+    <path d="M58 82h94c18 0 32 14 32 32v18c0 18-14 32-32 32h-46l-34 27v-27H58c-18 0-32-14-32-32v-18c0-18 14-32 32-32Z" stroke="#29476b"/>
+    <path d="M78 115h34M78 141h52" stroke="#e05280"/>
+    <path d="M149 107v47" stroke="#2e8fbc"/>
+    <path d="M136 130h28" stroke="#2e8fbc"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-weight="700">
+    <text x="68" y="64" fill="#29476b" font-size="26">한국어</text>
+    <text x="143" y="184" fill="#e05280" font-size="32">한</text>
+  </g>
+  <circle cx="190" cy="66" r="12" fill="#2e8fbc"/>
+  <circle cx="208" cy="82" r="9" fill="#e05280"/>
+</svg>
