@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - textbook/index.html
 
 website:
   title: "Math & Physics Notes"
@@ -14,6 +16,8 @@ website:
         text: Notes
       - href: theory.qmd
         text: Theory
+      - href: textbook/index.html
+        text: 教科書
       - href: about.qmd
         text: About
   page-footer:
