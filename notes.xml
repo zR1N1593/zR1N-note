@@ -6,14 +6,14 @@
       version="2.0">
 <channel>
 <title>Math &amp; Physics Notes</title>
-<link>https://RinMC6226.github.io/zR1N-note/notes.html</link>
-<atom:link href="https://RinMC6226.github.io/zR1N-note/notes.xml" rel="self" type="application/rss+xml"/>
+<link>https://zR1N1593.github.io/zR1N-note/notes.html</link>
+<atom:link href="https://zR1N1593.github.io/zR1N-note/notes.xml" rel="self" type="application/rss+xml"/>
 <description></description>
-<generator>quarto-1.9.38</generator>
+<generator>quarto-1.11.10</generator>
 <lastBuildDate>Fri, 24 Jul 2026 00:00:00 GMT</lastBuildDate>
 <item>
   <title>微分積分学ノート</title>
-  <link>https://RinMC6226.github.io/zR1N-note/notes/calculus/</link>
+  <link>https://zR1N1593.github.io/zR1N-note/notes/calculus/</link>
   <description><![CDATA[ 
 
 
@@ -30,12 +30,12 @@
  ]]></description>
   <category>微分積分学</category>
   <category>index</category>
-  <guid>https://RinMC6226.github.io/zR1N-note/notes/calculus/</guid>
+  <guid>https://zR1N1593.github.io/zR1N-note/notes/calculus/</guid>
   <pubDate>Fri, 24 Jul 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>ドイツ語ノート</title>
-  <link>https://RinMC6226.github.io/zR1N-note/notes/german/</link>
+  <link>https://zR1N1593.github.io/zR1N-note/notes/german/</link>
   <description><![CDATA[ 
 
 
@@ -52,12 +52,12 @@
  ]]></description>
   <category>ドイツ語</category>
   <category>index</category>
-  <guid>https://RinMC6226.github.io/zR1N-note/notes/german/</guid>
+  <guid>https://zR1N1593.github.io/zR1N-note/notes/german/</guid>
   <pubDate>Fri, 24 Jul 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>韓国語ノート</title>
-  <link>https://RinMC6226.github.io/zR1N-note/notes/korean/</link>
+  <link>https://zR1N1593.github.io/zR1N-note/notes/korean/</link>
   <description><![CDATA[ 
 
 
@@ -74,12 +74,12 @@
  ]]></description>
   <category>韓国語</category>
   <category>index</category>
-  <guid>https://RinMC6226.github.io/zR1N-note/notes/korean/</guid>
+  <guid>https://zR1N1593.github.io/zR1N-note/notes/korean/</guid>
   <pubDate>Fri, 24 Jul 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>調和振動子の基本</title>
-  <link>https://RinMC6226.github.io/zR1N-note/notes/ordinary-differential-equations/harmonic-oscillator.html</link>
+  <link>https://zR1N1593.github.io/zR1N-note/notes/ordinary-differential-equations/harmonic-oscillator.html</link>
   <description><![CDATA[ 
 
 
@@ -128,12 +128,12 @@
  ]]></description>
   <category>physics</category>
   <category>ordinary-differential-equations</category>
-  <guid>https://RinMC6226.github.io/zR1N-note/notes/ordinary-differential-equations/harmonic-oscillator.html</guid>
+  <guid>https://zR1N1593.github.io/zR1N-note/notes/ordinary-differential-equations/harmonic-oscillator.html</guid>
   <pubDate>Fri, 24 Jul 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>量子力学ノート</title>
-  <link>https://RinMC6226.github.io/zR1N-note/notes/quantum-mechanics/</link>
+  <link>https://zR1N1593.github.io/zR1N-note/notes/quantum-mechanics/</link>
   <description><![CDATA[ 
 
 
@@ -150,12 +150,12 @@
  ]]></description>
   <category>量子力学</category>
   <category>index</category>
-  <guid>https://RinMC6226.github.io/zR1N-note/notes/quantum-mechanics/</guid>
+  <guid>https://zR1N1593.github.io/zR1N-note/notes/quantum-mechanics/</guid>
   <pubDate>Fri, 24 Jul 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>熱力学ノート</title>
-  <link>https://RinMC6226.github.io/zR1N-note/notes/thermodynamics/</link>
+  <link>https://zR1N1593.github.io/zR1N-note/notes/thermodynamics/</link>
   <description><![CDATA[ 
 
 
@@ -172,12 +172,12 @@
  ]]></description>
   <category>熱力学</category>
   <category>index</category>
-  <guid>https://RinMC6226.github.io/zR1N-note/notes/thermodynamics/</guid>
+  <guid>https://zR1N1593.github.io/zR1N-note/notes/thermodynamics/</guid>
   <pubDate>Fri, 24 Jul 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>電磁気学</title>
-  <link>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/</link>
+  <link>https://zR1N1593.github.io/zR1N-note/notes/electromagnetism/</link>
   <description><![CDATA[ 
 
 
@@ -189,7 +189,7 @@
 <p>この単元では、電荷が作る電場を、<strong>静電ポテンシャル</strong>という一つのスカラー量で表す方法を学びます。その中心となる方程式が</p>
 <p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5E2%5Cphi=-%5Cfrac%7B%5Crho%7D%7B%5Cvarepsilon_0%7D%0A"></p>
 <p>です。これを<strong>ポアソン方程式</strong>と呼びます。</p>
-<div class="callout callout-style-default callout-note callout-titled" title="この問題の位置づけ">
+<div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -210,6 +210,7 @@
 <div>
 <p></p><figure class="figure"><p></p>
 <div>
+
 <pre class="mermaid mermaid-js">flowchart TD
   A[ガウスの法則] --&gt; B[静電ポテンシャル]
   B --&gt; C[ナブラ・発散・ラプラシアン]
@@ -246,7 +247,7 @@
 </section>
 <section id="中心となる問題" class="level2">
 <h2 class="anchored" data-anchor-id="中心となる問題">中心となる問題</h2>
-<div class="callout callout-style-default callout-important callout-titled" title="演習問題">
+<div class="callout callout-style-default callout-important callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -269,12 +270,12 @@
 </section>
 
  ]]></description>
-  <guid>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/</guid>
-  <pubDate>Fri, 24 Jul 2026 08:58:44 GMT</pubDate>
+  <guid>https://zR1N1593.github.io/zR1N-note/notes/electromagnetism/</guid>
+  <pubDate>Tue, 22 Dec 2026 05:24:33 GMT</pubDate>
 </item>
 <item>
   <title>ポアソン方程式の導出と一意性定理</title>
-  <link>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/poisson-equation-uniqueness.html</link>
+  <link>https://zR1N1593.github.io/zR1N-note/notes/electromagnetism/poisson-equation-uniqueness.html</link>
   <description><![CDATA[ 
 
 
@@ -293,7 +294,7 @@
 <p>使用してよい恒等式は</p>
 <p><img src="https://latex.codecogs.com/png.latex?%0A%5Ciiint_V%5Cpsi%5Cnabla%5E2%5Cpsi%5C,dV%0A=%0A%5Ciint_S(%5Cpsi%5Cnabla%5Cpsi)%5Ccdot%20d%5Cboldsymbol%7BS%7D%0A-%0A%5Ciiint_V%7C%5Cnabla%5Cpsi%7C%5E2%5C,dV%0A"></p>
 <p>です。</p>
-<div class="callout callout-style-default callout-tip callout-titled" title="この問題の核心">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -354,7 +355,7 @@
 <p>したがって、</p>
 <p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboxed%7B%0A%5Cnabla%5E2%5Cphi%0A=%0A-%5Cfrac%7B%5Crho%7D%7B%5Cvarepsilon_0%7D%0A%7D%0A"></p>
 <p>を得ます。これがポアソン方程式です。</p>
-<div class="callout callout-style-default callout-note callout-titled" title="電荷がない場所">
+<div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -434,7 +435,7 @@
 <p>境界上で <img src="https://latex.codecogs.com/png.latex?%5Cpsi=0"> なので、</p>
 <p><img src="https://latex.codecogs.com/png.latex?%0A%5Ciint_S(%5Cpsi%5Cnabla%5Cpsi)%5Ccdot%20d%5Cboldsymbol%7BS%7D=0%0A"></p>
 <p>です。</p>
-<div class="callout callout-style-default callout-warning callout-titled" title="重要">
+<div class="callout callout-style-default callout-warning callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -465,7 +466,7 @@
 <p>であり、</p>
 <p><img src="https://latex.codecogs.com/png.latex?%0A%5Cnabla%5Cpsi=%5Cboldsymbol%7B0%7D%0A"></p>
 <p>です。</p>
-<div class="callout callout-style-default callout-note callout-titled" title="なぜ「ほとんど至る所」ではなく全点か">
+<div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -506,6 +507,7 @@
 <div>
 <p></p><figure class="figure"><p></p>
 <div>
+
 <pre class="mermaid mermaid-js">flowchart TD
   A[同じ条件を満たす二つの解&lt;br/&gt;φ₁, φ₂を仮定] --&gt; B[差 ψ=φ₂-φ₁ を定義]
   B --&gt; C[右辺が打ち消され&lt;br/&gt;∇²ψ=0]
@@ -593,12 +595,12 @@
 </section>
 
  ]]></description>
-  <guid>https://RinMC6226.github.io/zR1N-note/notes/electromagnetism/poisson-equation-uniqueness.html</guid>
-  <pubDate>Fri, 24 Jul 2026 08:58:44 GMT</pubDate>
+  <guid>https://zR1N1593.github.io/zR1N-note/notes/electromagnetism/poisson-equation-uniqueness.html</guid>
+  <pubDate>Tue, 22 Dec 2026 05:24:33 GMT</pubDate>
 </item>
 <item>
   <title>線形代数</title>
-  <link>https://RinMC6226.github.io/zR1N-note/notes/linear-algebra/</link>
+  <link>https://zR1N1593.github.io/zR1N-note/notes/linear-algebra/</link>
   <description><![CDATA[ 
 
 
@@ -625,6 +627,7 @@
 <div>
 <p></p><figure class="figure"><p></p>
 <div>
+
 <pre class="mermaid mermaid-js">flowchart TD
   A[ベクトル空間の定義] --&gt; B[部分空間の判定]
   B --&gt; C[一次結合と生成系]
@@ -668,12 +671,12 @@
 </section>
 
  ]]></description>
-  <guid>https://RinMC6226.github.io/zR1N-note/notes/linear-algebra/</guid>
-  <pubDate>Fri, 24 Jul 2026 08:58:44 GMT</pubDate>
+  <guid>https://zR1N1593.github.io/zR1N-note/notes/linear-algebra/</guid>
+  <pubDate>Tue, 22 Dec 2026 05:24:33 GMT</pubDate>
 </item>
 <item>
   <title>数学基礎理論演習１</title>
-  <link>https://RinMC6226.github.io/zR1N-note/notes/linear-algebra/math-foundations-exercise-1.html</link>
+  <link>https://zR1N1593.github.io/zR1N-note/notes/linear-algebra/math-foundations-exercise-1.html</link>
   <description><![CDATA[ 
 
 
@@ -683,7 +686,7 @@
 <section id="はじめに" class="level2" data-number="0.1">
 <h2 data-number="0.1" class="anchored" data-anchor-id="はじめに"><span class="header-section-number">0.1</span> はじめに</h2>
 <p>この問題で最も重要なのは、<strong>部分空間の三条件</strong>です。</p>
-<div class="callout callout-style-default callout-tip callout-titled" title="部分空間の三条件">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -918,7 +921,7 @@
 <p>したがって、</p>
 <p><img src="https://latex.codecogs.com/png.latex?%0AW_1%5Ccup%20W_2%0A"></p>
 <p>は加法について閉じておらず、部分空間ではありません。</p>
-<div class="callout callout-style-default callout-note callout-titled" title="例外">
+<div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1129,8 +1132,8 @@
 </section>
 
  ]]></description>
-  <guid>https://RinMC6226.github.io/zR1N-note/notes/linear-algebra/math-foundations-exercise-1.html</guid>
-  <pubDate>Fri, 24 Jul 2026 08:58:44 GMT</pubDate>
+  <guid>https://zR1N1593.github.io/zR1N-note/notes/linear-algebra/math-foundations-exercise-1.html</guid>
+  <pubDate>Tue, 22 Dec 2026 05:24:33 GMT</pubDate>
 </item>
 </channel>
 </rss>

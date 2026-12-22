@@ -1,14 +1,20 @@
 [
   {
+    "listing": "/subjects/korean.html",
+    "items": [
+      "/notes/korean/index.html"
+    ]
+  },
+  {
     "listing": "/subjects/quantum-mechanics.html",
     "items": [
       "/notes/quantum-mechanics/index.html"
     ]
   },
   {
-    "listing": "/subjects/calculus.html",
+    "listing": "/subjects/thermodynamics.html",
     "items": [
-      "/notes/calculus/index.html"
+      "/notes/thermodynamics/index.html"
     ]
   },
   {
@@ -16,13 +22,6 @@
     "items": [
       "/notes/linear-algebra/index.html",
       "/notes/linear-algebra/math-foundations-exercise-1.html"
-    ]
-  },
-  {
-    "listing": "/subjects/electromagnetism.html",
-    "items": [
-      "/notes/electromagnetism/index.html",
-      "/notes/electromagnetism/poisson-equation-uniqueness.html"
     ]
   },
   {
@@ -41,15 +40,10 @@
     ]
   },
   {
-    "listing": "/subjects/korean.html",
+    "listing": "/subjects/electromagnetism.html",
     "items": [
-      "/notes/korean/index.html"
-    ]
-  },
-  {
-    "listing": "/subjects/thermodynamics.html",
-    "items": [
-      "/notes/thermodynamics/index.html"
+      "/notes/electromagnetism/index.html",
+      "/notes/electromagnetism/poisson-equation-uniqueness.html"
     ]
   },
   {
@@ -62,6 +56,12 @@
     "listing": "/subjects/german.html",
     "items": [
       "/notes/german/index.html"
+    ]
+  },
+  {
+    "listing": "/subjects/calculus.html",
+    "items": [
+      "/notes/calculus/index.html"
     ]
   },
   {

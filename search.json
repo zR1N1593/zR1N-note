@@ -28,6 +28,27 @@
     "text": "3 書き方の最小例\n本文中の数式は $E = mc^2$ のように書けます。\n独立した数式は次のように書きます。\n\\[\n\\frac{d^2 x}{dt^2} + \\omega^2 x = 0\n\\]\n\n\n\n\n\n\nTip勉強ログのすすめ\n\n\n\n「定義」「導出」「直感」「例」「疑問」「次に調べること」を分けて書くと、あとで読み返しやすくなります。"
   },
   {
+    "objectID": "subjects/korean.html",
+    "href": "subjects/korean.html",
+    "title": "韓国語",
+    "section": "",
+    "text": "韓国語の .qmd は notes/korean/ に入れます。"
+  },
+  {
+    "objectID": "subjects/korean.html#ノートの置き場所",
+    "href": "subjects/korean.html#ノートの置き場所",
+    "title": "韓国語",
+    "section": "",
+    "text": "韓国語の .qmd は notes/korean/ に入れます。"
+  },
+  {
+    "objectID": "subjects/korean.html#よく使う見出し",
+    "href": "subjects/korean.html#よく使う見出し",
+    "title": "韓国語",
+    "section": "2 よく使う見出し",
+    "text": "2 よく使う見出し\n\nハングル\n発音変化\n助詞\n用言の活用\n語彙メモ\n会話練習"
+  },
+  {
     "objectID": "subjects/quantum-mechanics.html",
     "href": "subjects/quantum-mechanics.html",
     "title": "量子力学",
@@ -49,25 +70,25 @@
     "text": "2 よく使う見出し\n\n波動関数\nSchrödinger 方程式\n演算子と固有状態\n交換関係\n測定と期待値"
   },
   {
-    "objectID": "subjects/calculus.html",
-    "href": "subjects/calculus.html",
-    "title": "微分積分学",
+    "objectID": "subjects/thermodynamics.html",
+    "href": "subjects/thermodynamics.html",
+    "title": "熱力学",
     "section": "",
-    "text": "微分積分学の .qmd は notes/calculus/ に入れます。"
+    "text": "熱力学の .qmd は notes/thermodynamics/ に入れます。"
   },
   {
-    "objectID": "subjects/calculus.html#ノートの置き場所",
-    "href": "subjects/calculus.html#ノートの置き場所",
-    "title": "微分積分学",
+    "objectID": "subjects/thermodynamics.html#ノートの置き場所",
+    "href": "subjects/thermodynamics.html#ノートの置き場所",
+    "title": "熱力学",
     "section": "",
-    "text": "微分積分学の .qmd は notes/calculus/ に入れます。"
+    "text": "熱力学の .qmd は notes/thermodynamics/ に入れます。"
   },
   {
-    "objectID": "subjects/calculus.html#よく使う見出し",
-    "href": "subjects/calculus.html#よく使う見出し",
-    "title": "微分積分学",
+    "objectID": "subjects/thermodynamics.html#よく使う見出し",
+    "href": "subjects/thermodynamics.html#よく使う見出し",
+    "title": "熱力学",
     "section": "2 よく使う見出し",
-    "text": "2 よく使う見出し\n\n極限\n微分\n積分\n多変数関数\n級数"
+    "text": "2 よく使う見出し\n\n状態量\n熱と仕事\n熱力学第一法則\nエントロピー\n自由エネルギー"
   },
   {
     "objectID": "subjects/linear-algebra.html",
@@ -91,237 +112,6 @@
     "text": "2 よく使う見出し\n\nベクトル空間\n基底と次元\n行列と線型写像\n固有値と固有ベクトル\n対角化"
   },
   {
-    "objectID": "subjects/electromagnetism.html",
-    "href": "subjects/electromagnetism.html",
-    "title": "電磁気学",
-    "section": "",
-    "text": "電磁気学の .qmd は notes/electromagnetism/ に入れます。"
-  },
-  {
-    "objectID": "subjects/electromagnetism.html#ノートの置き場所",
-    "href": "subjects/electromagnetism.html#ノートの置き場所",
-    "title": "電磁気学",
-    "section": "",
-    "text": "電磁気学の .qmd は notes/electromagnetism/ に入れます。"
-  },
-  {
-    "objectID": "subjects/electromagnetism.html#よく使う見出し",
-    "href": "subjects/electromagnetism.html#よく使う見出し",
-    "title": "電磁気学",
-    "section": "2 よく使う見出し",
-    "text": "2 よく使う見出し\n\n静電場\nGauss の法則\n静磁場\nFaraday の法則\nMaxwell 方程式"
-  },
-  {
-    "objectID": "notes.html",
-    "href": "notes.html",
-    "title": "Notes",
-    "section": "",
-    "text": "数学・物理のノート一覧です。\n理論だけを読みたい場合は Theory を使います。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n電磁気学\n\n\n静電場・ポテンシャル・ポアソン方程式\n\n\n電磁気学のうち、静電場の基礎からポアソン方程式と一意性定理までを学ぶ科目ページです。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nポアソン方程式の導出と一意性定理\n\n\n二つの解の差を考える\n\n\nガウスの法則からポアソン方程式を導き、グリーンの第一恒等式を使ってディリクレ境界値問題の解の一意性を示します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n線形代数\n\n\nベクトル空間・部分空間・直和\n\n\nベクトル空間、部分空間、生成系、多項式空間、直和を演習を通して学ぶページです。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n数学基礎理論演習１\n\n\nベクトル空間・部分空間・直和\n\n\nベクトル空間、部分空間、生成系、直和に関する演習を初学者向けに詳しく解説します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n微分積分学ノート\n\n\n\n\n\n\n微分積分学\n\nindex\n\n\n\n\n\n\n\n\n\nJul 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nドイツ語ノート\n\n\n\n\n\n\nドイツ語\n\nindex\n\n\n\n\n\n\n\n\n\nJul 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n韓国語ノート\n\n\n\n\n\n\n韓国語\n\nindex\n\n\n\n\n\n\n\n\n\nJul 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n調和振動子の基本\n\n\n\n\n\n\nphysics\n\nordinary-differential-equations\n\n\n\n\n\n\n\n\n\nJul 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n量子力学ノート\n\n\n\n\n\n\n量子力学\n\nindex\n\n\n\n\n\n\n\n\n\nJul 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n熱力学ノート\n\n\n\n\n\n\n熱力学\n\nindex\n\n\n\n\n\n\n\n\n\nJul 24, 2026\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "theory/linear-algebra/sums-and-direct-sums.html",
-    "href": "theory/linear-algebra/sums-and-direct-sums.html",
-    "title": "部分空間の和と直和",
-    "section": "",
-    "text": "\\(W_1,W_2\\) を \\(V\\) の部分空間とするとき、\n\\[\nW_1+W_2\n=\n\\{\\boldsymbol{w}_1+\\boldsymbol{w}_2\n\\mid\n\\boldsymbol{w}_1\\in W_1,\\\n\\boldsymbol{w}_2\\in W_2\\}\n\\]\nと定義します。\nこれは必ず部分空間です。"
-  },
-  {
-    "objectID": "theory/linear-algebra/sums-and-direct-sums.html#部分空間の和",
-    "href": "theory/linear-algebra/sums-and-direct-sums.html#部分空間の和",
-    "title": "部分空間の和と直和",
-    "section": "",
-    "text": "\\(W_1,W_2\\) を \\(V\\) の部分空間とするとき、\n\\[\nW_1+W_2\n=\n\\{\\boldsymbol{w}_1+\\boldsymbol{w}_2\n\\mid\n\\boldsymbol{w}_1\\in W_1,\\\n\\boldsymbol{w}_2\\in W_2\\}\n\\]\nと定義します。\nこれは必ず部分空間です。"
-  },
-  {
-    "objectID": "theory/linear-algebra/sums-and-direct-sums.html#和集合との違い",
-    "href": "theory/linear-algebra/sums-and-direct-sums.html#和集合との違い",
-    "title": "部分空間の和と直和",
-    "section": "2 和集合との違い",
-    "text": "2 和集合との違い\n\\[\nW_1\\cup W_2\n\\]\nは、\\(W_1\\) または \\(W_2\\) のどちらかに入るベクトルの集合です。\n一方、\n\\[\nW_1+W_2\n\\]\nは、\\(W_1\\) のベクトルと \\(W_2\\) のベクトルを足したもの全体です。\n一般に、\n\\[\nW_1\\cup W_2\n\\]\nは部分空間ではありません。\n部分空間になるのは、\n\\[\nW_1\\subset W_2\n\\]\nまたは\n\\[\nW_2\\subset W_1\n\\]\nのときに限ります。"
-  },
-  {
-    "objectID": "theory/linear-algebra/sums-and-direct-sums.html#二つの部分空間の直和",
-    "href": "theory/linear-algebra/sums-and-direct-sums.html#二つの部分空間の直和",
-    "title": "部分空間の和と直和",
-    "section": "3 二つの部分空間の直和",
-    "text": "3 二つの部分空間の直和\n\\[\nV=W_1+W_2\n\\]\nかつ\n\\[\nW_1\\cap W_2=\\{\\boldsymbol{0}\\}\n\\]\nなら、\n\\[\nV=W_1\\oplus W_2\n\\]\nと書きます。\nこれは、任意の \\(\\boldsymbol{v}\\in V\\) が\n\\[\n\\boldsymbol{v}\n=\n\\boldsymbol{w}_1+\\boldsymbol{w}_2\n\\]\nと一意に表されることと同値です。"
-  },
-  {
-    "objectID": "theory/linear-algebra/sums-and-direct-sums.html#三つの部分空間の直和",
-    "href": "theory/linear-algebra/sums-and-direct-sums.html#三つの部分空間の直和",
-    "title": "部分空間の和と直和",
-    "section": "4 三つの部分空間の直和",
-    "text": "4 三つの部分空間の直和\n三つの場合、\n\\[\nV=W_1\\oplus W_2\\oplus W_3\n\\]\nであるためには、\n\\[\n\\boldsymbol{w}_1+\\boldsymbol{w}_2+\\boldsymbol{w}_3\n=\n\\boldsymbol{0}\n\\]\nならば、\n\\[\n\\boldsymbol{w}_1\n=\n\\boldsymbol{w}_2\n=\n\\boldsymbol{w}_3\n=\n\\boldsymbol{0}\n\\]\nとなる必要があります。\n同値な条件の一つは、\n\\[\nW_1\\cap(W_2+W_3)=\\{\\boldsymbol{0}\\}\n\\]\nです。"
-  },
-  {
-    "objectID": "theory/linear-algebra/sums-and-direct-sums.html#ペアごとの共通部分が0でも不十分",
-    "href": "theory/linear-algebra/sums-and-direct-sums.html#ペアごとの共通部分が0でも不十分",
-    "title": "部分空間の和と直和",
-    "section": "5 ペアごとの共通部分が0でも不十分",
-    "text": "5 ペアごとの共通部分が0でも不十分\n\\(\\mathbb{R}^2\\) で、\n\\[\nW_1=\\operatorname{span}\\{(1,0)\\},\n\\]\n\\[\nW_2=\\operatorname{span}\\{(0,1)\\},\n\\]\n\\[\nW_3=\\operatorname{span}\\{(1,1)\\}\n\\]\nとします。\n異なる直線同士は原点でしか交わらないので、ペアごとの共通部分はすべて \\(\\{\\boldsymbol{0}\\}\\) です。\nしかし、\n\\[\n(1,0)+(0,1)-(1,1)=(0,0)\n\\]\nという非自明な関係があるため、直和ではありません。\n演習ページへ戻る"
-  },
-  {
-    "objectID": "theory/linear-algebra/subspaces-and-spans.html",
-    "href": "theory/linear-algebra/subspaces-and-spans.html",
-    "title": "部分空間と生成系",
-    "section": "",
-    "text": "\\(V\\) をベクトル空間、\\(W\\subset V\\) とします。\n\\(W\\) が \\(V\\) の部分空間であるためには、次の三条件が必要です。\n\n\\(\\boldsymbol{0}\\in W\\)\n\\(\\boldsymbol{u},\\boldsymbol{v}\\in W\\) なら \\(\\boldsymbol{u}+\\boldsymbol{v}\\in W\\)\n\\(\\boldsymbol{u}\\in W\\), \\(c\\in K\\) なら \\(c\\boldsymbol{u}\\in W\\)\n\n二つ目と三つ目をまとめて、\n\\[\n\\boldsymbol{u},\\boldsymbol{v}\\in W,\\quad\na,b\\in K\n\\Longrightarrow\na\\boldsymbol{u}+b\\boldsymbol{v}\\in W\n\\]\nと確認しても構いません。"
-  },
-  {
-    "objectID": "theory/linear-algebra/subspaces-and-spans.html#部分空間の三条件",
-    "href": "theory/linear-algebra/subspaces-and-spans.html#部分空間の三条件",
-    "title": "部分空間と生成系",
-    "section": "",
-    "text": "\\(V\\) をベクトル空間、\\(W\\subset V\\) とします。\n\\(W\\) が \\(V\\) の部分空間であるためには、次の三条件が必要です。\n\n\\(\\boldsymbol{0}\\in W\\)\n\\(\\boldsymbol{u},\\boldsymbol{v}\\in W\\) なら \\(\\boldsymbol{u}+\\boldsymbol{v}\\in W\\)\n\\(\\boldsymbol{u}\\in W\\), \\(c\\in K\\) なら \\(c\\boldsymbol{u}\\in W\\)\n\n二つ目と三つ目をまとめて、\n\\[\n\\boldsymbol{u},\\boldsymbol{v}\\in W,\\quad\na,b\\in K\n\\Longrightarrow\na\\boldsymbol{u}+b\\boldsymbol{v}\\in W\n\\]\nと確認しても構いません。"
-  },
-  {
-    "objectID": "theory/linear-algebra/subspaces-and-spans.html#部分空間でないことを示すには",
-    "href": "theory/linear-algebra/subspaces-and-spans.html#部分空間でないことを示すには",
-    "title": "部分空間と生成系",
-    "section": "2 部分空間でないことを示すには",
-    "text": "2 部分空間でないことを示すには\n三条件のうち、一つでも破れる反例を挙げれば十分です。\n例えば、\n\\[\nW=\\{(x,y)\\in\\mathbb{R}^2\\mid xy=0\\}\n\\]\nでは、\n\\[\n(1,0)\\in W,\\qquad (0,1)\\in W\n\\]\nですが、\n\\[\n(1,0)+(0,1)=(1,1)\\notin W\n\\]\nです。\nしたがって、\\(W\\) は部分空間ではありません。"
-  },
-  {
-    "objectID": "theory/linear-algebra/subspaces-and-spans.html#一次結合",
-    "href": "theory/linear-algebra/subspaces-and-spans.html#一次結合",
-    "title": "部分空間と生成系",
-    "section": "3 一次結合",
-    "text": "3 一次結合\nベクトル \\(\\boldsymbol{v}_1,\\dots,\\boldsymbol{v}_k\\) に対し、\n\\[\na_1\\boldsymbol{v}_1+\\cdots+a_k\\boldsymbol{v}_k\n\\]\nを一次結合と呼びます。"
-  },
-  {
-    "objectID": "theory/linear-algebra/subspaces-and-spans.html#生成される部分空間",
-    "href": "theory/linear-algebra/subspaces-and-spans.html#生成される部分空間",
-    "title": "部分空間と生成系",
-    "section": "4 生成される部分空間",
-    "text": "4 生成される部分空間\nすべての一次結合の集合を\n\\[\n\\operatorname{span}\n\\{\\boldsymbol{v}_1,\\dots,\\boldsymbol{v}_k\\}\n\\]\nと書きます。\nこの集合は必ず部分空間です。"
-  },
-  {
-    "objectID": "theory/linear-algebra/subspaces-and-spans.html#パラメータ表示から生成系を求める",
-    "href": "theory/linear-algebra/subspaces-and-spans.html#パラメータ表示から生成系を求める",
-    "title": "部分空間と生成系",
-    "section": "5 パラメータ表示から生成系を求める",
-    "text": "5 パラメータ表示から生成系を求める\n例えば、\n\\[\n\\begin{bmatrix}\n5x\\\\\n2y\\\\\n-x+3y\n\\end{bmatrix}\n\\]\nは、\n\\[\nx\n\\begin{bmatrix}\n5\\\\\n0\\\\\n-1\n\\end{bmatrix}\n+\ny\n\\begin{bmatrix}\n0\\\\\n2\\\\\n3\n\\end{bmatrix}\n\\]\nと書けます。\nしたがって、この集合は\n\\[\n\\operatorname{span}\n\\left\\{\n\\begin{bmatrix}\n5\\\\0\\\\-1\n\\end{bmatrix},\n\\begin{bmatrix}\n0\\\\2\\\\3\n\\end{bmatrix}\n\\right\\}\n\\]\nです。"
-  },
-  {
-    "objectID": "theory/linear-algebra/subspaces-and-spans.html#生成系と基底",
-    "href": "theory/linear-algebra/subspaces-and-spans.html#生成系と基底",
-    "title": "部分空間と生成系",
-    "section": "6 生成系と基底",
-    "text": "6 生成系と基底\n生成系は空間全体を表せればよく、余分なベクトルが入っていても構いません。\n基底は、\n\n空間を生成する\n一次独立である\n\nという二条件を満たす生成系です。\n演習ページへ戻る"
-  },
-  {
-    "objectID": "theory/electromagnetism/nabla-laplacian.html",
-    "href": "theory/electromagnetism/nabla-laplacian.html",
-    "title": "ナブラ・発散・ラプラシアン",
-    "section": "",
-    "text": "直交座標では、ナブラを形式的に\n\\[\n\\nabla\n=\n\\left(\n\\frac{\\partial}{\\partial x},\n\\frac{\\partial}{\\partial y},\n\\frac{\\partial}{\\partial z}\n\\right)\n\\]\nと書きます。\nナブラは単独で一つの物理量を表すというより、後ろに置く関数やベクトル場によって役割が変わる微分演算子です。"
-  },
-  {
-    "objectID": "theory/electromagnetism/nabla-laplacian.html#ナブラとは",
-    "href": "theory/electromagnetism/nabla-laplacian.html#ナブラとは",
-    "title": "ナブラ・発散・ラプラシアン",
-    "section": "",
-    "text": "直交座標では、ナブラを形式的に\n\\[\n\\nabla\n=\n\\left(\n\\frac{\\partial}{\\partial x},\n\\frac{\\partial}{\\partial y},\n\\frac{\\partial}{\\partial z}\n\\right)\n\\]\nと書きます。\nナブラは単独で一つの物理量を表すというより、後ろに置く関数やベクトル場によって役割が変わる微分演算子です。"
-  },
-  {
-    "objectID": "theory/electromagnetism/nabla-laplacian.html#勾配nablaphi",
-    "href": "theory/electromagnetism/nabla-laplacian.html#勾配nablaphi",
-    "title": "ナブラ・発散・ラプラシアン",
-    "section": "2 勾配：\\(\\nabla\\phi\\)",
-    "text": "2 勾配：\\(\\nabla\\phi\\)\nスカラー関数 \\(\\phi\\) にナブラを作用させると、\n\\[\n\\nabla\\phi\n=\n\\left(\n\\frac{\\partial\\phi}{\\partial x},\n\\frac{\\partial\\phi}{\\partial y},\n\\frac{\\partial\\phi}{\\partial z}\n\\right)\n\\]\nとなります。\n結果はベクトルです。これは \\(\\phi\\) が最も急に増える方向と、その増加率を表します。\n\n\n\n\n\nflowchart LR\n  A[スカラー φ] --&gt;|勾配 grad| B[ベクトル ∇φ]"
-  },
-  {
-    "objectID": "theory/electromagnetism/nabla-laplacian.html#発散nablacdotboldsymbola",
-    "href": "theory/electromagnetism/nabla-laplacian.html#発散nablacdotboldsymbola",
-    "title": "ナブラ・発散・ラプラシアン",
-    "section": "3 発散：\\(\\nabla\\cdot\\boldsymbol{A}\\)",
-    "text": "3 発散：\\(\\nabla\\cdot\\boldsymbol{A}\\)\nベクトル場\n\\[\n\\boldsymbol{A}=(A_x,A_y,A_z)\n\\]\nに対し、\n\\[\n\\nabla\\cdot\\boldsymbol{A}\n=\n\\frac{\\partial A_x}{\\partial x}\n+\n\\frac{\\partial A_y}{\\partial y}\n+\n\\frac{\\partial A_z}{\\partial z}\n\\]\nです。\n結果はスカラーです。発散は、その点からベクトル場がどれだけ湧き出しているかを表します。\n\n\n\n\n\nflowchart LR\n  A[ベクトル A] --&gt;|発散 div| B[スカラー ∇·A]"
-  },
-  {
-    "objectID": "theory/electromagnetism/nabla-laplacian.html#ラプラシアンnabla2phi",
-    "href": "theory/electromagnetism/nabla-laplacian.html#ラプラシアンnabla2phi",
-    "title": "ナブラ・発散・ラプラシアン",
-    "section": "4 ラプラシアン：\\(\\nabla^2\\phi\\)",
-    "text": "4 ラプラシアン：\\(\\nabla^2\\phi\\)\nスカラー関数に勾配を作用させるとベクトル \\(\\nabla\\phi\\) が得られます。そのベクトルの発散を取ると、\n\\[\n\\nabla\\cdot(\\nabla\\phi)\n\\]\nとなります。\nこれを\n\\[\n\\nabla^2\\phi\n\\]\nと書き、ラプラシアンと呼びます。\n直交座標では、\n\\[\n\\boxed{\n\\nabla^2\\phi\n=\n\\frac{\\partial^2\\phi}{\\partial x^2}\n+\n\\frac{\\partial^2\\phi}{\\partial y^2}\n+\n\\frac{\\partial^2\\phi}{\\partial z^2}\n}\n\\]\nです。\n\n\n\n\n\nflowchart LR\n  A[スカラー φ] --&gt;|勾配| B[ベクトル ∇φ]\n  B --&gt;|発散| C[スカラー ∇²φ]"
-  },
-  {
-    "objectID": "theory/electromagnetism/nabla-laplacian.html#一次元での意味",
-    "href": "theory/electromagnetism/nabla-laplacian.html#一次元での意味",
-    "title": "ナブラ・発散・ラプラシアン",
-    "section": "5 一次元での意味",
-    "text": "5 一次元での意味\n一次元では、\n\\[\n\\nabla^2\\phi\n\\longrightarrow\n\\frac{d^2\\phi}{dx^2}\n\\]\nです。\n二階微分はグラフの曲がり方を表します。\n\n\\(\\phi''&gt;0\\)：下に凸\n\\(\\phi''&lt;0\\)：上に凸\n\\(\\phi''=0\\)：直線\n\nポアソン方程式\n\\[\n\\phi''(x)\n=\n-\\frac{\\rho(x)}{\\varepsilon_0}\n\\]\nは、電荷密度がポテンシャルの曲がり方を決めることを表します。"
-  },
-  {
-    "objectID": "theory/electromagnetism/nabla-laplacian.html#例",
-    "href": "theory/electromagnetism/nabla-laplacian.html#例",
-    "title": "ナブラ・発散・ラプラシアン",
-    "section": "6 例",
-    "text": "6 例\n\\[\n\\phi=x^2+y^2+z^2\n\\]\nなら、\n\\[\n\\frac{\\partial^2\\phi}{\\partial x^2}=2,\n\\qquad\n\\frac{\\partial^2\\phi}{\\partial y^2}=2,\n\\qquad\n\\frac{\\partial^2\\phi}{\\partial z^2}=2\n\\]\nなので、\n\\[\n\\nabla^2\\phi=6\n\\]\nです。\n一方、\n\\[\n\\phi=x^2-y^2\n\\]\nなら、\n\\[\n\\nabla^2\\phi=2-2=0\n\\]\nです。この関数はラプラス方程式を満たします。"
-  },
-  {
-    "objectID": "theory/electromagnetism/nabla-laplacian.html#線形性",
-    "href": "theory/electromagnetism/nabla-laplacian.html#線形性",
-    "title": "ナブラ・発散・ラプラシアン",
-    "section": "7 線形性",
-    "text": "7 線形性\nラプラシアンには、\n\\[\n\\nabla^2(a\\phi+b\\chi)\n=\na\\nabla^2\\phi+b\\nabla^2\\chi\n\\]\nという線形性があります。\n特に、\n\\[\n\\nabla^2(\\phi_2-\\phi_1)\n=\n\\nabla^2\\phi_2-\\nabla^2\\phi_1\n\\]\nです。\nこの性質が、一意性の証明で二つの解の差を考える根拠です。\n問題解説へ戻る"
-  },
-  {
-    "objectID": "theory/electromagnetism/boundary-value-problems.html",
-    "href": "theory/electromagnetism/boundary-value-problems.html",
-    "title": "境界値問題と一意性定理",
-    "section": "",
-    "text": "簡単な例として、\n\\[\n\\frac{d^2y}{dx^2}=0\n\\]\nを考えます。\n積分すると、\n\\[\ny=ax+b\n\\]\nです。\\(a,b\\) は自由なので、微分方程式だけでは解は一つに決まりません。\nそこで、端点での値などの追加条件が必要です。偏微分方程式では、この追加条件を境界条件と呼びます。"
-  },
-  {
-    "objectID": "theory/electromagnetism/boundary-value-problems.html#微分方程式だけでは解は決まらない",
-    "href": "theory/electromagnetism/boundary-value-problems.html#微分方程式だけでは解は決まらない",
-    "title": "境界値問題と一意性定理",
-    "section": "",
-    "text": "簡単な例として、\n\\[\n\\frac{d^2y}{dx^2}=0\n\\]\nを考えます。\n積分すると、\n\\[\ny=ax+b\n\\]\nです。\\(a,b\\) は自由なので、微分方程式だけでは解は一つに決まりません。\nそこで、端点での値などの追加条件が必要です。偏微分方程式では、この追加条件を境界条件と呼びます。"
-  },
-  {
-    "objectID": "theory/electromagnetism/boundary-value-problems.html#dirichlet-neumann",
-    "href": "theory/electromagnetism/boundary-value-problems.html#dirichlet-neumann",
-    "title": "境界値問題と一意性定理",
-    "section": "2 ディリクレ境界条件",
-    "text": "2 ディリクレ境界条件\n境界上で関数そのものを指定する条件です。\n\\[\n\\left.\\phi\\right|_S=g\n\\]\nポアソン方程式\n\\[\n\\nabla^2\\phi\n=\n-\\frac{\\rho}{\\varepsilon_0}\n\\]\nとディリクレ境界条件を組み合わせた問題を、ディリクレ境界値問題と呼びます。\n今回の問題はこの型です。\n\n2.1 一意性\n同じ \\(\\rho\\) と同じ境界値 \\(g\\) を満たす二つの解の差 \\(\\psi\\) は、\n\\[\n\\nabla^2\\psi=0,\n\\qquad\n\\psi|_S=0\n\\]\nを満たします。\nグリーンの第一恒等式から \\(\\nabla\\psi=0\\) となり、境界値より \\(\\psi=0\\) です。したがって解は一意です。"
-  },
-  {
-    "objectID": "theory/electromagnetism/boundary-value-problems.html#ノイマン境界条件",
-    "href": "theory/electromagnetism/boundary-value-problems.html#ノイマン境界条件",
-    "title": "境界値問題と一意性定理",
-    "section": "3 ノイマン境界条件",
-    "text": "3 ノイマン境界条件\n境界の法線方向微分を指定する条件です。\n\\[\n\\left.\n\\frac{\\partial\\phi}{\\partial n}\n\\right|_S\n=h\n\\]\nここで、\n\\[\n\\frac{\\partial\\phi}{\\partial n}\n=\n\\nabla\\phi\\cdot\\boldsymbol{n}\n\\]\nです。\n静電場では、\n\\[\n\\boldsymbol{E}=-\\nabla\\phi\n\\]\nなので、法線方向の電場成分を指定する条件に対応します。\n\n3.1 なぜ定数の自由が残るか\n\\(\\phi\\) が解なら、\n\\[\n\\phi+C\n\\]\nも同じ法線微分を持ちます。\n\\[\n\\frac{\\partial}{\\partial n}(\\phi+C)\n=\n\\frac{\\partial\\phi}{\\partial n}\n\\]\nしたがって、ノイマン問題では一般に、解は加法定数を除いて一意です。"
-  },
-  {
-    "objectID": "theory/electromagnetism/boundary-value-problems.html#ノイマン問題の整合条件",
-    "href": "theory/electromagnetism/boundary-value-problems.html#ノイマン問題の整合条件",
-    "title": "境界値問題と一意性定理",
-    "section": "4 ノイマン問題の整合条件",
-    "text": "4 ノイマン問題の整合条件\nポアソン方程式を領域で積分すると、\n\\[\n\\iiint_V\\nabla^2\\phi\\,dV\n=\n-\\frac{1}{\\varepsilon_0}\n\\iiint_V\\rho\\,dV\n\\]\nです。\n発散定理より、\n\\[\n\\iint_S\\nabla\\phi\\cdot d\\boldsymbol{S}\n=\n-\\frac{Q_{\\mathrm{in}}}{\\varepsilon_0}\n\\]\nです。\nしたがって、境界上で指定する法線微分は、領域内の総電荷と矛盾しない必要があります。"
-  },
-  {
-    "objectID": "theory/electromagnetism/boundary-value-problems.html#存在と一意性の違い",
-    "href": "theory/electromagnetism/boundary-value-problems.html#存在と一意性の違い",
-    "title": "境界値問題と一意性定理",
-    "section": "5 存在と一意性の違い",
-    "text": "5 存在と一意性の違い\n\n5.1 存在\n条件を満たす解が少なくとも一つあることです。\n\n\n5.2 一意性\n条件を満たす解が二つ以上ないことです。\n一意性を証明しても、解の存在までは自動的には保証されません。\nたとえば「条件を満たすものは高々一つ」と分かっても、「実際に一つある」とは限らないからです。"
-  },
-  {
-    "objectID": "theory/electromagnetism/boundary-value-problems.html#線形方程式で差を考える一般原理",
-    "href": "theory/electromagnetism/boundary-value-problems.html#線形方程式で差を考える一般原理",
-    "title": "境界値問題と一意性定理",
-    "section": "6 線形方程式で差を考える一般原理",
-    "text": "6 線形方程式で差を考える一般原理\n線形作用素 \\(L\\) に対し、\n\\[\nL\\phi=s\n\\]\nを考えます。\n二つの解 \\(\\phi_1,\\phi_2\\) が同じ右辺 \\(s\\) を満たすなら、\n\\[\nL(\\phi_2-\\phi_1)\n=\nL\\phi_2-L\\phi_1\n=s-s=0\n\\]\nです。\nしたがって、一意性問題は斉次方程式\n\\[\nL\\psi=0\n\\]\nの解が境界条件のもとで \\(\\psi=0\\) だけか、という問題に帰着します。\nこの考え方は、\n\nポアソン方程式\n熱方程式\n波動方程式\nシュレーディンガー方程式\n\nなど、多くの線形偏微分方程式で使われます。"
-  },
-  {
-    "objectID": "theory/electromagnetism/boundary-value-problems.html#最大値原理による別証明",
-    "href": "theory/electromagnetism/boundary-value-problems.html#最大値原理による別証明",
-    "title": "境界値問題と一意性定理",
-    "section": "7 最大値原理による別証明",
-    "text": "7 最大値原理による別証明\nラプラス方程式を満たす調和関数は、領域内部で境界値を超える最大値や最小値を取れない、という最大値原理があります。\n\\(\\psi\\) が\n\\[\n\\nabla^2\\psi=0\n\\]\nを満たし、境界上で\n\\[\n\\psi=0\n\\]\nなら、最大値も最小値も0です。したがって、\n\\[\n\\psi=0\n\\]\nとなります。\nこれはグリーンの恒等式とは別の一意性証明です。\n\n\n\n\n\n\nNote今回の答案では\n\n\n\n問題文でグリーンの恒等式が与えられているため、試験答案ではエネルギー積分を用いる証明を書くのが自然です。\n\n\n問題解説へ戻る"
-  },
-  {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About",
@@ -336,18 +126,18 @@
     "text": "1 運用ルール\n\nAI に出力させた .qmd は notes/ に入れる\n1つのテーマにつき1ファイルにする\nファイル名は英数字とハイフンで付ける\n迷ったら「定義」「式変形」「直感」「例」「疑問」を見出しにする"
   },
   {
-    "objectID": "notes/german/index.html",
-    "href": "notes/german/index.html",
-    "title": "ドイツ語ノート",
+    "objectID": "notes/thermodynamics/index.html",
+    "href": "notes/thermodynamics/index.html",
+    "title": "熱力学ノート",
     "section": "",
-    "text": "発音、文法、語彙、読解、作文練習のノートをここに増やしていきます。"
+    "text": "状態量、熱力学第一法則、エントロピー、自由エネルギーのノートをここに増やしていきます。"
   },
   {
-    "objectID": "notes/german/index.html#置き場",
-    "href": "notes/german/index.html#置き場",
-    "title": "ドイツ語ノート",
+    "objectID": "notes/thermodynamics/index.html#置き場",
+    "href": "notes/thermodynamics/index.html#置き場",
+    "title": "熱力学ノート",
     "section": "",
-    "text": "発音、文法、語彙、読解、作文練習のノートをここに増やしていきます。"
+    "text": "状態量、熱力学第一法則、エントロピー、自由エネルギーのノートをここに増やしていきます。"
   },
   {
     "objectID": "notes/linear-algebra/math-foundations-exercise-1.html",
@@ -462,123 +252,39 @@
     "text": "5.4 直和\n三つ以上の場合は、\n\\[\n\\boldsymbol{w}_1+\\cdots+\\boldsymbol{w}_k=\\boldsymbol{0}\n\\]\nから各 \\(\\boldsymbol{w}_i=\\boldsymbol{0}\\) が言えるか確認します。"
   },
   {
-    "objectID": "notes/electromagnetism/poisson-equation-uniqueness.html",
-    "href": "notes/electromagnetism/poisson-equation-uniqueness.html",
-    "title": "ポアソン方程式の導出と一意性定理",
+    "objectID": "notes/electromagnetism/index.html",
+    "href": "notes/electromagnetism/index.html",
+    "title": "電磁気学",
     "section": "",
-    "text": "静電ポテンシャルの基本方程式\n\\[\n\\nabla^2\\phi=-\\frac{\\rho}{\\varepsilon_0}\n\\]\nについて、次を示します。\n\nマクスウェル方程式と静電ポテンシャルの定義から、この方程式を導く。\n領域 \\(V\\) 内の電荷密度 \\(\\rho\\) と、その境界面 \\(S\\) 上のポテンシャル \\(\\phi|_S\\) が与えられると、領域内のポテンシャルが一意に定まることを示す。\n\n使用してよい恒等式は\n\\[\n\\iiint_V\\psi\\nabla^2\\psi\\,dV\n=\n\\iint_S(\\psi\\nabla\\psi)\\cdot d\\boldsymbol{S}\n-\n\\iiint_V|\\nabla\\psi|^2\\,dV\n\\]\nです。\n\n\n\n\n\n\nTipこの問題の核心\n\n\n\n一意性を示すときは、解を直接求めるのではなく、二つの解が存在したと仮定して、その差が0になることを示します。"
+    "text": "この単元では、電荷が作る電場を、静電ポテンシャルという一つのスカラー量で表す方法を学びます。その中心となる方程式が\n\\[\n\\nabla^2\\phi=-\\frac{\\rho}{\\varepsilon_0}\n\\]\nです。これをポアソン方程式と呼びます。\n\n\n\n\n\n\nNoteこの問題の位置づけ\n\n\n\nポアソン方程式は量子力学ではなく、古典電磁気学の静電気学に属します。ただし、偏微分方程式・境界条件・一意性という考え方は、量子力学のシュレーディンガー方程式を学ぶときにも重要です。"
   },
   {
-    "objectID": "notes/electromagnetism/poisson-equation-uniqueness.html#問題",
-    "href": "notes/electromagnetism/poisson-equation-uniqueness.html#問題",
-    "title": "ポアソン方程式の導出と一意性定理",
+    "objectID": "notes/electromagnetism/index.html#この単元で学ぶこと",
+    "href": "notes/electromagnetism/index.html#この単元で学ぶこと",
+    "title": "電磁気学",
     "section": "",
-    "text": "静電ポテンシャルの基本方程式\n\\[\n\\nabla^2\\phi=-\\frac{\\rho}{\\varepsilon_0}\n\\]\nについて、次を示します。\n\nマクスウェル方程式と静電ポテンシャルの定義から、この方程式を導く。\n領域 \\(V\\) 内の電荷密度 \\(\\rho\\) と、その境界面 \\(S\\) 上のポテンシャル \\(\\phi|_S\\) が与えられると、領域内のポテンシャルが一意に定まることを示す。\n\n使用してよい恒等式は\n\\[\n\\iiint_V\\psi\\nabla^2\\psi\\,dV\n=\n\\iint_S(\\psi\\nabla\\psi)\\cdot d\\boldsymbol{S}\n-\n\\iiint_V|\\nabla\\psi|^2\\,dV\n\\]\nです。\n\n\n\n\n\n\nTipこの問題の核心\n\n\n\n一意性を示すときは、解を直接求めるのではなく、二つの解が存在したと仮定して、その差が0になることを示します。"
+    "text": "この単元では、電荷が作る電場を、静電ポテンシャルという一つのスカラー量で表す方法を学びます。その中心となる方程式が\n\\[\n\\nabla^2\\phi=-\\frac{\\rho}{\\varepsilon_0}\n\\]\nです。これをポアソン方程式と呼びます。\n\n\n\n\n\n\nNoteこの問題の位置づけ\n\n\n\nポアソン方程式は量子力学ではなく、古典電磁気学の静電気学に属します。ただし、偏微分方程式・境界条件・一意性という考え方は、量子力学のシュレーディンガー方程式を学ぶときにも重要です。"
   },
   {
-    "objectID": "notes/electromagnetism/poisson-equation-uniqueness.html#準備必要な三つの式",
-    "href": "notes/electromagnetism/poisson-equation-uniqueness.html#準備必要な三つの式",
-    "title": "ポアソン方程式の導出と一意性定理",
-    "section": "2 準備：必要な三つの式",
-    "text": "2 準備：必要な三つの式\n\n2.1 ガウスの法則\n静電場に対するマクスウェル方程式の一つは\n\\[\n\\nabla\\cdot\\boldsymbol{E}\n=\n\\frac{\\rho}{\\varepsilon_0}\n\\]\nです。\n左辺は電場の「湧き出し」、右辺はその場所にある電荷密度を表します。\n詳しくは、ガウスの法則の解説を参照してください。\n\n\n2.2 静電ポテンシャルの定義\n静電場では、電場を\n\\[\n\\boldsymbol{E}=-\\nabla\\phi\n\\]\nと表せます。\n負号は、電場がポテンシャルの低くなる向きを向くことを表します。\n詳しくは、静電ポテンシャルの解説を参照してください。\n\n\n2.3 ラプラシアン\nスカラー関数 \\(\\phi\\) に対し、\n\\[\n\\nabla^2\\phi\n=\n\\nabla\\cdot(\\nabla\\phi)\n\\]\nをラプラシアンと呼びます。直交座標では\n\\[\n\\nabla^2\\phi\n=\n\\frac{\\partial^2\\phi}{\\partial x^2}\n+\n\\frac{\\partial^2\\phi}{\\partial y^2}\n+\n\\frac{\\partial^2\\phi}{\\partial z^2}\n\\]\nです。\n詳しくは、ナブラ・発散・ラプラシアンの解説を参照してください。"
+    "objectID": "notes/electromagnetism/index.html#学習の順序",
+    "href": "notes/electromagnetism/index.html#学習の順序",
+    "title": "電磁気学",
+    "section": "学習の順序",
+    "text": "学習の順序\n\n\n\n\n\n\nflowchart TD\n  A[ガウスの法則] --&gt; B[静電ポテンシャル]\n  B --&gt; C[ナブラ・発散・ラプラシアン]\n  A --&gt; D[ポアソン方程式の導出]\n  B --&gt; D\n  C --&gt; D\n  D --&gt; E[グリーンの第一恒等式]\n  E --&gt; F[一意性定理]\n\n\n\n\n\n\n\nガウスの法則とマクスウェル方程式\n静電ポテンシャルと \\(\\boldsymbol{E}=-\\nabla\\phi\\)\nナブラ・発散・ラプラシアン\nポアソン方程式と一意性定理の問題解説\nグリーンの第一恒等式\n境界値問題と一意性定理"
   },
   {
-    "objectID": "notes/electromagnetism/poisson-equation-uniqueness.html#derive-poisson",
-    "href": "notes/electromagnetism/poisson-equation-uniqueness.html#derive-poisson",
-    "title": "ポアソン方程式の導出と一意性定理",
-    "section": "3 （ア）ポアソン方程式の導出",
-    "text": "3 （ア）ポアソン方程式の導出\nガウスの法則\n\\[\n\\nabla\\cdot\\boldsymbol{E}\n=\n\\frac{\\rho}{\\varepsilon_0}\n\\]\nに、静電ポテンシャルの定義\n\\[\n\\boldsymbol{E}=-\\nabla\\phi\n\\]\nを代入します。\nすると、\n\\[\n\\nabla\\cdot(-\\nabla\\phi)\n=\n\\frac{\\rho}{\\varepsilon_0}\n\\]\nとなります。\n発散は線形なので、負号を外へ出せます。\n\\[\n-\\nabla\\cdot(\\nabla\\phi)\n=\n\\frac{\\rho}{\\varepsilon_0}\n\\]\nここで\n\\[\n\\nabla\\cdot(\\nabla\\phi)=\\nabla^2\\phi\n\\]\nだから、\n\\[\n-\\nabla^2\\phi\n=\n\\frac{\\rho}{\\varepsilon_0}\n\\]\nしたがって、\n\\[\n\\boxed{\n\\nabla^2\\phi\n=\n-\\frac{\\rho}{\\varepsilon_0}\n}\n\\]\nを得ます。これがポアソン方程式です。\n\n\n\n\n\n\nNote電荷がない場所\n\n\n\n\\(\\rho=0\\) の領域では、ポアソン方程式は\n\\[\n\\nabla^2\\phi=0\n\\]\nとなります。これをラプラス方程式と呼びます。"
+    "objectID": "notes/electromagnetism/index.html#到達目標",
+    "href": "notes/electromagnetism/index.html#到達目標",
+    "title": "電磁気学",
+    "section": "到達目標",
+    "text": "到達目標\nこの単元を終えたら、次のことを説明できることを目標にします。\n\nガウスの法則からポアソン方程式を導ける\n\\(\\nabla\\phi\\) と \\(\\nabla^2\\phi\\) の意味を区別できる\n二つの解の差を考える理由を説明できる\nディリクレ境界条件のもとで解が一意になることを証明できる\n「解が存在すること」と「解が一意であること」の違いを理解できる"
   },
   {
-    "objectID": "notes/electromagnetism/poisson-equation-uniqueness.html#イ一意性の証明",
-    "href": "notes/electromagnetism/poisson-equation-uniqueness.html#イ一意性の証明",
-    "title": "ポアソン方程式の導出と一意性定理",
-    "section": "4 （イ）一意性の証明",
-    "text": "4 （イ）一意性の証明\n\n4.1 何を証明すればよいか\n「解が一意である」とは、同じ電荷分布と同じ境界値を満たす二つの異なる解は存在しない、という意味です。\nそこで、あえて二つの解\n\\[\n\\phi_1,\\qquad \\phi_2\n\\]\nがあると仮定します。\n両方とも同じポアソン方程式を満たすので、\n\\[\n\\nabla^2\\phi_1\n=\n-\\frac{\\rho}{\\varepsilon_0},\n\\qquad\n\\nabla^2\\phi_2\n=\n-\\frac{\\rho}{\\varepsilon_0}\n\\]\nです。\nまた、境界 \\(S\\) では同じ値が指定されているため、\n\\[\n\\left.\\phi_1\\right|_S\n=\n\\left.\\phi_2\\right|_S\n\\]\nです。\n目標は\n\\[\n\\phi_1=\\phi_2\n\\]\nを領域全体で示すことです。\n\n\n4.2 Step 1：二つの解の差を定義する\n\\[\n\\psi=\\phi_2-\\phi_1\n\\]\nとおきます。\n差を考える理由は、右辺の電荷密度を打ち消せるからです。\n実際、\n\\[\n\\nabla^2\\psi\n=\n\\nabla^2(\\phi_2-\\phi_1)\n\\]\nであり、ラプラシアンの線形性から\n\\[\n\\nabla^2\\psi\n=\n\\nabla^2\\phi_2-\\nabla^2\\phi_1\n\\]\nです。\n両方に同じポアソン方程式を代入すると、\n\\[\n\\nabla^2\\psi\n=\n-\\frac{\\rho}{\\varepsilon_0}\n-\n\\left(\n-\\frac{\\rho}{\\varepsilon_0}\n\\right)\n=0\n\\]\nしたがって、差 \\(\\psi\\) は領域内でラプラス方程式\n\\[\n\\boxed{\\nabla^2\\psi=0}\n\\]\nを満たします。\n\n\n4.3 Step 2：境界上で差が0になる\n境界上では \\(\\phi_1\\) と \\(\\phi_2\\) が同じ値なので、\n\\[\n\\left.\\psi\\right|_S\n=\n\\left.(\\phi_2-\\phi_1)\\right|_S\n=0\n\\]\nです。\nしたがって、差 \\(\\psi\\) は\n\\[\n\\begin{cases}\n\\nabla^2\\psi=0 & \\text{in }V,\\\\\n\\psi=0 & \\text{on }S\n\\end{cases}\n\\]\nを満たします。\nここまでで問題は、\n\n領域内部でラプラス方程式を満たし、境界上で0である関数は、内部でも必ず0か。\n\nという問題に変わりました。\n\n\n4.4 Step 3：グリーンの第一恒等式を使う\n与えられた恒等式\n\\[\n\\iiint_V\\psi\\nabla^2\\psi\\,dV\n=\n\\iint_S(\\psi\\nabla\\psi)\\cdot d\\boldsymbol{S}\n-\n\\iiint_V|\\nabla\\psi|^2\\,dV\n\\]\nを使います。\n\n4.4.1 左辺\n領域内で \\(\\nabla^2\\psi=0\\) なので、\n\\[\n\\iiint_V\\psi\\nabla^2\\psi\\,dV=0\n\\]\nです。\n\n\n4.4.2 表面積分\n境界上で \\(\\psi=0\\) なので、\n\\[\n\\iint_S(\\psi\\nabla\\psi)\\cdot d\\boldsymbol{S}=0\n\\]\nです。\n\n\n\n\n\n\nWarning重要\n\n\n\n境界上で \\(\\nabla\\psi=0\\) と言っているのではありません。\n積の一方である \\(\\psi\\) が0なので、\\(\\psi\\nabla\\psi\\) 全体が0になります。\n\n\nしたがって恒等式は、\n\\[\n0\n=\n0\n-\n\\iiint_V|\\nabla\\psi|^2\\,dV\n\\]\nとなります。つまり、\n\\[\n\\iiint_V|\\nabla\\psi|^2\\,dV=0\n\\]\nです。\n\n\n\n4.5 Step 4：積分が0なら勾配は0\n\\(|\\nabla\\psi|^2\\) は二乗なので、\n\\[\n|\\nabla\\psi|^2\\geq 0\n\\]\nです。\n非負の量を領域全体で積分した結果が0なら、その量は領域内のすべての点で0でなければなりません。したがって、\n\\[\n|\\nabla\\psi|^2=0\n\\]\nであり、\n\\[\n\\nabla\\psi=\\boldsymbol{0}\n\\]\nです。\n\n\n\n\n\n\nNoteなぜ「ほとんど至る所」ではなく全点か\n\n\n\n積分論だけでは「ほとんど至る所で0」と結論するのが一般的です。しかし、ここでは通常 \\(\\psi\\) は十分滑らかであり、\\(\\nabla\\psi\\) は連続と考えます。もし一点で0でなければ、その近くでも正となり、積分が正になってしまいます。\n\n\n\n\n4.6 Step 5：勾配が0なら定数\n勾配が0であるとは、\n\\[\n\\frac{\\partial\\psi}{\\partial x}\n=\n\\frac{\\partial\\psi}{\\partial y}\n=\n\\frac{\\partial\\psi}{\\partial z}\n=0\n\\]\nということです。\nしたがって、連結な領域 \\(V\\) の中では \\(\\psi\\) は一定です。\n\\[\n\\psi=C\n\\]\nしかし境界上で \\(\\psi=0\\) なので、\n\\[\nC=0\n\\]\nです。\nよって、\n\\[\n\\psi=0\n\\]\nすなわち、\n\\[\n\\phi_2-\\phi_1=0\n\\]\nとなります。したがって、\n\\[\n\\boxed{\\phi_1=\\phi_2}\n\\]\nです。\n以上により、領域内の電荷密度 \\(\\rho\\) と境界上のポテンシャル \\(\\phi|_S\\) が与えられたとき、ポアソン方程式の解は一意に定まることが示されました。"
-  },
-  {
-    "objectID": "notes/electromagnetism/poisson-equation-uniqueness.html#証明全体の流れ",
-    "href": "notes/electromagnetism/poisson-equation-uniqueness.html#証明全体の流れ",
-    "title": "ポアソン方程式の導出と一意性定理",
-    "section": "5 証明全体の流れ",
-    "text": "5 証明全体の流れ\n\n\n\n\n\nflowchart TD\n  A[同じ条件を満たす二つの解&lt;br/&gt;φ₁, φ₂を仮定] --&gt; B[差 ψ=φ₂-φ₁ を定義]\n  B --&gt; C[右辺が打ち消され&lt;br/&gt;∇²ψ=0]\n  B --&gt; D[境界値が同じなので&lt;br/&gt;ψ=0 on S]\n  C --&gt; E[グリーンの第一恒等式]\n  D --&gt; E\n  E --&gt; F[∫V |∇ψ|² dV=0]\n  F --&gt; G[∇ψ=0]\n  G --&gt; H[ψは定数]\n  H --&gt; I[境界で0なので ψ=0]\n  I --&gt; J[φ₁=φ₂]"
-  },
-  {
-    "objectID": "notes/electromagnetism/poisson-equation-uniqueness.html#試験答案としてまとめる場合",
-    "href": "notes/electromagnetism/poisson-equation-uniqueness.html#試験答案としてまとめる場合",
-    "title": "ポアソン方程式の導出と一意性定理",
-    "section": "6 試験答案としてまとめる場合",
-    "text": "6 試験答案としてまとめる場合\n\nガウスの法則と静電ポテンシャルの定義は、それぞれ\n\\[\n\\nabla\\cdot\\boldsymbol{E}=\\frac{\\rho}{\\varepsilon_0},\n\\qquad\n\\boldsymbol{E}=-\\nabla\\phi\n\\]\nである。後者を前者に代入すると、\n\\[\n-\\nabla\\cdot\\nabla\\phi\n=\n-\\nabla^2\\phi\n=\n\\frac{\\rho}{\\varepsilon_0}\n\\]\nであるから、\n\\[\n\\nabla^2\\phi=-\\frac{\\rho}{\\varepsilon_0}\n\\]\nを得る。\n次に、同じ電荷分布 \\(\\rho\\) と同じ境界値を満たす二つの解を \\(\\phi_1,\\phi_2\\) とし、\n\\[\n\\psi=\\phi_2-\\phi_1\n\\]\nとおく。両解のポアソン方程式を引くことにより\n\\[\n\\nabla^2\\psi=0\n\\]\nであり、境界 \\(S\\) 上では\n\\[\n\\psi|_S=0\n\\]\nである。グリーンの第一恒等式より、\n\\[\n\\iiint_V\\psi\\nabla^2\\psi\\,dV\n=\n\\iint_S(\\psi\\nabla\\psi)\\cdot d\\boldsymbol{S}\n-\n\\iiint_V|\\nabla\\psi|^2\\,dV\n\\]\nである。左辺は \\(\\nabla^2\\psi=0\\) より0、表面積分は \\(\\psi|_S=0\\) より0であるため、\n\\[\n\\iiint_V|\\nabla\\psi|^2\\,dV=0\n\\]\nを得る。被積分関数は非負なので \\(\\nabla\\psi=\\boldsymbol{0}\\) である。したがって、連結な領域内で \\(\\psi\\) は定数であり、境界上で0であることから \\(\\psi=0\\) である。よって\n\\[\n\\phi_1=\\phi_2\n\\]\nとなり、解の一意性が示された。"
-  },
-  {
-    "objectID": "notes/electromagnetism/poisson-equation-uniqueness.html#よくある疑問",
-    "href": "notes/electromagnetism/poisson-equation-uniqueness.html#よくある疑問",
-    "title": "ポアソン方程式の導出と一意性定理",
-    "section": "7 よくある疑問",
-    "text": "7 よくある疑問\n\n7.1 一意性を示したなら、解が存在することも示したのか\nいいえ。\n\n存在：条件を満たす解が少なくとも一つある\n一意性：条件を満たす解が二つ以上はない\n\n今回示したのは一意性です。解の存在には、別の議論が必要です。\n境界値問題と一意性定理の詳しい解説\n\n\n7.2 なぜ \\(\\phi_2=\\phi_1+f\\) と書けるのか\n二つの関数の差を\n\\[\nf=\\phi_2-\\phi_1\n\\]\nと定義すれば、必ず\n\\[\n\\phi_2=\\phi_1+f\n\\]\nと書けます。特別な仮定ではなく、単なる差の定義です。\n\n\n7.3 なぜ差はラプラス方程式を満たすのか\nポアソン方程式が線形だからです。同じ右辺を持つ二つの方程式を引くと、右辺が0になります。\n\n\n7.4 境界値がポテンシャルではなく法線微分ならどうなるか\nそれはノイマン境界条件です。この場合、ポテンシャルは一般に加法定数を除いて一意になります。\nディリクレ条件とノイマン条件"
-  },
-  {
-    "objectID": "notes/electromagnetism/poisson-equation-uniqueness.html#関連ページ",
-    "href": "notes/electromagnetism/poisson-equation-uniqueness.html#関連ページ",
-    "title": "ポアソン方程式の導出と一意性定理",
-    "section": "8 関連ページ",
-    "text": "8 関連ページ\n\nガウスの法則\n静電ポテンシャル\nナブラ・発散・ラプラシアン\nグリーンの第一恒等式\n境界値問題と一意性定理"
-  },
-  {
-    "objectID": "notes/thermodynamics/index.html",
-    "href": "notes/thermodynamics/index.html",
-    "title": "熱力学ノート",
-    "section": "",
-    "text": "状態量、熱力学第一法則、エントロピー、自由エネルギーのノートをここに増やしていきます。"
-  },
-  {
-    "objectID": "notes/thermodynamics/index.html#置き場",
-    "href": "notes/thermodynamics/index.html#置き場",
-    "title": "熱力学ノート",
-    "section": "",
-    "text": "状態量、熱力学第一法則、エントロピー、自由エネルギーのノートをここに増やしていきます。"
-  },
-  {
-    "objectID": "notes/calculus/index.html",
-    "href": "notes/calculus/index.html",
-    "title": "微分積分学ノート",
-    "section": "",
-    "text": "極限、微分、積分、多変数解析のノートをここに増やしていきます。"
-  },
-  {
-    "objectID": "notes/calculus/index.html#置き場",
-    "href": "notes/calculus/index.html#置き場",
-    "title": "微分積分学ノート",
-    "section": "",
-    "text": "極限、微分、積分、多変数解析のノートをここに増やしていきます。"
-  },
-  {
-    "objectID": "subjects.html",
-    "href": "subjects.html",
-    "title": "Subjects",
-    "section": "",
-    "text": "線型代数\n    ベクトル空間、行列、線型写像、固有値。\n  \n  \n    \n    微分積分学\n    極限、微分、積分、多変数関数。\n  \n  \n    \n    熱力学\n    熱、仕事、エントロピー、自由エネルギー。\n  \n  \n    \n    電磁気学\n    電場、磁場、Maxwell 方程式。\n  \n  \n    \n    常微分方程式\n    1階方程式、線型方程式、振動。\n  \n  \n    \n    量子力学\n    波動関数、演算子、固有状態、測定。\n  \n  \n    \n    ドイツ語\n    文法、語彙、発音、読解、作文。\n  \n  \n    \n    韓国語\n    ハングル、発音、文法、語彙、会話。"
-  },
-  {
-    "objectID": "subjects.html#科目一覧",
-    "href": "subjects.html#科目一覧",
-    "title": "Subjects",
-    "section": "",
-    "text": "線型代数\n    ベクトル空間、行列、線型写像、固有値。\n  \n  \n    \n    微分積分学\n    極限、微分、積分、多変数関数。\n  \n  \n    \n    熱力学\n    熱、仕事、エントロピー、自由エネルギー。\n  \n  \n    \n    電磁気学\n    電場、磁場、Maxwell 方程式。\n  \n  \n    \n    常微分方程式\n    1階方程式、線型方程式、振動。\n  \n  \n    \n    量子力学\n    波動関数、演算子、固有状態、測定。\n  \n  \n    \n    ドイツ語\n    文法、語彙、発音、読解、作文。\n  \n  \n    \n    韓国語\n    ハングル、発音、文法、語彙、会話。"
-  },
-  {
-    "objectID": "notes/korean/index.html",
-    "href": "notes/korean/index.html",
-    "title": "韓国語ノート",
-    "section": "",
-    "text": "ハングル、発音変化、助詞、用言の活用、会話練習のノートをここに増やしていきます。"
-  },
-  {
-    "objectID": "notes/korean/index.html#置き場",
-    "href": "notes/korean/index.html#置き場",
-    "title": "韓国語ノート",
-    "section": "",
-    "text": "ハングル、発音変化、助詞、用言の活用、会話練習のノートをここに増やしていきます。"
+    "objectID": "notes/electromagnetism/index.html#中心となる問題",
+    "href": "notes/electromagnetism/index.html#中心となる問題",
+    "title": "電磁気学",
+    "section": "中心となる問題",
+    "text": "中心となる問題\n\n\n\n\n\n\nImportant演習問題\n\n\n\n領域 \\(V\\) 内の電荷密度 \\(\\rho\\) と、境界面 \\(S\\) 上の静電ポテンシャル \\(\\phi|_S\\) が与えられているとする。\n\nマクスウェル方程式と静電ポテンシャルの定義から、ポアソン方程式を導け。\n領域内の静電ポテンシャルが一意に決定されることを、グリーンの恒等式を用いて示せ。\n\n\n\n詳しい解答と解説へ進む"
   },
   {
     "objectID": "notes/ordinary-differential-equations/harmonic-oscillator.html",
@@ -609,88 +315,137 @@
     "text": "3 次に調べること\n\n初期条件 \\(x(0)\\) と \\(v(0)\\) から \\(A, B\\) を決める\nエネルギー保存\n減衰振動\n強制振動と共振"
   },
   {
-    "objectID": "notes/electromagnetism/index.html",
-    "href": "notes/electromagnetism/index.html",
-    "title": "電磁気学",
+    "objectID": "notes/german/index.html",
+    "href": "notes/german/index.html",
+    "title": "ドイツ語ノート",
     "section": "",
-    "text": "この単元では、電荷が作る電場を、静電ポテンシャルという一つのスカラー量で表す方法を学びます。その中心となる方程式が\n\\[\n\\nabla^2\\phi=-\\frac{\\rho}{\\varepsilon_0}\n\\]\nです。これをポアソン方程式と呼びます。\n\n\n\n\n\n\nNoteこの問題の位置づけ\n\n\n\nポアソン方程式は量子力学ではなく、古典電磁気学の静電気学に属します。ただし、偏微分方程式・境界条件・一意性という考え方は、量子力学のシュレーディンガー方程式を学ぶときにも重要です。"
+    "text": "発音、文法、語彙、読解、作文練習のノートをここに増やしていきます。"
   },
   {
-    "objectID": "notes/electromagnetism/index.html#この単元で学ぶこと",
-    "href": "notes/electromagnetism/index.html#この単元で学ぶこと",
-    "title": "電磁気学",
+    "objectID": "notes/german/index.html#置き場",
+    "href": "notes/german/index.html#置き場",
+    "title": "ドイツ語ノート",
     "section": "",
-    "text": "この単元では、電荷が作る電場を、静電ポテンシャルという一つのスカラー量で表す方法を学びます。その中心となる方程式が\n\\[\n\\nabla^2\\phi=-\\frac{\\rho}{\\varepsilon_0}\n\\]\nです。これをポアソン方程式と呼びます。\n\n\n\n\n\n\nNoteこの問題の位置づけ\n\n\n\nポアソン方程式は量子力学ではなく、古典電磁気学の静電気学に属します。ただし、偏微分方程式・境界条件・一意性という考え方は、量子力学のシュレーディンガー方程式を学ぶときにも重要です。"
+    "text": "発音、文法、語彙、読解、作文練習のノートをここに増やしていきます。"
   },
   {
-    "objectID": "notes/electromagnetism/index.html#学習の順序",
-    "href": "notes/electromagnetism/index.html#学習の順序",
-    "title": "電磁気学",
-    "section": "学習の順序",
-    "text": "学習の順序\n\n\n\n\n\nflowchart TD\n  A[ガウスの法則] --&gt; B[静電ポテンシャル]\n  B --&gt; C[ナブラ・発散・ラプラシアン]\n  A --&gt; D[ポアソン方程式の導出]\n  B --&gt; D\n  C --&gt; D\n  D --&gt; E[グリーンの第一恒等式]\n  E --&gt; F[一意性定理]\n\n\n\n\n\n\n\nガウスの法則とマクスウェル方程式\n静電ポテンシャルと \\(\\boldsymbol{E}=-\\nabla\\phi\\)\nナブラ・発散・ラプラシアン\nポアソン方程式と一意性定理の問題解説\nグリーンの第一恒等式\n境界値問題と一意性定理"
-  },
-  {
-    "objectID": "notes/electromagnetism/index.html#到達目標",
-    "href": "notes/electromagnetism/index.html#到達目標",
-    "title": "電磁気学",
-    "section": "到達目標",
-    "text": "到達目標\nこの単元を終えたら、次のことを説明できることを目標にします。\n\nガウスの法則からポアソン方程式を導ける\n\\(\\nabla\\phi\\) と \\(\\nabla^2\\phi\\) の意味を区別できる\n二つの解の差を考える理由を説明できる\nディリクレ境界条件のもとで解が一意になることを証明できる\n「解が存在すること」と「解が一意であること」の違いを理解できる"
-  },
-  {
-    "objectID": "notes/electromagnetism/index.html#中心となる問題",
-    "href": "notes/electromagnetism/index.html#中心となる問題",
-    "title": "電磁気学",
-    "section": "中心となる問題",
-    "text": "中心となる問題\n\n\n\n\n\n\nImportant演習問題\n\n\n\n領域 \\(V\\) 内の電荷密度 \\(\\rho\\) と、境界面 \\(S\\) 上の静電ポテンシャル \\(\\phi|_S\\) が与えられているとする。\n\nマクスウェル方程式と静電ポテンシャルの定義から、ポアソン方程式を導け。\n領域内の静電ポテンシャルが一意に決定されることを、グリーンの恒等式を用いて示せ。\n\n\n\n詳しい解答と解説へ進む"
-  },
-  {
-    "objectID": "notes/linear-algebra/index.html",
-    "href": "notes/linear-algebra/index.html",
-    "title": "線形代数",
+    "objectID": "theory/linear-algebra/sums-and-direct-sums.html",
+    "href": "theory/linear-algebra/sums-and-direct-sums.html",
+    "title": "部分空間の和と直和",
     "section": "",
-    "text": "線形代数では、数の組だけでなく、複素数・多項式・行列・関数なども、共通の規則のもとで「ベクトル」として扱います。\nこの単元では、特に次を扱います。\n\nベクトル空間の判定\n部分空間の三条件\n一次結合と生成系\n多項式空間\n部分空間の和と直和\n反例を用いた命題の否定"
+    "text": "\\(W_1,W_2\\) を \\(V\\) の部分空間とするとき、\n\\[\nW_1+W_2\n=\n\\{\\boldsymbol{w}_1+\\boldsymbol{w}_2\n\\mid\n\\boldsymbol{w}_1\\in W_1,\\\n\\boldsymbol{w}_2\\in W_2\\}\n\\]\nと定義します。\nこれは必ず部分空間です。"
   },
   {
-    "objectID": "notes/linear-algebra/index.html#この単元で学ぶこと",
-    "href": "notes/linear-algebra/index.html#この単元で学ぶこと",
-    "title": "線形代数",
+    "objectID": "theory/linear-algebra/sums-and-direct-sums.html#部分空間の和",
+    "href": "theory/linear-algebra/sums-and-direct-sums.html#部分空間の和",
+    "title": "部分空間の和と直和",
     "section": "",
-    "text": "線形代数では、数の組だけでなく、複素数・多項式・行列・関数なども、共通の規則のもとで「ベクトル」として扱います。\nこの単元では、特に次を扱います。\n\nベクトル空間の判定\n部分空間の三条件\n一次結合と生成系\n多項式空間\n部分空間の和と直和\n反例を用いた命題の否定"
+    "text": "\\(W_1,W_2\\) を \\(V\\) の部分空間とするとき、\n\\[\nW_1+W_2\n=\n\\{\\boldsymbol{w}_1+\\boldsymbol{w}_2\n\\mid\n\\boldsymbol{w}_1\\in W_1,\\\n\\boldsymbol{w}_2\\in W_2\\}\n\\]\nと定義します。\nこれは必ず部分空間です。"
   },
   {
-    "objectID": "notes/linear-algebra/index.html#学習順序",
-    "href": "notes/linear-algebra/index.html#学習順序",
-    "title": "線形代数",
-    "section": "学習順序",
-    "text": "学習順序\n\n\n\n\n\nflowchart TD\n  A[ベクトル空間の定義] --&gt; B[部分空間の判定]\n  B --&gt; C[一次結合と生成系]\n  C --&gt; D[多項式空間]\n  B --&gt; E[部分空間の和]\n  E --&gt; F[直和]\n  A --&gt; G[数学基礎理論演習1]\n  B --&gt; G\n  C --&gt; G\n  D --&gt; G\n  F --&gt; G"
+    "objectID": "theory/linear-algebra/sums-and-direct-sums.html#和集合との違い",
+    "href": "theory/linear-algebra/sums-and-direct-sums.html#和集合との違い",
+    "title": "部分空間の和と直和",
+    "section": "2 和集合との違い",
+    "text": "2 和集合との違い\n\\[\nW_1\\cup W_2\n\\]\nは、\\(W_1\\) または \\(W_2\\) のどちらかに入るベクトルの集合です。\n一方、\n\\[\nW_1+W_2\n\\]\nは、\\(W_1\\) のベクトルと \\(W_2\\) のベクトルを足したもの全体です。\n一般に、\n\\[\nW_1\\cup W_2\n\\]\nは部分空間ではありません。\n部分空間になるのは、\n\\[\nW_1\\subset W_2\n\\]\nまたは\n\\[\nW_2\\subset W_1\n\\]\nのときに限ります。"
   },
   {
-    "objectID": "notes/linear-algebra/index.html#ページ一覧",
-    "href": "notes/linear-algebra/index.html#ページ一覧",
-    "title": "線形代数",
-    "section": "ページ一覧",
-    "text": "ページ一覧\n\n数学基礎理論演習１\nベクトル空間の定義と判定\n部分空間と生成系\n多項式空間\n部分空間の和と直和"
+    "objectID": "theory/linear-algebra/sums-and-direct-sums.html#二つの部分空間の直和",
+    "href": "theory/linear-algebra/sums-and-direct-sums.html#二つの部分空間の直和",
+    "title": "部分空間の和と直和",
+    "section": "3 二つの部分空間の直和",
+    "text": "3 二つの部分空間の直和\n\\[\nV=W_1+W_2\n\\]\nかつ\n\\[\nW_1\\cap W_2=\\{\\boldsymbol{0}\\}\n\\]\nなら、\n\\[\nV=W_1\\oplus W_2\n\\]\nと書きます。\nこれは、任意の \\(\\boldsymbol{v}\\in V\\) が\n\\[\n\\boldsymbol{v}\n=\n\\boldsymbol{w}_1+\\boldsymbol{w}_2\n\\]\nと一意に表されることと同値です。"
   },
   {
-    "objectID": "notes/linear-algebra/index.html#到達目標",
-    "href": "notes/linear-algebra/index.html#到達目標",
-    "title": "線形代数",
-    "section": "到達目標",
-    "text": "到達目標\n\n集合がベクトル空間か判定できる\n部分空間の三条件を使える\n反例を挙げて部分空間でないことを示せる\nパラメータ表示から生成系を求められる\n多項式の条件を係数条件に直せる\n三つ以上の部分空間の直和条件を説明できる"
+    "objectID": "theory/linear-algebra/sums-and-direct-sums.html#三つの部分空間の直和",
+    "href": "theory/linear-algebra/sums-and-direct-sums.html#三つの部分空間の直和",
+    "title": "部分空間の和と直和",
+    "section": "4 三つの部分空間の直和",
+    "text": "4 三つの部分空間の直和\n三つの場合、\n\\[\nV=W_1\\oplus W_2\\oplus W_3\n\\]\nであるためには、\n\\[\n\\boldsymbol{w}_1+\\boldsymbol{w}_2+\\boldsymbol{w}_3\n=\n\\boldsymbol{0}\n\\]\nならば、\n\\[\n\\boldsymbol{w}_1\n=\n\\boldsymbol{w}_2\n=\n\\boldsymbol{w}_3\n=\n\\boldsymbol{0}\n\\]\nとなる必要があります。\n同値な条件の一つは、\n\\[\nW_1\\cap(W_2+W_3)=\\{\\boldsymbol{0}\\}\n\\]\nです。"
   },
   {
-    "objectID": "notes/quantum-mechanics/index.html",
-    "href": "notes/quantum-mechanics/index.html",
-    "title": "量子力学ノート",
+    "objectID": "theory/linear-algebra/sums-and-direct-sums.html#ペアごとの共通部分が0でも不十分",
+    "href": "theory/linear-algebra/sums-and-direct-sums.html#ペアごとの共通部分が0でも不十分",
+    "title": "部分空間の和と直和",
+    "section": "5 ペアごとの共通部分が0でも不十分",
+    "text": "5 ペアごとの共通部分が0でも不十分\n\\(\\mathbb{R}^2\\) で、\n\\[\nW_1=\\operatorname{span}\\{(1,0)\\},\n\\]\n\\[\nW_2=\\operatorname{span}\\{(0,1)\\},\n\\]\n\\[\nW_3=\\operatorname{span}\\{(1,1)\\}\n\\]\nとします。\n異なる直線同士は原点でしか交わらないので、ペアごとの共通部分はすべて \\(\\{\\boldsymbol{0}\\}\\) です。\nしかし、\n\\[\n(1,0)+(0,1)-(1,1)=(0,0)\n\\]\nという非自明な関係があるため、直和ではありません。\n演習ページへ戻る"
+  },
+  {
+    "objectID": "theory/linear-algebra/polynomial-spaces.html",
+    "href": "theory/linear-algebra/polynomial-spaces.html",
+    "title": "多項式空間",
     "section": "",
-    "text": "波動関数、演算子、固有値問題、シュレディンガー方程式のノートをここに増やしていきます。"
+    "text": "\\(\\mathbb{R}[x]_n\\) は、次数が \\(n\\) 以下の実係数多項式全体です。\n例えば、\n\\[\n\\mathbb{R}[x]_3\n=\n\\{a+bx+cx^2+dx^3\\mid a,b,c,d\\in\\mathbb{R}\\}\n\\]\nです。\n標準基底は\n\\[\n\\{1,x,x^2,x^3\\}\n\\]\nなので、\n\\[\n\\dim\\mathbb{R}[x]_3=4\n\\]\nです。"
   },
   {
-    "objectID": "notes/quantum-mechanics/index.html#置き場",
-    "href": "notes/quantum-mechanics/index.html#置き場",
-    "title": "量子力学ノート",
+    "objectID": "theory/linear-algebra/polynomial-spaces.html#mathbbrx_nとは",
+    "href": "theory/linear-algebra/polynomial-spaces.html#mathbbrx_nとは",
+    "title": "多項式空間",
     "section": "",
-    "text": "波動関数、演算子、固有値問題、シュレディンガー方程式のノートをここに増やしていきます。"
+    "text": "\\(\\mathbb{R}[x]_n\\) は、次数が \\(n\\) 以下の実係数多項式全体です。\n例えば、\n\\[\n\\mathbb{R}[x]_3\n=\n\\{a+bx+cx^2+dx^3\\mid a,b,c,d\\in\\mathbb{R}\\}\n\\]\nです。\n標準基底は\n\\[\n\\{1,x,x^2,x^3\\}\n\\]\nなので、\n\\[\n\\dim\\mathbb{R}[x]_3=4\n\\]\nです。"
+  },
+  {
+    "objectID": "theory/linear-algebra/polynomial-spaces.html#条件-f10",
+    "href": "theory/linear-algebra/polynomial-spaces.html#条件-f10",
+    "title": "多項式空間",
+    "section": "2 条件 \\(f(1)=0\\)",
+    "text": "2 条件 \\(f(1)=0\\)\n因数定理より、\n\\[\nf(1)=0\n\\]\nであることと、\\(f(x)\\) が \\(x-1\\) で割り切れることは同値です。\n\\(f\\in\\mathbb{R}[x]_3\\) なら、\n\\[\nf(x)=(x-1)(a+bx+cx^2)\n\\]\nと書けます。\nしたがって、\n\\[\nW\n=\n\\operatorname{span}\n\\{x-1,\\ x(x-1),\\ x^2(x-1)\\}\n\\]\nです。\n展開すると、\n\\[\nW\n=\n\\operatorname{span}\n\\{x-1,\\ x^2-x,\\ x^3-x^2\\}\n\\]\nです。"
+  },
+  {
+    "objectID": "theory/linear-algebra/polynomial-spaces.html#条件fx-f0がx2で割り切れる",
+    "href": "theory/linear-algebra/polynomial-spaces.html#条件fx-f0がx2で割り切れる",
+    "title": "多項式空間",
+    "section": "3 条件「\\(f(x)-f(0)\\)が\\(x^2\\)で割り切れる」",
+    "text": "3 条件「\\(f(x)-f(0)\\)が\\(x^2\\)で割り切れる」\n一般に、\n\\[\nf(x)\n=\na_0+a_1x+a_2x^2+a_3x^3+a_4x^4\n\\]\nと書けます。\nこのとき、\n\\[\nf(0)=a_0\n\\]\nなので、\n\\[\nf(x)-f(0)\n=\na_1x+a_2x^2+a_3x^3+a_4x^4\n\\]\nです。\nこれが \\(x^2\\) で割り切れるためには、一次の項が消えればよいので、\n\\[\na_1=0\n\\]\nです。\nしたがって、\n\\[\nf(x)\n=\na_0+a_2x^2+a_3x^3+a_4x^4\n\\]\nであり、\n\\[\nW\n=\n\\operatorname{span}\n\\{1,x^2,x^3,x^4\\}\n\\]\nです。"
+  },
+  {
+    "objectID": "theory/linear-algebra/polynomial-spaces.html#線形写像の核として見る",
+    "href": "theory/linear-algebra/polynomial-spaces.html#線形写像の核として見る",
+    "title": "多項式空間",
+    "section": "4 線形写像の核として見る",
+    "text": "4 線形写像の核として見る\n写像\n\\[\nT:\\mathbb{R}[x]_3\\to\\mathbb{R},\n\\qquad\nT(f)=f(1)\n\\]\nは線形写像です。\n条件 \\(f(1)=0\\) を満たす多項式全体は、\n\\[\n\\ker T\n\\]\nです。\n線形写像の核は必ず部分空間なので、この見方でも部分空間であることが分かります。\n演習ページへ戻る"
+  },
+  {
+    "objectID": "theory/electromagnetism/greens-first-identity.html",
+    "href": "theory/electromagnetism/greens-first-identity.html",
+    "title": "グリーンの第一恒等式",
+    "section": "",
+    "text": "十分滑らかなスカラー関数 \\(u,v\\) に対し、グリーンの第一恒等式は\n\\[\n\\iiint_V\n\\left(\nu\\nabla^2v+\\nabla u\\cdot\\nabla v\n\\right)dV\n=\n\\iint_S\nu\\nabla v\\cdot d\\boldsymbol{S}\n\\]\nです。\n整理すると、\n\\[\n\\boxed{\n\\iiint_Vu\\nabla^2v\\,dV\n=\n\\iint_Su\\nabla v\\cdot d\\boldsymbol{S}\n-\n\\iiint_V\\nabla u\\cdot\\nabla v\\,dV\n}\n\\]\nとなります。\n\\(u=v=\\psi\\) とすれば、\n\\[\n\\iiint_V\\psi\\nabla^2\\psi\\,dV\n=\n\\iint_S(\\psi\\nabla\\psi)\\cdot d\\boldsymbol{S}\n-\n\\iiint_V|\\nabla\\psi|^2\\,dV\n\\]\nです。"
+  },
+  {
+    "objectID": "theory/electromagnetism/greens-first-identity.html#恒等式",
+    "href": "theory/electromagnetism/greens-first-identity.html#恒等式",
+    "title": "グリーンの第一恒等式",
+    "section": "",
+    "text": "十分滑らかなスカラー関数 \\(u,v\\) に対し、グリーンの第一恒等式は\n\\[\n\\iiint_V\n\\left(\nu\\nabla^2v+\\nabla u\\cdot\\nabla v\n\\right)dV\n=\n\\iint_S\nu\\nabla v\\cdot d\\boldsymbol{S}\n\\]\nです。\n整理すると、\n\\[\n\\boxed{\n\\iiint_Vu\\nabla^2v\\,dV\n=\n\\iint_Su\\nabla v\\cdot d\\boldsymbol{S}\n-\n\\iiint_V\\nabla u\\cdot\\nabla v\\,dV\n}\n\\]\nとなります。\n\\(u=v=\\psi\\) とすれば、\n\\[\n\\iiint_V\\psi\\nabla^2\\psi\\,dV\n=\n\\iint_S(\\psi\\nabla\\psi)\\cdot d\\boldsymbol{S}\n-\n\\iiint_V|\\nabla\\psi|^2\\,dV\n\\]\nです。"
+  },
+  {
+    "objectID": "theory/electromagnetism/greens-first-identity.html#どこから出てくるか",
+    "href": "theory/electromagnetism/greens-first-identity.html#どこから出てくるか",
+    "title": "グリーンの第一恒等式",
+    "section": "2 どこから出てくるか",
+    "text": "2 どこから出てくるか\n積の発散について、\n\\[\n\\nabla\\cdot(u\\nabla v)\n=\n\\nabla u\\cdot\\nabla v\n+\nu\\nabla^2v\n\\]\nが成立します。\nこれは一次元の積の微分\n\\[\n\\frac{d}{dx}\n\\left(\nu\\frac{dv}{dx}\n\\right)\n=\n\\frac{du}{dx}\\frac{dv}{dx}\n+\nu\\frac{d^2v}{dx^2}\n\\]\nの三次元版です。\n両辺を領域 \\(V\\) で積分すると、\n\\[\n\\iiint_V\\nabla\\cdot(u\\nabla v)\\,dV\n=\n\\iiint_V\n\\left(\n\\nabla u\\cdot\\nabla v\n+\nu\\nabla^2v\n\\right)dV\n\\]\nです。\n左辺へ発散定理を使えば、\n\\[\n\\iint_Su\\nabla v\\cdot d\\boldsymbol{S}\n=\n\\iiint_V\n\\left(\n\\nabla u\\cdot\\nabla v\n+\nu\\nabla^2v\n\\right)dV\n\\]\nとなり、グリーンの第一恒等式が得られます。"
+  },
+  {
+    "objectID": "theory/electromagnetism/greens-first-identity.html#一次元の部分積分との対応",
+    "href": "theory/electromagnetism/greens-first-identity.html#一次元の部分積分との対応",
+    "title": "グリーンの第一恒等式",
+    "section": "3 一次元の部分積分との対応",
+    "text": "3 一次元の部分積分との対応\n一次元の部分積分は、\n\\[\n\\int_a^bu\\,v''\\,dx\n=\n\\left[uv'\\right]_a^b\n-\n\\int_a^bu'v'\\,dx\n\\]\nです。\n対応は次のとおりです。\n\n\n\n一次元\n三次元\n\n\n\n\n区間 \\([a,b]\\)\n領域 \\(V\\)\n\n\n端点 \\(a,b\\)\n境界面 \\(S\\)\n\n\n\\(v'\\)\n\\(\\nabla v\\)\n\n\n\\(v''\\)\n\\(\\nabla^2v\\)\n\n\n端点項 \\([uv']_a^b\\)\n表面積分\n\n\n\nしたがって、グリーンの第一恒等式は「多次元の部分積分」と考えられます。"
+  },
+  {
+    "objectID": "theory/electromagnetism/greens-first-identity.html#一意性証明で何をしているか",
+    "href": "theory/electromagnetism/greens-first-identity.html#一意性証明で何をしているか",
+    "title": "グリーンの第一恒等式",
+    "section": "4 一意性証明で何をしているか",
+    "text": "4 一意性証明で何をしているか\n一意性証明では、\n\\[\n\\nabla^2\\psi=0\n\\]\nかつ\n\\[\n\\psi|_S=0\n\\]\nです。\nこのため、\n\n体積積分 \\(\\int\\psi\\nabla^2\\psi\\) は0\n境界積分 \\(\\int_S\\psi\\nabla\\psi\\cdot d\\boldsymbol{S}\\) も0\n\nとなり、残るのは\n\\[\n\\iiint_V|\\nabla\\psi|^2\\,dV=0\n\\]\nです。\nこれは「関数の変化の大きさ」が領域全体で0であることを表します。したがって、\\(\\psi\\) は変化せず、定数になります。"
+  },
+  {
+    "objectID": "theory/electromagnetism/greens-first-identity.html#エネルギーとの関係",
+    "href": "theory/electromagnetism/greens-first-identity.html#エネルギーとの関係",
+    "title": "グリーンの第一恒等式",
+    "section": "5 エネルギーとの関係",
+    "text": "5 エネルギーとの関係\n静電場では、\n\\[\n\\boldsymbol{E}=-\\nabla\\phi\n\\]\nなので、\n\\[\n|\\nabla\\phi|^2=|\\boldsymbol{E}|^2\n\\]\nです。\n電場のエネルギー密度は\n\\[\nu_E=\\frac{\\varepsilon_0}{2}|\\boldsymbol{E}|^2\n\\]\nです。\nしたがって、\n\\[\n\\iiint_V|\\nabla\\psi|^2\\,dV\n\\]\nは、差のポテンシャルが作る仮想的な電場のエネルギーに対応します。これが0なら、その電場は存在せず、二つの解は同じであると理解できます。\n問題解説へ戻る"
   },
   {
     "objectID": "theory/electromagnetism/electrostatic-potential.html",
@@ -749,48 +504,6 @@
     "text": "7 元の問題との関係\nガウスの法則へ\n\\[\n\\boldsymbol{E}=-\\nabla\\phi\n\\]\nを代入すると、ポアソン方程式が得られます。\n問題解説へ戻る"
   },
   {
-    "objectID": "theory/electromagnetism/greens-first-identity.html",
-    "href": "theory/electromagnetism/greens-first-identity.html",
-    "title": "グリーンの第一恒等式",
-    "section": "",
-    "text": "十分滑らかなスカラー関数 \\(u,v\\) に対し、グリーンの第一恒等式は\n\\[\n\\iiint_V\n\\left(\nu\\nabla^2v+\\nabla u\\cdot\\nabla v\n\\right)dV\n=\n\\iint_S\nu\\nabla v\\cdot d\\boldsymbol{S}\n\\]\nです。\n整理すると、\n\\[\n\\boxed{\n\\iiint_Vu\\nabla^2v\\,dV\n=\n\\iint_Su\\nabla v\\cdot d\\boldsymbol{S}\n-\n\\iiint_V\\nabla u\\cdot\\nabla v\\,dV\n}\n\\]\nとなります。\n\\(u=v=\\psi\\) とすれば、\n\\[\n\\iiint_V\\psi\\nabla^2\\psi\\,dV\n=\n\\iint_S(\\psi\\nabla\\psi)\\cdot d\\boldsymbol{S}\n-\n\\iiint_V|\\nabla\\psi|^2\\,dV\n\\]\nです。"
-  },
-  {
-    "objectID": "theory/electromagnetism/greens-first-identity.html#恒等式",
-    "href": "theory/electromagnetism/greens-first-identity.html#恒等式",
-    "title": "グリーンの第一恒等式",
-    "section": "",
-    "text": "十分滑らかなスカラー関数 \\(u,v\\) に対し、グリーンの第一恒等式は\n\\[\n\\iiint_V\n\\left(\nu\\nabla^2v+\\nabla u\\cdot\\nabla v\n\\right)dV\n=\n\\iint_S\nu\\nabla v\\cdot d\\boldsymbol{S}\n\\]\nです。\n整理すると、\n\\[\n\\boxed{\n\\iiint_Vu\\nabla^2v\\,dV\n=\n\\iint_Su\\nabla v\\cdot d\\boldsymbol{S}\n-\n\\iiint_V\\nabla u\\cdot\\nabla v\\,dV\n}\n\\]\nとなります。\n\\(u=v=\\psi\\) とすれば、\n\\[\n\\iiint_V\\psi\\nabla^2\\psi\\,dV\n=\n\\iint_S(\\psi\\nabla\\psi)\\cdot d\\boldsymbol{S}\n-\n\\iiint_V|\\nabla\\psi|^2\\,dV\n\\]\nです。"
-  },
-  {
-    "objectID": "theory/electromagnetism/greens-first-identity.html#どこから出てくるか",
-    "href": "theory/electromagnetism/greens-first-identity.html#どこから出てくるか",
-    "title": "グリーンの第一恒等式",
-    "section": "2 どこから出てくるか",
-    "text": "2 どこから出てくるか\n積の発散について、\n\\[\n\\nabla\\cdot(u\\nabla v)\n=\n\\nabla u\\cdot\\nabla v\n+\nu\\nabla^2v\n\\]\nが成立します。\nこれは一次元の積の微分\n\\[\n\\frac{d}{dx}\n\\left(\nu\\frac{dv}{dx}\n\\right)\n=\n\\frac{du}{dx}\\frac{dv}{dx}\n+\nu\\frac{d^2v}{dx^2}\n\\]\nの三次元版です。\n両辺を領域 \\(V\\) で積分すると、\n\\[\n\\iiint_V\\nabla\\cdot(u\\nabla v)\\,dV\n=\n\\iiint_V\n\\left(\n\\nabla u\\cdot\\nabla v\n+\nu\\nabla^2v\n\\right)dV\n\\]\nです。\n左辺へ発散定理を使えば、\n\\[\n\\iint_Su\\nabla v\\cdot d\\boldsymbol{S}\n=\n\\iiint_V\n\\left(\n\\nabla u\\cdot\\nabla v\n+\nu\\nabla^2v\n\\right)dV\n\\]\nとなり、グリーンの第一恒等式が得られます。"
-  },
-  {
-    "objectID": "theory/electromagnetism/greens-first-identity.html#一次元の部分積分との対応",
-    "href": "theory/electromagnetism/greens-first-identity.html#一次元の部分積分との対応",
-    "title": "グリーンの第一恒等式",
-    "section": "3 一次元の部分積分との対応",
-    "text": "3 一次元の部分積分との対応\n一次元の部分積分は、\n\\[\n\\int_a^bu\\,v''\\,dx\n=\n\\left[uv'\\right]_a^b\n-\n\\int_a^bu'v'\\,dx\n\\]\nです。\n対応は次のとおりです。\n\n\n\n一次元\n三次元\n\n\n\n\n区間 \\([a,b]\\)\n領域 \\(V\\)\n\n\n端点 \\(a,b\\)\n境界面 \\(S\\)\n\n\n\\(v'\\)\n\\(\\nabla v\\)\n\n\n\\(v''\\)\n\\(\\nabla^2v\\)\n\n\n端点項 \\([uv']_a^b\\)\n表面積分\n\n\n\nしたがって、グリーンの第一恒等式は「多次元の部分積分」と考えられます。"
-  },
-  {
-    "objectID": "theory/electromagnetism/greens-first-identity.html#一意性証明で何をしているか",
-    "href": "theory/electromagnetism/greens-first-identity.html#一意性証明で何をしているか",
-    "title": "グリーンの第一恒等式",
-    "section": "4 一意性証明で何をしているか",
-    "text": "4 一意性証明で何をしているか\n一意性証明では、\n\\[\n\\nabla^2\\psi=0\n\\]\nかつ\n\\[\n\\psi|_S=0\n\\]\nです。\nこのため、\n\n体積積分 \\(\\int\\psi\\nabla^2\\psi\\) は0\n境界積分 \\(\\int_S\\psi\\nabla\\psi\\cdot d\\boldsymbol{S}\\) も0\n\nとなり、残るのは\n\\[\n\\iiint_V|\\nabla\\psi|^2\\,dV=0\n\\]\nです。\nこれは「関数の変化の大きさ」が領域全体で0であることを表します。したがって、\\(\\psi\\) は変化せず、定数になります。"
-  },
-  {
-    "objectID": "theory/electromagnetism/greens-first-identity.html#エネルギーとの関係",
-    "href": "theory/electromagnetism/greens-first-identity.html#エネルギーとの関係",
-    "title": "グリーンの第一恒等式",
-    "section": "5 エネルギーとの関係",
-    "text": "5 エネルギーとの関係\n静電場では、\n\\[\n\\boldsymbol{E}=-\\nabla\\phi\n\\]\nなので、\n\\[\n|\\nabla\\phi|^2=|\\boldsymbol{E}|^2\n\\]\nです。\n電場のエネルギー密度は\n\\[\nu_E=\\frac{\\varepsilon_0}{2}|\\boldsymbol{E}|^2\n\\]\nです。\nしたがって、\n\\[\n\\iiint_V|\\nabla\\psi|^2\\,dV\n\\]\nは、差のポテンシャルが作る仮想的な電場のエネルギーに対応します。これが0なら、その電場は存在せず、二つの解は同じであると理解できます。\n問題解説へ戻る"
-  },
-  {
     "objectID": "theory/electromagnetism/maxwell-gauss-law.html",
     "href": "theory/electromagnetism/maxwell-gauss-law.html",
     "title": "ガウスの法則とマクスウェル方程式",
@@ -840,39 +553,172 @@
     "text": "6 元の問題との関係\nポアソン方程式の導出では、微分形\n\\[\n\\nabla\\cdot\\boldsymbol{E}\n=\n\\frac{\\rho}{\\varepsilon_0}\n\\]\nに\n\\[\n\\boldsymbol{E}=-\\nabla\\phi\n\\]\nを代入します。\n問題解説へ戻る"
   },
   {
-    "objectID": "theory/linear-algebra/polynomial-spaces.html",
-    "href": "theory/linear-algebra/polynomial-spaces.html",
-    "title": "多項式空間",
+    "objectID": "notes.html",
+    "href": "notes.html",
+    "title": "Notes",
     "section": "",
-    "text": "\\(\\mathbb{R}[x]_n\\) は、次数が \\(n\\) 以下の実係数多項式全体です。\n例えば、\n\\[\n\\mathbb{R}[x]_3\n=\n\\{a+bx+cx^2+dx^3\\mid a,b,c,d\\in\\mathbb{R}\\}\n\\]\nです。\n標準基底は\n\\[\n\\{1,x,x^2,x^3\\}\n\\]\nなので、\n\\[\n\\dim\\mathbb{R}[x]_3=4\n\\]\nです。"
+    "text": "数学・物理のノート一覧です。\n理論だけを読みたい場合は Theory を使います。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n電磁気学\n\n\n静電場・ポテンシャル・ポアソン方程式\n\n\n\n電磁気学のうち、静電場の基礎からポアソン方程式と一意性定理までを学ぶ科目ページです。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nポアソン方程式の導出と一意性定理\n\n\n二つの解の差を考える\n\n\n\nガウスの法則からポアソン方程式を導き、グリーンの第一恒等式を使ってディリクレ境界値問題の解の一意性を示します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n線形代数\n\n\nベクトル空間・部分空間・直和\n\n\n\nベクトル空間、部分空間、生成系、多項式空間、直和を演習を通して学ぶページです。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n数学基礎理論演習１\n\n\nベクトル空間・部分空間・直和\n\n\n\nベクトル空間、部分空間、生成系、直和に関する演習を初学者向けに詳しく解説します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n微分積分学ノート\n\n\n\n微分積分学\n\nindex\n\n\n\n\n\n\n\n\n\n\n\nJul 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nドイツ語ノート\n\n\n\nドイツ語\n\nindex\n\n\n\n\n\n\n\n\n\n\n\nJul 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n韓国語ノート\n\n\n\n韓国語\n\nindex\n\n\n\n\n\n\n\n\n\n\n\nJul 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n調和振動子の基本\n\n\n\nphysics\n\nordinary-differential-equations\n\n\n\n\n\n\n\n\n\n\n\nJul 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n量子力学ノート\n\n\n\n量子力学\n\nindex\n\n\n\n\n\n\n\n\n\n\n\nJul 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n熱力学ノート\n\n\n\n熱力学\n\nindex\n\n\n\n\n\n\n\n\n\n\n\nJul 24, 2026\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "theory/linear-algebra/polynomial-spaces.html#mathbbrx_nとは",
-    "href": "theory/linear-algebra/polynomial-spaces.html#mathbbrx_nとは",
-    "title": "多項式空間",
+    "objectID": "theory/electromagnetism/nabla-laplacian.html",
+    "href": "theory/electromagnetism/nabla-laplacian.html",
+    "title": "ナブラ・発散・ラプラシアン",
     "section": "",
-    "text": "\\(\\mathbb{R}[x]_n\\) は、次数が \\(n\\) 以下の実係数多項式全体です。\n例えば、\n\\[\n\\mathbb{R}[x]_3\n=\n\\{a+bx+cx^2+dx^3\\mid a,b,c,d\\in\\mathbb{R}\\}\n\\]\nです。\n標準基底は\n\\[\n\\{1,x,x^2,x^3\\}\n\\]\nなので、\n\\[\n\\dim\\mathbb{R}[x]_3=4\n\\]\nです。"
+    "text": "直交座標では、ナブラを形式的に\n\\[\n\\nabla\n=\n\\left(\n\\frac{\\partial}{\\partial x},\n\\frac{\\partial}{\\partial y},\n\\frac{\\partial}{\\partial z}\n\\right)\n\\]\nと書きます。\nナブラは単独で一つの物理量を表すというより、後ろに置く関数やベクトル場によって役割が変わる微分演算子です。"
   },
   {
-    "objectID": "theory/linear-algebra/polynomial-spaces.html#条件-f10",
-    "href": "theory/linear-algebra/polynomial-spaces.html#条件-f10",
-    "title": "多項式空間",
-    "section": "2 条件 \\(f(1)=0\\)",
-    "text": "2 条件 \\(f(1)=0\\)\n因数定理より、\n\\[\nf(1)=0\n\\]\nであることと、\\(f(x)\\) が \\(x-1\\) で割り切れることは同値です。\n\\(f\\in\\mathbb{R}[x]_3\\) なら、\n\\[\nf(x)=(x-1)(a+bx+cx^2)\n\\]\nと書けます。\nしたがって、\n\\[\nW\n=\n\\operatorname{span}\n\\{x-1,\\ x(x-1),\\ x^2(x-1)\\}\n\\]\nです。\n展開すると、\n\\[\nW\n=\n\\operatorname{span}\n\\{x-1,\\ x^2-x,\\ x^3-x^2\\}\n\\]\nです。"
+    "objectID": "theory/electromagnetism/nabla-laplacian.html#ナブラとは",
+    "href": "theory/electromagnetism/nabla-laplacian.html#ナブラとは",
+    "title": "ナブラ・発散・ラプラシアン",
+    "section": "",
+    "text": "直交座標では、ナブラを形式的に\n\\[\n\\nabla\n=\n\\left(\n\\frac{\\partial}{\\partial x},\n\\frac{\\partial}{\\partial y},\n\\frac{\\partial}{\\partial z}\n\\right)\n\\]\nと書きます。\nナブラは単独で一つの物理量を表すというより、後ろに置く関数やベクトル場によって役割が変わる微分演算子です。"
   },
   {
-    "objectID": "theory/linear-algebra/polynomial-spaces.html#条件fx-f0がx2で割り切れる",
-    "href": "theory/linear-algebra/polynomial-spaces.html#条件fx-f0がx2で割り切れる",
-    "title": "多項式空間",
-    "section": "3 条件「\\(f(x)-f(0)\\)が\\(x^2\\)で割り切れる」",
-    "text": "3 条件「\\(f(x)-f(0)\\)が\\(x^2\\)で割り切れる」\n一般に、\n\\[\nf(x)\n=\na_0+a_1x+a_2x^2+a_3x^3+a_4x^4\n\\]\nと書けます。\nこのとき、\n\\[\nf(0)=a_0\n\\]\nなので、\n\\[\nf(x)-f(0)\n=\na_1x+a_2x^2+a_3x^3+a_4x^4\n\\]\nです。\nこれが \\(x^2\\) で割り切れるためには、一次の項が消えればよいので、\n\\[\na_1=0\n\\]\nです。\nしたがって、\n\\[\nf(x)\n=\na_0+a_2x^2+a_3x^3+a_4x^4\n\\]\nであり、\n\\[\nW\n=\n\\operatorname{span}\n\\{1,x^2,x^3,x^4\\}\n\\]\nです。"
+    "objectID": "theory/electromagnetism/nabla-laplacian.html#勾配nablaphi",
+    "href": "theory/electromagnetism/nabla-laplacian.html#勾配nablaphi",
+    "title": "ナブラ・発散・ラプラシアン",
+    "section": "2 勾配：\\(\\nabla\\phi\\)",
+    "text": "2 勾配：\\(\\nabla\\phi\\)\nスカラー関数 \\(\\phi\\) にナブラを作用させると、\n\\[\n\\nabla\\phi\n=\n\\left(\n\\frac{\\partial\\phi}{\\partial x},\n\\frac{\\partial\\phi}{\\partial y},\n\\frac{\\partial\\phi}{\\partial z}\n\\right)\n\\]\nとなります。\n結果はベクトルです。これは \\(\\phi\\) が最も急に増える方向と、その増加率を表します。\n\n\n\n\n\n\nflowchart LR\n  A[スカラー φ] --&gt;|勾配 grad| B[ベクトル ∇φ]"
   },
   {
-    "objectID": "theory/linear-algebra/polynomial-spaces.html#線形写像の核として見る",
-    "href": "theory/linear-algebra/polynomial-spaces.html#線形写像の核として見る",
-    "title": "多項式空間",
-    "section": "4 線形写像の核として見る",
-    "text": "4 線形写像の核として見る\n写像\n\\[\nT:\\mathbb{R}[x]_3\\to\\mathbb{R},\n\\qquad\nT(f)=f(1)\n\\]\nは線形写像です。\n条件 \\(f(1)=0\\) を満たす多項式全体は、\n\\[\n\\ker T\n\\]\nです。\n線形写像の核は必ず部分空間なので、この見方でも部分空間であることが分かります。\n演習ページへ戻る"
+    "objectID": "theory/electromagnetism/nabla-laplacian.html#発散nablacdotboldsymbola",
+    "href": "theory/electromagnetism/nabla-laplacian.html#発散nablacdotboldsymbola",
+    "title": "ナブラ・発散・ラプラシアン",
+    "section": "3 発散：\\(\\nabla\\cdot\\boldsymbol{A}\\)",
+    "text": "3 発散：\\(\\nabla\\cdot\\boldsymbol{A}\\)\nベクトル場\n\\[\n\\boldsymbol{A}=(A_x,A_y,A_z)\n\\]\nに対し、\n\\[\n\\nabla\\cdot\\boldsymbol{A}\n=\n\\frac{\\partial A_x}{\\partial x}\n+\n\\frac{\\partial A_y}{\\partial y}\n+\n\\frac{\\partial A_z}{\\partial z}\n\\]\nです。\n結果はスカラーです。発散は、その点からベクトル場がどれだけ湧き出しているかを表します。\n\n\n\n\n\n\nflowchart LR\n  A[ベクトル A] --&gt;|発散 div| B[スカラー ∇·A]"
+  },
+  {
+    "objectID": "theory/electromagnetism/nabla-laplacian.html#ラプラシアンnabla2phi",
+    "href": "theory/electromagnetism/nabla-laplacian.html#ラプラシアンnabla2phi",
+    "title": "ナブラ・発散・ラプラシアン",
+    "section": "4 ラプラシアン：\\(\\nabla^2\\phi\\)",
+    "text": "4 ラプラシアン：\\(\\nabla^2\\phi\\)\nスカラー関数に勾配を作用させるとベクトル \\(\\nabla\\phi\\) が得られます。そのベクトルの発散を取ると、\n\\[\n\\nabla\\cdot(\\nabla\\phi)\n\\]\nとなります。\nこれを\n\\[\n\\nabla^2\\phi\n\\]\nと書き、ラプラシアンと呼びます。\n直交座標では、\n\\[\n\\boxed{\n\\nabla^2\\phi\n=\n\\frac{\\partial^2\\phi}{\\partial x^2}\n+\n\\frac{\\partial^2\\phi}{\\partial y^2}\n+\n\\frac{\\partial^2\\phi}{\\partial z^2}\n}\n\\]\nです。\n\n\n\n\n\n\nflowchart LR\n  A[スカラー φ] --&gt;|勾配| B[ベクトル ∇φ]\n  B --&gt;|発散| C[スカラー ∇²φ]"
+  },
+  {
+    "objectID": "theory/electromagnetism/nabla-laplacian.html#一次元での意味",
+    "href": "theory/electromagnetism/nabla-laplacian.html#一次元での意味",
+    "title": "ナブラ・発散・ラプラシアン",
+    "section": "5 一次元での意味",
+    "text": "5 一次元での意味\n一次元では、\n\\[\n\\nabla^2\\phi\n\\longrightarrow\n\\frac{d^2\\phi}{dx^2}\n\\]\nです。\n二階微分はグラフの曲がり方を表します。\n\n\\(\\phi''&gt;0\\)：下に凸\n\\(\\phi''&lt;0\\)：上に凸\n\\(\\phi''=0\\)：直線\n\nポアソン方程式\n\\[\n\\phi''(x)\n=\n-\\frac{\\rho(x)}{\\varepsilon_0}\n\\]\nは、電荷密度がポテンシャルの曲がり方を決めることを表します。"
+  },
+  {
+    "objectID": "theory/electromagnetism/nabla-laplacian.html#例",
+    "href": "theory/electromagnetism/nabla-laplacian.html#例",
+    "title": "ナブラ・発散・ラプラシアン",
+    "section": "6 例",
+    "text": "6 例\n\\[\n\\phi=x^2+y^2+z^2\n\\]\nなら、\n\\[\n\\frac{\\partial^2\\phi}{\\partial x^2}=2,\n\\qquad\n\\frac{\\partial^2\\phi}{\\partial y^2}=2,\n\\qquad\n\\frac{\\partial^2\\phi}{\\partial z^2}=2\n\\]\nなので、\n\\[\n\\nabla^2\\phi=6\n\\]\nです。\n一方、\n\\[\n\\phi=x^2-y^2\n\\]\nなら、\n\\[\n\\nabla^2\\phi=2-2=0\n\\]\nです。この関数はラプラス方程式を満たします。"
+  },
+  {
+    "objectID": "theory/electromagnetism/nabla-laplacian.html#線形性",
+    "href": "theory/electromagnetism/nabla-laplacian.html#線形性",
+    "title": "ナブラ・発散・ラプラシアン",
+    "section": "7 線形性",
+    "text": "7 線形性\nラプラシアンには、\n\\[\n\\nabla^2(a\\phi+b\\chi)\n=\na\\nabla^2\\phi+b\\nabla^2\\chi\n\\]\nという線形性があります。\n特に、\n\\[\n\\nabla^2(\\phi_2-\\phi_1)\n=\n\\nabla^2\\phi_2-\\nabla^2\\phi_1\n\\]\nです。\nこの性質が、一意性の証明で二つの解の差を考える根拠です。\n問題解説へ戻る"
+  },
+  {
+    "objectID": "theory/electromagnetism/boundary-value-problems.html",
+    "href": "theory/electromagnetism/boundary-value-problems.html",
+    "title": "境界値問題と一意性定理",
+    "section": "",
+    "text": "簡単な例として、\n\\[\n\\frac{d^2y}{dx^2}=0\n\\]\nを考えます。\n積分すると、\n\\[\ny=ax+b\n\\]\nです。\\(a,b\\) は自由なので、微分方程式だけでは解は一つに決まりません。\nそこで、端点での値などの追加条件が必要です。偏微分方程式では、この追加条件を境界条件と呼びます。"
+  },
+  {
+    "objectID": "theory/electromagnetism/boundary-value-problems.html#微分方程式だけでは解は決まらない",
+    "href": "theory/electromagnetism/boundary-value-problems.html#微分方程式だけでは解は決まらない",
+    "title": "境界値問題と一意性定理",
+    "section": "",
+    "text": "簡単な例として、\n\\[\n\\frac{d^2y}{dx^2}=0\n\\]\nを考えます。\n積分すると、\n\\[\ny=ax+b\n\\]\nです。\\(a,b\\) は自由なので、微分方程式だけでは解は一つに決まりません。\nそこで、端点での値などの追加条件が必要です。偏微分方程式では、この追加条件を境界条件と呼びます。"
+  },
+  {
+    "objectID": "theory/electromagnetism/boundary-value-problems.html#dirichlet-neumann",
+    "href": "theory/electromagnetism/boundary-value-problems.html#dirichlet-neumann",
+    "title": "境界値問題と一意性定理",
+    "section": "2 ディリクレ境界条件",
+    "text": "2 ディリクレ境界条件\n境界上で関数そのものを指定する条件です。\n\\[\n\\left.\\phi\\right|_S=g\n\\]\nポアソン方程式\n\\[\n\\nabla^2\\phi\n=\n-\\frac{\\rho}{\\varepsilon_0}\n\\]\nとディリクレ境界条件を組み合わせた問題を、ディリクレ境界値問題と呼びます。\n今回の問題はこの型です。\n\n2.1 一意性\n同じ \\(\\rho\\) と同じ境界値 \\(g\\) を満たす二つの解の差 \\(\\psi\\) は、\n\\[\n\\nabla^2\\psi=0,\n\\qquad\n\\psi|_S=0\n\\]\nを満たします。\nグリーンの第一恒等式から \\(\\nabla\\psi=0\\) となり、境界値より \\(\\psi=0\\) です。したがって解は一意です。"
+  },
+  {
+    "objectID": "theory/electromagnetism/boundary-value-problems.html#ノイマン境界条件",
+    "href": "theory/electromagnetism/boundary-value-problems.html#ノイマン境界条件",
+    "title": "境界値問題と一意性定理",
+    "section": "3 ノイマン境界条件",
+    "text": "3 ノイマン境界条件\n境界の法線方向微分を指定する条件です。\n\\[\n\\left.\n\\frac{\\partial\\phi}{\\partial n}\n\\right|_S\n=h\n\\]\nここで、\n\\[\n\\frac{\\partial\\phi}{\\partial n}\n=\n\\nabla\\phi\\cdot\\boldsymbol{n}\n\\]\nです。\n静電場では、\n\\[\n\\boldsymbol{E}=-\\nabla\\phi\n\\]\nなので、法線方向の電場成分を指定する条件に対応します。\n\n3.1 なぜ定数の自由が残るか\n\\(\\phi\\) が解なら、\n\\[\n\\phi+C\n\\]\nも同じ法線微分を持ちます。\n\\[\n\\frac{\\partial}{\\partial n}(\\phi+C)\n=\n\\frac{\\partial\\phi}{\\partial n}\n\\]\nしたがって、ノイマン問題では一般に、解は加法定数を除いて一意です。"
+  },
+  {
+    "objectID": "theory/electromagnetism/boundary-value-problems.html#ノイマン問題の整合条件",
+    "href": "theory/electromagnetism/boundary-value-problems.html#ノイマン問題の整合条件",
+    "title": "境界値問題と一意性定理",
+    "section": "4 ノイマン問題の整合条件",
+    "text": "4 ノイマン問題の整合条件\nポアソン方程式を領域で積分すると、\n\\[\n\\iiint_V\\nabla^2\\phi\\,dV\n=\n-\\frac{1}{\\varepsilon_0}\n\\iiint_V\\rho\\,dV\n\\]\nです。\n発散定理より、\n\\[\n\\iint_S\\nabla\\phi\\cdot d\\boldsymbol{S}\n=\n-\\frac{Q_{\\mathrm{in}}}{\\varepsilon_0}\n\\]\nです。\nしたがって、境界上で指定する法線微分は、領域内の総電荷と矛盾しない必要があります。"
+  },
+  {
+    "objectID": "theory/electromagnetism/boundary-value-problems.html#存在と一意性の違い",
+    "href": "theory/electromagnetism/boundary-value-problems.html#存在と一意性の違い",
+    "title": "境界値問題と一意性定理",
+    "section": "5 存在と一意性の違い",
+    "text": "5 存在と一意性の違い\n\n5.1 存在\n条件を満たす解が少なくとも一つあることです。\n\n\n5.2 一意性\n条件を満たす解が二つ以上ないことです。\n一意性を証明しても、解の存在までは自動的には保証されません。\nたとえば「条件を満たすものは高々一つ」と分かっても、「実際に一つある」とは限らないからです。"
+  },
+  {
+    "objectID": "theory/electromagnetism/boundary-value-problems.html#線形方程式で差を考える一般原理",
+    "href": "theory/electromagnetism/boundary-value-problems.html#線形方程式で差を考える一般原理",
+    "title": "境界値問題と一意性定理",
+    "section": "6 線形方程式で差を考える一般原理",
+    "text": "6 線形方程式で差を考える一般原理\n線形作用素 \\(L\\) に対し、\n\\[\nL\\phi=s\n\\]\nを考えます。\n二つの解 \\(\\phi_1,\\phi_2\\) が同じ右辺 \\(s\\) を満たすなら、\n\\[\nL(\\phi_2-\\phi_1)\n=\nL\\phi_2-L\\phi_1\n=s-s=0\n\\]\nです。\nしたがって、一意性問題は斉次方程式\n\\[\nL\\psi=0\n\\]\nの解が境界条件のもとで \\(\\psi=0\\) だけか、という問題に帰着します。\nこの考え方は、\n\nポアソン方程式\n熱方程式\n波動方程式\nシュレーディンガー方程式\n\nなど、多くの線形偏微分方程式で使われます。"
+  },
+  {
+    "objectID": "theory/electromagnetism/boundary-value-problems.html#最大値原理による別証明",
+    "href": "theory/electromagnetism/boundary-value-problems.html#最大値原理による別証明",
+    "title": "境界値問題と一意性定理",
+    "section": "7 最大値原理による別証明",
+    "text": "7 最大値原理による別証明\nラプラス方程式を満たす調和関数は、領域内部で境界値を超える最大値や最小値を取れない、という最大値原理があります。\n\\(\\psi\\) が\n\\[\n\\nabla^2\\psi=0\n\\]\nを満たし、境界上で\n\\[\n\\psi=0\n\\]\nなら、最大値も最小値も0です。したがって、\n\\[\n\\psi=0\n\\]\nとなります。\nこれはグリーンの恒等式とは別の一意性証明です。\n\n\n\n\n\n\nNote今回の答案では\n\n\n\n問題文でグリーンの恒等式が与えられているため、試験答案ではエネルギー積分を用いる証明を書くのが自然です。\n\n\n問題解説へ戻る"
+  },
+  {
+    "objectID": "theory/linear-algebra/subspaces-and-spans.html",
+    "href": "theory/linear-algebra/subspaces-and-spans.html",
+    "title": "部分空間と生成系",
+    "section": "",
+    "text": "\\(V\\) をベクトル空間、\\(W\\subset V\\) とします。\n\\(W\\) が \\(V\\) の部分空間であるためには、次の三条件が必要です。\n\n\\(\\boldsymbol{0}\\in W\\)\n\\(\\boldsymbol{u},\\boldsymbol{v}\\in W\\) なら \\(\\boldsymbol{u}+\\boldsymbol{v}\\in W\\)\n\\(\\boldsymbol{u}\\in W\\), \\(c\\in K\\) なら \\(c\\boldsymbol{u}\\in W\\)\n\n二つ目と三つ目をまとめて、\n\\[\n\\boldsymbol{u},\\boldsymbol{v}\\in W,\\quad\na,b\\in K\n\\Longrightarrow\na\\boldsymbol{u}+b\\boldsymbol{v}\\in W\n\\]\nと確認しても構いません。"
+  },
+  {
+    "objectID": "theory/linear-algebra/subspaces-and-spans.html#部分空間の三条件",
+    "href": "theory/linear-algebra/subspaces-and-spans.html#部分空間の三条件",
+    "title": "部分空間と生成系",
+    "section": "",
+    "text": "\\(V\\) をベクトル空間、\\(W\\subset V\\) とします。\n\\(W\\) が \\(V\\) の部分空間であるためには、次の三条件が必要です。\n\n\\(\\boldsymbol{0}\\in W\\)\n\\(\\boldsymbol{u},\\boldsymbol{v}\\in W\\) なら \\(\\boldsymbol{u}+\\boldsymbol{v}\\in W\\)\n\\(\\boldsymbol{u}\\in W\\), \\(c\\in K\\) なら \\(c\\boldsymbol{u}\\in W\\)\n\n二つ目と三つ目をまとめて、\n\\[\n\\boldsymbol{u},\\boldsymbol{v}\\in W,\\quad\na,b\\in K\n\\Longrightarrow\na\\boldsymbol{u}+b\\boldsymbol{v}\\in W\n\\]\nと確認しても構いません。"
+  },
+  {
+    "objectID": "theory/linear-algebra/subspaces-and-spans.html#部分空間でないことを示すには",
+    "href": "theory/linear-algebra/subspaces-and-spans.html#部分空間でないことを示すには",
+    "title": "部分空間と生成系",
+    "section": "2 部分空間でないことを示すには",
+    "text": "2 部分空間でないことを示すには\n三条件のうち、一つでも破れる反例を挙げれば十分です。\n例えば、\n\\[\nW=\\{(x,y)\\in\\mathbb{R}^2\\mid xy=0\\}\n\\]\nでは、\n\\[\n(1,0)\\in W,\\qquad (0,1)\\in W\n\\]\nですが、\n\\[\n(1,0)+(0,1)=(1,1)\\notin W\n\\]\nです。\nしたがって、\\(W\\) は部分空間ではありません。"
+  },
+  {
+    "objectID": "theory/linear-algebra/subspaces-and-spans.html#一次結合",
+    "href": "theory/linear-algebra/subspaces-and-spans.html#一次結合",
+    "title": "部分空間と生成系",
+    "section": "3 一次結合",
+    "text": "3 一次結合\nベクトル \\(\\boldsymbol{v}_1,\\dots,\\boldsymbol{v}_k\\) に対し、\n\\[\na_1\\boldsymbol{v}_1+\\cdots+a_k\\boldsymbol{v}_k\n\\]\nを一次結合と呼びます。"
+  },
+  {
+    "objectID": "theory/linear-algebra/subspaces-and-spans.html#生成される部分空間",
+    "href": "theory/linear-algebra/subspaces-and-spans.html#生成される部分空間",
+    "title": "部分空間と生成系",
+    "section": "4 生成される部分空間",
+    "text": "4 生成される部分空間\nすべての一次結合の集合を\n\\[\n\\operatorname{span}\n\\{\\boldsymbol{v}_1,\\dots,\\boldsymbol{v}_k\\}\n\\]\nと書きます。\nこの集合は必ず部分空間です。"
+  },
+  {
+    "objectID": "theory/linear-algebra/subspaces-and-spans.html#パラメータ表示から生成系を求める",
+    "href": "theory/linear-algebra/subspaces-and-spans.html#パラメータ表示から生成系を求める",
+    "title": "部分空間と生成系",
+    "section": "5 パラメータ表示から生成系を求める",
+    "text": "5 パラメータ表示から生成系を求める\n例えば、\n\\[\n\\begin{bmatrix}\n5x\\\\\n2y\\\\\n-x+3y\n\\end{bmatrix}\n\\]\nは、\n\\[\nx\n\\begin{bmatrix}\n5\\\\\n0\\\\\n-1\n\\end{bmatrix}\n+\ny\n\\begin{bmatrix}\n0\\\\\n2\\\\\n3\n\\end{bmatrix}\n\\]\nと書けます。\nしたがって、この集合は\n\\[\n\\operatorname{span}\n\\left\\{\n\\begin{bmatrix}\n5\\\\0\\\\-1\n\\end{bmatrix},\n\\begin{bmatrix}\n0\\\\2\\\\3\n\\end{bmatrix}\n\\right\\}\n\\]\nです。"
+  },
+  {
+    "objectID": "theory/linear-algebra/subspaces-and-spans.html#生成系と基底",
+    "href": "theory/linear-algebra/subspaces-and-spans.html#生成系と基底",
+    "title": "部分空間と生成系",
+    "section": "6 生成系と基底",
+    "text": "6 生成系と基底\n生成系は空間全体を表せればよく、余分なベクトルが入っていても構いません。\n基底は、\n\n空間を生成する\n一次独立である\n\nという二条件を満たす生成系です。\n演習ページへ戻る"
   },
   {
     "objectID": "theory/linear-algebra/vector-spaces.html",
@@ -924,46 +770,179 @@
     "text": "6 方程式で定義された集合の見方\n\n6.1 同次線形方程式\n\\[\nA\\boldsymbol{x}=\\boldsymbol{0}\n\\]\nの解集合は部分空間です。\n\n\n6.2 非同次線形方程式\n\\[\nA\\boldsymbol{x}=\\boldsymbol{b},\n\\qquad\n\\boldsymbol{b}\\neq\\boldsymbol{0}\n\\]\nの解集合は、普通は部分空間ではありません。\n\n\n6.3 非線形条件\n積、二乗、不等号などが現れる条件は、一般には部分空間ではありません。ただし、必ず具体的に閉性を確認します。\n演習ページへ戻る"
   },
   {
-    "objectID": "subjects/korean.html",
-    "href": "subjects/korean.html",
-    "title": "韓国語",
+    "objectID": "notes/korean/index.html",
+    "href": "notes/korean/index.html",
+    "title": "韓国語ノート",
     "section": "",
-    "text": "韓国語の .qmd は notes/korean/ に入れます。"
+    "text": "ハングル、発音変化、助詞、用言の活用、会話練習のノートをここに増やしていきます。"
   },
   {
-    "objectID": "subjects/korean.html#ノートの置き場所",
-    "href": "subjects/korean.html#ノートの置き場所",
-    "title": "韓国語",
+    "objectID": "notes/korean/index.html#置き場",
+    "href": "notes/korean/index.html#置き場",
+    "title": "韓国語ノート",
     "section": "",
-    "text": "韓国語の .qmd は notes/korean/ に入れます。"
+    "text": "ハングル、発音変化、助詞、用言の活用、会話練習のノートをここに増やしていきます。"
   },
   {
-    "objectID": "subjects/korean.html#よく使う見出し",
-    "href": "subjects/korean.html#よく使う見出し",
-    "title": "韓国語",
+    "objectID": "notes/quantum-mechanics/index.html",
+    "href": "notes/quantum-mechanics/index.html",
+    "title": "量子力学ノート",
+    "section": "",
+    "text": "波動関数、演算子、固有値問題、シュレディンガー方程式のノートをここに増やしていきます。"
+  },
+  {
+    "objectID": "notes/quantum-mechanics/index.html#置き場",
+    "href": "notes/quantum-mechanics/index.html#置き場",
+    "title": "量子力学ノート",
+    "section": "",
+    "text": "波動関数、演算子、固有値問題、シュレディンガー方程式のノートをここに増やしていきます。"
+  },
+  {
+    "objectID": "notes/electromagnetism/poisson-equation-uniqueness.html",
+    "href": "notes/electromagnetism/poisson-equation-uniqueness.html",
+    "title": "ポアソン方程式の導出と一意性定理",
+    "section": "",
+    "text": "静電ポテンシャルの基本方程式\n\\[\n\\nabla^2\\phi=-\\frac{\\rho}{\\varepsilon_0}\n\\]\nについて、次を示します。\n\nマクスウェル方程式と静電ポテンシャルの定義から、この方程式を導く。\n領域 \\(V\\) 内の電荷密度 \\(\\rho\\) と、その境界面 \\(S\\) 上のポテンシャル \\(\\phi|_S\\) が与えられると、領域内のポテンシャルが一意に定まることを示す。\n\n使用してよい恒等式は\n\\[\n\\iiint_V\\psi\\nabla^2\\psi\\,dV\n=\n\\iint_S(\\psi\\nabla\\psi)\\cdot d\\boldsymbol{S}\n-\n\\iiint_V|\\nabla\\psi|^2\\,dV\n\\]\nです。\n\n\n\n\n\n\nTipこの問題の核心\n\n\n\n一意性を示すときは、解を直接求めるのではなく、二つの解が存在したと仮定して、その差が0になることを示します。"
+  },
+  {
+    "objectID": "notes/electromagnetism/poisson-equation-uniqueness.html#問題",
+    "href": "notes/electromagnetism/poisson-equation-uniqueness.html#問題",
+    "title": "ポアソン方程式の導出と一意性定理",
+    "section": "",
+    "text": "静電ポテンシャルの基本方程式\n\\[\n\\nabla^2\\phi=-\\frac{\\rho}{\\varepsilon_0}\n\\]\nについて、次を示します。\n\nマクスウェル方程式と静電ポテンシャルの定義から、この方程式を導く。\n領域 \\(V\\) 内の電荷密度 \\(\\rho\\) と、その境界面 \\(S\\) 上のポテンシャル \\(\\phi|_S\\) が与えられると、領域内のポテンシャルが一意に定まることを示す。\n\n使用してよい恒等式は\n\\[\n\\iiint_V\\psi\\nabla^2\\psi\\,dV\n=\n\\iint_S(\\psi\\nabla\\psi)\\cdot d\\boldsymbol{S}\n-\n\\iiint_V|\\nabla\\psi|^2\\,dV\n\\]\nです。\n\n\n\n\n\n\nTipこの問題の核心\n\n\n\n一意性を示すときは、解を直接求めるのではなく、二つの解が存在したと仮定して、その差が0になることを示します。"
+  },
+  {
+    "objectID": "notes/electromagnetism/poisson-equation-uniqueness.html#準備必要な三つの式",
+    "href": "notes/electromagnetism/poisson-equation-uniqueness.html#準備必要な三つの式",
+    "title": "ポアソン方程式の導出と一意性定理",
+    "section": "2 準備：必要な三つの式",
+    "text": "2 準備：必要な三つの式\n\n2.1 ガウスの法則\n静電場に対するマクスウェル方程式の一つは\n\\[\n\\nabla\\cdot\\boldsymbol{E}\n=\n\\frac{\\rho}{\\varepsilon_0}\n\\]\nです。\n左辺は電場の「湧き出し」、右辺はその場所にある電荷密度を表します。\n詳しくは、ガウスの法則の解説を参照してください。\n\n\n2.2 静電ポテンシャルの定義\n静電場では、電場を\n\\[\n\\boldsymbol{E}=-\\nabla\\phi\n\\]\nと表せます。\n負号は、電場がポテンシャルの低くなる向きを向くことを表します。\n詳しくは、静電ポテンシャルの解説を参照してください。\n\n\n2.3 ラプラシアン\nスカラー関数 \\(\\phi\\) に対し、\n\\[\n\\nabla^2\\phi\n=\n\\nabla\\cdot(\\nabla\\phi)\n\\]\nをラプラシアンと呼びます。直交座標では\n\\[\n\\nabla^2\\phi\n=\n\\frac{\\partial^2\\phi}{\\partial x^2}\n+\n\\frac{\\partial^2\\phi}{\\partial y^2}\n+\n\\frac{\\partial^2\\phi}{\\partial z^2}\n\\]\nです。\n詳しくは、ナブラ・発散・ラプラシアンの解説を参照してください。"
+  },
+  {
+    "objectID": "notes/electromagnetism/poisson-equation-uniqueness.html#derive-poisson",
+    "href": "notes/electromagnetism/poisson-equation-uniqueness.html#derive-poisson",
+    "title": "ポアソン方程式の導出と一意性定理",
+    "section": "3 （ア）ポアソン方程式の導出",
+    "text": "3 （ア）ポアソン方程式の導出\nガウスの法則\n\\[\n\\nabla\\cdot\\boldsymbol{E}\n=\n\\frac{\\rho}{\\varepsilon_0}\n\\]\nに、静電ポテンシャルの定義\n\\[\n\\boldsymbol{E}=-\\nabla\\phi\n\\]\nを代入します。\nすると、\n\\[\n\\nabla\\cdot(-\\nabla\\phi)\n=\n\\frac{\\rho}{\\varepsilon_0}\n\\]\nとなります。\n発散は線形なので、負号を外へ出せます。\n\\[\n-\\nabla\\cdot(\\nabla\\phi)\n=\n\\frac{\\rho}{\\varepsilon_0}\n\\]\nここで\n\\[\n\\nabla\\cdot(\\nabla\\phi)=\\nabla^2\\phi\n\\]\nだから、\n\\[\n-\\nabla^2\\phi\n=\n\\frac{\\rho}{\\varepsilon_0}\n\\]\nしたがって、\n\\[\n\\boxed{\n\\nabla^2\\phi\n=\n-\\frac{\\rho}{\\varepsilon_0}\n}\n\\]\nを得ます。これがポアソン方程式です。\n\n\n\n\n\n\nNote電荷がない場所\n\n\n\n\\(\\rho=0\\) の領域では、ポアソン方程式は\n\\[\n\\nabla^2\\phi=0\n\\]\nとなります。これをラプラス方程式と呼びます。"
+  },
+  {
+    "objectID": "notes/electromagnetism/poisson-equation-uniqueness.html#イ一意性の証明",
+    "href": "notes/electromagnetism/poisson-equation-uniqueness.html#イ一意性の証明",
+    "title": "ポアソン方程式の導出と一意性定理",
+    "section": "4 （イ）一意性の証明",
+    "text": "4 （イ）一意性の証明\n\n4.1 何を証明すればよいか\n「解が一意である」とは、同じ電荷分布と同じ境界値を満たす二つの異なる解は存在しない、という意味です。\nそこで、あえて二つの解\n\\[\n\\phi_1,\\qquad \\phi_2\n\\]\nがあると仮定します。\n両方とも同じポアソン方程式を満たすので、\n\\[\n\\nabla^2\\phi_1\n=\n-\\frac{\\rho}{\\varepsilon_0},\n\\qquad\n\\nabla^2\\phi_2\n=\n-\\frac{\\rho}{\\varepsilon_0}\n\\]\nです。\nまた、境界 \\(S\\) では同じ値が指定されているため、\n\\[\n\\left.\\phi_1\\right|_S\n=\n\\left.\\phi_2\\right|_S\n\\]\nです。\n目標は\n\\[\n\\phi_1=\\phi_2\n\\]\nを領域全体で示すことです。\n\n\n4.2 Step 1：二つの解の差を定義する\n\\[\n\\psi=\\phi_2-\\phi_1\n\\]\nとおきます。\n差を考える理由は、右辺の電荷密度を打ち消せるからです。\n実際、\n\\[\n\\nabla^2\\psi\n=\n\\nabla^2(\\phi_2-\\phi_1)\n\\]\nであり、ラプラシアンの線形性から\n\\[\n\\nabla^2\\psi\n=\n\\nabla^2\\phi_2-\\nabla^2\\phi_1\n\\]\nです。\n両方に同じポアソン方程式を代入すると、\n\\[\n\\nabla^2\\psi\n=\n-\\frac{\\rho}{\\varepsilon_0}\n-\n\\left(\n-\\frac{\\rho}{\\varepsilon_0}\n\\right)\n=0\n\\]\nしたがって、差 \\(\\psi\\) は領域内でラプラス方程式\n\\[\n\\boxed{\\nabla^2\\psi=0}\n\\]\nを満たします。\n\n\n4.3 Step 2：境界上で差が0になる\n境界上では \\(\\phi_1\\) と \\(\\phi_2\\) が同じ値なので、\n\\[\n\\left.\\psi\\right|_S\n=\n\\left.(\\phi_2-\\phi_1)\\right|_S\n=0\n\\]\nです。\nしたがって、差 \\(\\psi\\) は\n\\[\n\\begin{cases}\n\\nabla^2\\psi=0 & \\text{in }V,\\\\\n\\psi=0 & \\text{on }S\n\\end{cases}\n\\]\nを満たします。\nここまでで問題は、\n\n領域内部でラプラス方程式を満たし、境界上で0である関数は、内部でも必ず0か。\n\nという問題に変わりました。\n\n\n4.4 Step 3：グリーンの第一恒等式を使う\n与えられた恒等式\n\\[\n\\iiint_V\\psi\\nabla^2\\psi\\,dV\n=\n\\iint_S(\\psi\\nabla\\psi)\\cdot d\\boldsymbol{S}\n-\n\\iiint_V|\\nabla\\psi|^2\\,dV\n\\]\nを使います。\n\n4.4.1 左辺\n領域内で \\(\\nabla^2\\psi=0\\) なので、\n\\[\n\\iiint_V\\psi\\nabla^2\\psi\\,dV=0\n\\]\nです。\n\n\n4.4.2 表面積分\n境界上で \\(\\psi=0\\) なので、\n\\[\n\\iint_S(\\psi\\nabla\\psi)\\cdot d\\boldsymbol{S}=0\n\\]\nです。\n\n\n\n\n\n\nWarning重要\n\n\n\n境界上で \\(\\nabla\\psi=0\\) と言っているのではありません。\n積の一方である \\(\\psi\\) が0なので、\\(\\psi\\nabla\\psi\\) 全体が0になります。\n\n\nしたがって恒等式は、\n\\[\n0\n=\n0\n-\n\\iiint_V|\\nabla\\psi|^2\\,dV\n\\]\nとなります。つまり、\n\\[\n\\iiint_V|\\nabla\\psi|^2\\,dV=0\n\\]\nです。\n\n\n\n4.5 Step 4：積分が0なら勾配は0\n\\(|\\nabla\\psi|^2\\) は二乗なので、\n\\[\n|\\nabla\\psi|^2\\geq 0\n\\]\nです。\n非負の量を領域全体で積分した結果が0なら、その量は領域内のすべての点で0でなければなりません。したがって、\n\\[\n|\\nabla\\psi|^2=0\n\\]\nであり、\n\\[\n\\nabla\\psi=\\boldsymbol{0}\n\\]\nです。\n\n\n\n\n\n\nNoteなぜ「ほとんど至る所」ではなく全点か\n\n\n\n積分論だけでは「ほとんど至る所で0」と結論するのが一般的です。しかし、ここでは通常 \\(\\psi\\) は十分滑らかであり、\\(\\nabla\\psi\\) は連続と考えます。もし一点で0でなければ、その近くでも正となり、積分が正になってしまいます。\n\n\n\n\n4.6 Step 5：勾配が0なら定数\n勾配が0であるとは、\n\\[\n\\frac{\\partial\\psi}{\\partial x}\n=\n\\frac{\\partial\\psi}{\\partial y}\n=\n\\frac{\\partial\\psi}{\\partial z}\n=0\n\\]\nということです。\nしたがって、連結な領域 \\(V\\) の中では \\(\\psi\\) は一定です。\n\\[\n\\psi=C\n\\]\nしかし境界上で \\(\\psi=0\\) なので、\n\\[\nC=0\n\\]\nです。\nよって、\n\\[\n\\psi=0\n\\]\nすなわち、\n\\[\n\\phi_2-\\phi_1=0\n\\]\nとなります。したがって、\n\\[\n\\boxed{\\phi_1=\\phi_2}\n\\]\nです。\n以上により、領域内の電荷密度 \\(\\rho\\) と境界上のポテンシャル \\(\\phi|_S\\) が与えられたとき、ポアソン方程式の解は一意に定まることが示されました。"
+  },
+  {
+    "objectID": "notes/electromagnetism/poisson-equation-uniqueness.html#証明全体の流れ",
+    "href": "notes/electromagnetism/poisson-equation-uniqueness.html#証明全体の流れ",
+    "title": "ポアソン方程式の導出と一意性定理",
+    "section": "5 証明全体の流れ",
+    "text": "5 証明全体の流れ\n\n\n\n\n\n\nflowchart TD\n  A[同じ条件を満たす二つの解&lt;br/&gt;φ₁, φ₂を仮定] --&gt; B[差 ψ=φ₂-φ₁ を定義]\n  B --&gt; C[右辺が打ち消され&lt;br/&gt;∇²ψ=0]\n  B --&gt; D[境界値が同じなので&lt;br/&gt;ψ=0 on S]\n  C --&gt; E[グリーンの第一恒等式]\n  D --&gt; E\n  E --&gt; F[∫V |∇ψ|² dV=0]\n  F --&gt; G[∇ψ=0]\n  G --&gt; H[ψは定数]\n  H --&gt; I[境界で0なので ψ=0]\n  I --&gt; J[φ₁=φ₂]"
+  },
+  {
+    "objectID": "notes/electromagnetism/poisson-equation-uniqueness.html#試験答案としてまとめる場合",
+    "href": "notes/electromagnetism/poisson-equation-uniqueness.html#試験答案としてまとめる場合",
+    "title": "ポアソン方程式の導出と一意性定理",
+    "section": "6 試験答案としてまとめる場合",
+    "text": "6 試験答案としてまとめる場合\n\nガウスの法則と静電ポテンシャルの定義は、それぞれ\n\\[\n\\nabla\\cdot\\boldsymbol{E}=\\frac{\\rho}{\\varepsilon_0},\n\\qquad\n\\boldsymbol{E}=-\\nabla\\phi\n\\]\nである。後者を前者に代入すると、\n\\[\n-\\nabla\\cdot\\nabla\\phi\n=\n-\\nabla^2\\phi\n=\n\\frac{\\rho}{\\varepsilon_0}\n\\]\nであるから、\n\\[\n\\nabla^2\\phi=-\\frac{\\rho}{\\varepsilon_0}\n\\]\nを得る。\n次に、同じ電荷分布 \\(\\rho\\) と同じ境界値を満たす二つの解を \\(\\phi_1,\\phi_2\\) とし、\n\\[\n\\psi=\\phi_2-\\phi_1\n\\]\nとおく。両解のポアソン方程式を引くことにより\n\\[\n\\nabla^2\\psi=0\n\\]\nであり、境界 \\(S\\) 上では\n\\[\n\\psi|_S=0\n\\]\nである。グリーンの第一恒等式より、\n\\[\n\\iiint_V\\psi\\nabla^2\\psi\\,dV\n=\n\\iint_S(\\psi\\nabla\\psi)\\cdot d\\boldsymbol{S}\n-\n\\iiint_V|\\nabla\\psi|^2\\,dV\n\\]\nである。左辺は \\(\\nabla^2\\psi=0\\) より0、表面積分は \\(\\psi|_S=0\\) より0であるため、\n\\[\n\\iiint_V|\\nabla\\psi|^2\\,dV=0\n\\]\nを得る。被積分関数は非負なので \\(\\nabla\\psi=\\boldsymbol{0}\\) である。したがって、連結な領域内で \\(\\psi\\) は定数であり、境界上で0であることから \\(\\psi=0\\) である。よって\n\\[\n\\phi_1=\\phi_2\n\\]\nとなり、解の一意性が示された。"
+  },
+  {
+    "objectID": "notes/electromagnetism/poisson-equation-uniqueness.html#よくある疑問",
+    "href": "notes/electromagnetism/poisson-equation-uniqueness.html#よくある疑問",
+    "title": "ポアソン方程式の導出と一意性定理",
+    "section": "7 よくある疑問",
+    "text": "7 よくある疑問\n\n7.1 一意性を示したなら、解が存在することも示したのか\nいいえ。\n\n存在：条件を満たす解が少なくとも一つある\n一意性：条件を満たす解が二つ以上はない\n\n今回示したのは一意性です。解の存在には、別の議論が必要です。\n境界値問題と一意性定理の詳しい解説\n\n\n7.2 なぜ \\(\\phi_2=\\phi_1+f\\) と書けるのか\n二つの関数の差を\n\\[\nf=\\phi_2-\\phi_1\n\\]\nと定義すれば、必ず\n\\[\n\\phi_2=\\phi_1+f\n\\]\nと書けます。特別な仮定ではなく、単なる差の定義です。\n\n\n7.3 なぜ差はラプラス方程式を満たすのか\nポアソン方程式が線形だからです。同じ右辺を持つ二つの方程式を引くと、右辺が0になります。\n\n\n7.4 境界値がポテンシャルではなく法線微分ならどうなるか\nそれはノイマン境界条件です。この場合、ポテンシャルは一般に加法定数を除いて一意になります。\nディリクレ条件とノイマン条件"
+  },
+  {
+    "objectID": "notes/electromagnetism/poisson-equation-uniqueness.html#関連ページ",
+    "href": "notes/electromagnetism/poisson-equation-uniqueness.html#関連ページ",
+    "title": "ポアソン方程式の導出と一意性定理",
+    "section": "8 関連ページ",
+    "text": "8 関連ページ\n\nガウスの法則\n静電ポテンシャル\nナブラ・発散・ラプラシアン\nグリーンの第一恒等式\n境界値問題と一意性定理"
+  },
+  {
+    "objectID": "notes/calculus/index.html",
+    "href": "notes/calculus/index.html",
+    "title": "微分積分学ノート",
+    "section": "",
+    "text": "極限、微分、積分、多変数解析のノートをここに増やしていきます。"
+  },
+  {
+    "objectID": "notes/calculus/index.html#置き場",
+    "href": "notes/calculus/index.html#置き場",
+    "title": "微分積分学ノート",
+    "section": "",
+    "text": "極限、微分、積分、多変数解析のノートをここに増やしていきます。"
+  },
+  {
+    "objectID": "notes/linear-algebra/index.html",
+    "href": "notes/linear-algebra/index.html",
+    "title": "線形代数",
+    "section": "",
+    "text": "線形代数では、数の組だけでなく、複素数・多項式・行列・関数なども、共通の規則のもとで「ベクトル」として扱います。\nこの単元では、特に次を扱います。\n\nベクトル空間の判定\n部分空間の三条件\n一次結合と生成系\n多項式空間\n部分空間の和と直和\n反例を用いた命題の否定"
+  },
+  {
+    "objectID": "notes/linear-algebra/index.html#この単元で学ぶこと",
+    "href": "notes/linear-algebra/index.html#この単元で学ぶこと",
+    "title": "線形代数",
+    "section": "",
+    "text": "線形代数では、数の組だけでなく、複素数・多項式・行列・関数なども、共通の規則のもとで「ベクトル」として扱います。\nこの単元では、特に次を扱います。\n\nベクトル空間の判定\n部分空間の三条件\n一次結合と生成系\n多項式空間\n部分空間の和と直和\n反例を用いた命題の否定"
+  },
+  {
+    "objectID": "notes/linear-algebra/index.html#学習順序",
+    "href": "notes/linear-algebra/index.html#学習順序",
+    "title": "線形代数",
+    "section": "学習順序",
+    "text": "学習順序\n\n\n\n\n\n\nflowchart TD\n  A[ベクトル空間の定義] --&gt; B[部分空間の判定]\n  B --&gt; C[一次結合と生成系]\n  C --&gt; D[多項式空間]\n  B --&gt; E[部分空間の和]\n  E --&gt; F[直和]\n  A --&gt; G[数学基礎理論演習1]\n  B --&gt; G\n  C --&gt; G\n  D --&gt; G\n  F --&gt; G"
+  },
+  {
+    "objectID": "notes/linear-algebra/index.html#ページ一覧",
+    "href": "notes/linear-algebra/index.html#ページ一覧",
+    "title": "線形代数",
+    "section": "ページ一覧",
+    "text": "ページ一覧\n\n数学基礎理論演習１\nベクトル空間の定義と判定\n部分空間と生成系\n多項式空間\n部分空間の和と直和"
+  },
+  {
+    "objectID": "notes/linear-algebra/index.html#到達目標",
+    "href": "notes/linear-algebra/index.html#到達目標",
+    "title": "線形代数",
+    "section": "到達目標",
+    "text": "到達目標\n\n集合がベクトル空間か判定できる\n部分空間の三条件を使える\n反例を挙げて部分空間でないことを示せる\nパラメータ表示から生成系を求められる\n多項式の条件を係数条件に直せる\n三つ以上の部分空間の直和条件を説明できる"
+  },
+  {
+    "objectID": "subjects.html",
+    "href": "subjects.html",
+    "title": "Subjects",
+    "section": "",
+    "text": "線型代数\n    ベクトル空間、行列、線型写像、固有値。\n  \n  \n    \n    微分積分学\n    極限、微分、積分、多変数関数。\n  \n  \n    \n    熱力学\n    熱、仕事、エントロピー、自由エネルギー。\n  \n  \n    \n    電磁気学\n    電場、磁場、Maxwell 方程式。\n  \n  \n    \n    常微分方程式\n    1階方程式、線型方程式、振動。\n  \n  \n    \n    量子力学\n    波動関数、演算子、固有状態、測定。\n  \n  \n    \n    ドイツ語\n    文法、語彙、発音、読解、作文。\n  \n  \n    \n    韓国語\n    ハングル、発音、文法、語彙、会話。"
+  },
+  {
+    "objectID": "subjects.html#科目一覧",
+    "href": "subjects.html#科目一覧",
+    "title": "Subjects",
+    "section": "",
+    "text": "線型代数\n    ベクトル空間、行列、線型写像、固有値。\n  \n  \n    \n    微分積分学\n    極限、微分、積分、多変数関数。\n  \n  \n    \n    熱力学\n    熱、仕事、エントロピー、自由エネルギー。\n  \n  \n    \n    電磁気学\n    電場、磁場、Maxwell 方程式。\n  \n  \n    \n    常微分方程式\n    1階方程式、線型方程式、振動。\n  \n  \n    \n    量子力学\n    波動関数、演算子、固有状態、測定。\n  \n  \n    \n    ドイツ語\n    文法、語彙、発音、読解、作文。\n  \n  \n    \n    韓国語\n    ハングル、発音、文法、語彙、会話。"
+  },
+  {
+    "objectID": "subjects/electromagnetism.html",
+    "href": "subjects/electromagnetism.html",
+    "title": "電磁気学",
+    "section": "",
+    "text": "電磁気学の .qmd は notes/electromagnetism/ に入れます。"
+  },
+  {
+    "objectID": "subjects/electromagnetism.html#ノートの置き場所",
+    "href": "subjects/electromagnetism.html#ノートの置き場所",
+    "title": "電磁気学",
+    "section": "",
+    "text": "電磁気学の .qmd は notes/electromagnetism/ に入れます。"
+  },
+  {
+    "objectID": "subjects/electromagnetism.html#よく使う見出し",
+    "href": "subjects/electromagnetism.html#よく使う見出し",
+    "title": "電磁気学",
     "section": "2 よく使う見出し",
-    "text": "2 よく使う見出し\n\nハングル\n発音変化\n助詞\n用言の活用\n語彙メモ\n会話練習"
-  },
-  {
-    "objectID": "subjects/thermodynamics.html",
-    "href": "subjects/thermodynamics.html",
-    "title": "熱力学",
-    "section": "",
-    "text": "熱力学の .qmd は notes/thermodynamics/ に入れます。"
-  },
-  {
-    "objectID": "subjects/thermodynamics.html#ノートの置き場所",
-    "href": "subjects/thermodynamics.html#ノートの置き場所",
-    "title": "熱力学",
-    "section": "",
-    "text": "熱力学の .qmd は notes/thermodynamics/ に入れます。"
-  },
-  {
-    "objectID": "subjects/thermodynamics.html#よく使う見出し",
-    "href": "subjects/thermodynamics.html#よく使う見出し",
-    "title": "熱力学",
-    "section": "2 よく使う見出し",
-    "text": "2 よく使う見出し\n\n状態量\n熱と仕事\n熱力学第一法則\nエントロピー\n自由エネルギー"
+    "text": "2 よく使う見出し\n\n静電場\nGauss の法則\n静磁場\nFaraday の法則\nMaxwell 方程式"
   },
   {
     "objectID": "subjects/ordinary-differential-equations.html",
@@ -1008,10 +987,31 @@
     "text": "2 よく使う見出し\n\n発音\n名詞の性と格変化\n動詞の現在人称変化\n語順\n読解メモ\n作文練習"
   },
   {
+    "objectID": "subjects/calculus.html",
+    "href": "subjects/calculus.html",
+    "title": "微分積分学",
+    "section": "",
+    "text": "微分積分学の .qmd は notes/calculus/ に入れます。"
+  },
+  {
+    "objectID": "subjects/calculus.html#ノートの置き場所",
+    "href": "subjects/calculus.html#ノートの置き場所",
+    "title": "微分積分学",
+    "section": "",
+    "text": "微分積分学の .qmd は notes/calculus/ に入れます。"
+  },
+  {
+    "objectID": "subjects/calculus.html#よく使う見出し",
+    "href": "subjects/calculus.html#よく使う見出し",
+    "title": "微分積分学",
+    "section": "2 よく使う見出し",
+    "text": "2 よく使う見出し\n\n極限\n微分\n積分\n多変数関数\n級数"
+  },
+  {
     "objectID": "theory.html",
     "href": "theory.html",
     "title": "Theory",
     "section": "",
-    "text": "記事から参照する理論ページの一覧です。\n理論ページは theory/&lt;科目&gt;/ にまとめ、演習や解説記事は notes/&lt;科目&gt;/ に置きます。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nガウスの法則とマクスウェル方程式\n\n\n電荷密度と電場の発散を結ぶガウスの法則を、積分形と微分形の両方から解説します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nグリーンの第一恒等式\n\n\n発散定理からグリーンの第一恒等式を導き、一意性証明での使い方を説明します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nナブラ・発散・ラプラシアン\n\n\nポアソン方程式に現れる grad、div、Laplacian を初学者向けに整理します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nベクトル空間の定義と判定\n\n\nベクトル空間の意味と、演習でよく用いる判定方法を説明します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n境界値問題と一意性定理\n\n\nポアソン方程式のディリクレ境界条件・ノイマン境界条件・一意性定理を整理します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n多項式空間\n\n\n多項式をベクトルとして扱う方法と、条件付き部分空間の生成系を説明します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n部分空間と生成系\n\n\n部分空間の三条件、一次結合、生成系の求め方を説明します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n部分空間の和と直和\n\n\n部分空間の和、和集合との違い、直和の判定条件を説明します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n静電ポテンシャルと電場\n\n\n電場と静電ポテンシャルの関係 E=-grad φを、仕事・勾配・等電位面から解説します。\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "記事から参照する理論ページの一覧です。\n理論ページは theory/&lt;科目&gt;/ にまとめ、演習や解説記事は notes/&lt;科目&gt;/ に置きます。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nガウスの法則とマクスウェル方程式\n\n\n\n電荷密度と電場の発散を結ぶガウスの法則を、積分形と微分形の両方から解説します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nグリーンの第一恒等式\n\n\n\n発散定理からグリーンの第一恒等式を導き、一意性証明での使い方を説明します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nナブラ・発散・ラプラシアン\n\n\n\nポアソン方程式に現れる grad、div、Laplacian を初学者向けに整理します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nベクトル空間の定義と判定\n\n\n\nベクトル空間の意味と、演習でよく用いる判定方法を説明します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n境界値問題と一意性定理\n\n\n\nポアソン方程式のディリクレ境界条件・ノイマン境界条件・一意性定理を整理します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n多項式空間\n\n\n\n多項式をベクトルとして扱う方法と、条件付き部分空間の生成系を説明します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n部分空間と生成系\n\n\n\n部分空間の三条件、一次結合、生成系の求め方を説明します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n部分空間の和と直和\n\n\n\n部分空間の和、和集合との違い、直和の判定条件を説明します。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n静電ポテンシャルと電場\n\n\n\n電場と静電ポテンシャルの関係 E=-grad φを、仕事・勾配・等電位面から解説します。\n\n\n\n\n\n\n\n\nNo matching items"
   }
 ]
